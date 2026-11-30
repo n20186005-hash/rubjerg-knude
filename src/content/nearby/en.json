@@ -702,5 +702,29 @@
         "a": "The marked Bjergstien starts by the village shop in Tornby. The map pin on Bjergvej is the parking area for a separate visit to the viewpoint."
       }
     ]
+  },
+  "vidstrup-kirke": {
+    "history": "Vidstrup Kirke was built around 1150. The parish describes it as one of the oldest Romanesque fieldstone churches in Vendsyssel. It consists of a chancel and nave, and many of the granite blocks on the south wall and gables were reset in later work.",
+    "visit": "Look for the freestanding bell frame in the northwest corner of the churchyard and the small granite cross by the west gable. If the church is open, look for the Romanesque granite font and the dove in the wall painting above the chancel arch. The fragment was rediscovered during the 1961 restoration.",
+    "access": "Drive or walk to Gl Hirtshalsvej 5, 9800 Hjørring, in Vidstrup. The map marks the church address. Follow the churchyard approach from the street to the church and check local signs if arriving by car.",
+    "photoTip": "Photograph the west gable and freestanding bell frame from the churchyard path. Side light brings out the separate granite blocks. Give other visitors space.",
+    "faq": [
+      {
+        "q": "Can I see the wall painting on a particular day?",
+        "a": "The dove is inside, above the chancel arch. Ask the Tornby and Vidstrup parishes about access for the day of your visit."
+      }
+    ]
+  },
+  "den-gemte-bro-nymoelle-baek": {
+    "history": "The hidden bridge at Nymølle Bæk is an old stone road culvert built from large granite blocks and dated to around 1600. It carried a road over wet ground. Covered by a newer road in the mid-20th century, it was uncovered again in 2020.",
+    "visit": "Look at the stonework from the footpath and notice the large blocks beneath the old road line. The Hærvejen follows the valley floor through meadow, woodland and alder swamp. The ashlar bridge lies a little to the north and can be seen on the same walk.",
+    "access": "Use the designated parking by Tværhøjvej and Nymøllevej near Østervrå. The map pin marks the hidden bridge. Continue on foot along the local paths from the parking area. Visitor information lists pedestrian access from 6 a.m. to sunset. Follow the signs on site.",
+    "photoTip": "Frame the stonework and the surrounding ground from the footpath. Keep away from wet banks and avoid stepping on the structure.",
+    "faq": [
+      {
+        "q": "Can I bring a bike or dog to the bridge?",
+        "a": "The visitor authority specifies pedestrian access via footpaths. Dogs, cycling and riding are prohibited on this access route."
+      }
+    ]
   }
 }

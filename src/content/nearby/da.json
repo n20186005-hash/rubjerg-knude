@@ -702,5 +702,29 @@
         "a": "Den afmærkede Bjergsti starter ved brugsen i Tornby. Kortpunktet ved Bjergvej viser holdepladsen for et særskilt besøg ved udsigten."
       }
     ]
+  },
+  "vidstrup-kirke": {
+    "history": "Vidstrup Kirke blev opført omkring 1150 og hører ifølge sognet til Vendsyssels ældste romanske kampestenskirker. Kirken består af kor og skib. Flere af granitkvadrene på sydsiden og ved gavlene er blevet sat om i tidens løb.",
+    "visit": "Se den fritstående klokkestabel i kirkegårdens nordvestlige hjørne og det lille granitkors ved vestgavlen. Hvis kirken er åben, kan du kigge efter den romanske granitfont og duen i kalkmaleriet over korbuen. Udsnittet kom frem igen ved restaureringen i 1961.",
+    "access": "Kør eller gå til Gl Hirtshalsvej 5, 9800 Hjørring, i Vidstrup. Kortet viser kirkens adresse. Gå fra vejen ad kirkegårdens adgangssti til kirken, og følg lokal skiltning, hvis du kommer i bil.",
+    "photoTip": "Fotografér vestgavlen og den fritstående klokkestabel fra kirkegårdens sti. Skråt lys gør det lettere at skelne de forskellige granitkvadre. Tag hensyn til andre besøgende.",
+    "faq": [
+      {
+        "q": "Kan jeg se kalkmaleriet på en bestemt dag?",
+        "a": "Duen sidder inde over korbuen. Kontakt Tornby og Vidstrup Sogne for at høre om adgang den dag, du planlægger at komme."
+      }
+    ]
+  },
+  "den-gemte-bro-nymoelle-baek": {
+    "history": "Den gemte bro ved Nymølle Bæk er en gammel vejkiste af store granitsten, dateret til omkring 1600. Konstruktionen bar vejen over det våde terræn. Den blev dækket af en nyere vej i midten af 1900-tallet og kom frem igen i 2020.",
+    "visit": "Se stenkonstruktionen fra trampestien, og læg mærke til, hvordan de store blokke ligger under den gamle vejlinje. Hærvejen følger dalbunden gennem eng, skov og ellesump. Kvaderstensbroen ligger lidt længere mod nord og kan ses på samme tur.",
+    "access": "Brug den anviste parkering ved Tværhøjvej og Nymøllevej nær Østervrå. Kortpunktet viser den gemte bro. Gå fra parkeringsområdet ad de lokale stier. Turistinformationen angiver adgang til fods fra kl. 6 til solnedgang. Følg skiltningen på stedet.",
+    "photoTip": "Fotografér stenkonstruktionen fra stien, hvor stenene og terrænet omkring dem kan ses i samme billede. Hold dig fra våde bredder og selve stenkonstruktionen.",
+    "faq": [
+      {
+        "q": "Kan jeg tage cykel eller hund med helt hen til broen?",
+        "a": "Turistinformationen beskriver adgang til fods ad trampestier. Hunde, cykling og ridning er ikke tilladt på den adgang."
+      }
+    ]
   }
 }

@@ -702,5 +702,29 @@
         "a": "De gemarkeerde Bjergstien begint bij de dorpswinkel in Tornby. Het kaartpunt aan Bjergvej markeert de parkeerplek voor een apart bezoek aan het uitzichtpunt."
       }
     ]
+  },
+  "vidstrup-kirke": {
+    "history": "Vidstrup Kirke werd omstreeks 1150 gebouwd. Volgens de parochie is het een van de oudste romaanse veldsteenkerken van Vendsyssel. Het gebouw bestaat uit een koor en een schip. Veel granietblokken aan de zuidkant en bij de gevels zijn later opnieuw geplaatst.",
+    "visit": "Bekijk de vrijstaande klokkenstoel in de noordwesthoek van het kerkhof en het kleine granieten kruis bij de westgevel. Als de kerk open is, zoek dan het romaanse granieten doopvont en de duif op de muurschildering boven de koorboog. Het fragment werd bij de restauratie van 1961 herontdekt.",
+    "access": "Rijd of loop naar Gl Hirtshalsvej 5, 9800 Hjørring, in Vidstrup. De kaart wijst het adres van de kerk aan. Volg vanaf de straat het toegangspad van het kerkhof en kijk bij aankomst met de auto naar de borden ter plaatse.",
+    "photoTip": "Fotografeer de westgevel en de vrijstaande klokkenstoel vanaf het kerkhofpad. Strijklicht laat de granietblokken beter uitkomen. Houd rekening met andere bezoekers.",
+    "faq": [
+      {
+        "q": "Kan ik de muurschildering op een bepaalde dag zien?",
+        "a": "De duif bevindt zich binnen, boven de koorboog. Vraag de parochies Tornby en Vidstrup naar de toegang op de dag van je bezoek."
+      }
+    ]
+  },
+  "den-gemte-bro-nymoelle-baek": {
+    "history": "De verborgen brug bij Nymølle Bæk is een oude stenen wegduiker van grote granietblokken, gedateerd rond 1600. De constructie droeg de weg over nat terrein. Halverwege de twintigste eeuw verdween ze onder een nieuwe weg. In 2020 werd ze weer blootgelegd.",
+    "visit": "Bekijk het metselwerk vanaf het voetpad en let op de grote blokken onder de oude weg. De Hærvejen volgt het dal door grasland, bos en elzenbroek. Iets verder naar het noorden ligt de brug van gehakte stenen, die je op dezelfde wandeling kunt zien.",
+    "access": "Gebruik de aangegeven parkeerplaats bij Tværhøjvej en Nymøllevej nabij Østervrå. De kaart wijst de verborgen brug aan. Loop vanaf de parkeerplaats over de plaatselijke paden. Volgens de toeristische informatie is toegang te voet mogelijk van 6 uur tot zonsondergang. Volg de borden ter plaatse.",
+    "photoTip": "Fotografeer het metselwerk en het omringende terrein vanaf het voetpad. Blijf uit de buurt van natte oevers en stap niet op de constructie.",
+    "faq": [
+      {
+        "q": "Mag ik met de fiets of hond naar de brug?",
+        "a": "De toeristische informatie noemt toegang te voet over de paden. Honden, fietsen en paardrijden zijn op deze toegang niet toegestaan."
+      }
+    ]
   }
 }

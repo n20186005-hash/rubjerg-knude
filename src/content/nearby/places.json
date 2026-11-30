@@ -797,5 +797,33 @@
       "https://udinaturen.dk/rute/vandrerute/?routeid=f2b78bfa-5c33-11ed-a6c3-0672519e6b99",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tornby-bjerg-gdk642353"
     ]
+  },
+  {
+    "slug": "vidstrup-kirke",
+    "group": "hirtshals",
+    "name": "Vidstrup Kirke",
+    "locality": "Vidstrup",
+    "kind": "heritage",
+    "manager": "vidstrup-parish",
+    "mapQuery": "Vidstrup Kirke, Gl Hirtshalsvej 5, 9800 Hjørring, Denmark",
+    "sources": [
+      "https://www.tornby-vidstrup-sogne.dk/kirker-og-garde/vidstrup-kirkes-historie",
+      "https://sogn.dk/vidstrup",
+      "https://www.tornby-vidstrup-sogne.dk/kirker-og-garde/vidstrup-kirke-og-kirkegard"
+    ]
+  },
+  {
+    "slug": "den-gemte-bro-nymoelle-baek",
+    "group": "tversted",
+    "name": "Den gemte bro ved Nymølle Bæk",
+    "locality": "Østervrå",
+    "kind": "heritage",
+    "manager": null,
+    "hideManagerPlaceholder": true,
+    "mapQuery": "57.303179125733,10.219233513926",
+    "sources": [
+      "https://www.visitdenmark.dk/danmark/explore/den-gemte-bro-ved-nymoelle-baek-gdk1153890",
+      "https://natur.frederikshavn.dk/besoeg-naturen/udvalgte-naturperler/nymoelle-baek"
+    ]
   }
 ]
