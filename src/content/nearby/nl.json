@@ -510,5 +510,29 @@
         "a": "De gemeente vermeldt dit adres voor het toegankelijke toilet bij de strandtoegang. Volg ter plaatse de aanwijzingen voor parkeren."
       }
     ]
+  },
+  "hirtshals-kirke": {
+    "history": "De kerk van Hirtshals werd in 1908 ingewijd, toen de stad groeide vanuit de kleine nederzetting Lilleheden. Carl Valdemar Harrild ontwierp het gebouw. De bouwgrond lag destijds aan de oostrand van de plaats en ligt nu midden in de stad.",
+    "visit": "Boven het middenpad hangt een model van een volschip dat inwoners bij de inwijding schonken. Het oorspronkelijke eikenhouten kruis op het altaar maakte in 1953 plaats voor een beeldengroep van walnotenhout door Eigil Wedel Schmidt. De kerk werd in de jaren zestig twee keer uitgebreid en kreeg bij de restauratie in 2007 een nieuw orgel.",
+    "access": "Loop vanaf station Hirtshals door de stad naar het kerkgebouw aan Kirkevænget 3, 9850 Hirtshals. Dat is de plek op de kaart. Het kerkelijk kantoor vind je aan Kirkegade 14. Kom je met de auto, volg dan de actuele parkeerborden en loop het laatste stuk.",
+    "photoTip": "Zoek op het toegangspad een hoek waarin de toren en het schip samen in beeld komen. Houd bij foto’s binnen rekening met bezoekers en kerkdiensten.",
+    "faq": [
+      {
+        "q": "Kan ik de kerk op een doordeweekse dag van binnen bekijken?",
+        "a": "Volgens de parochie is bezoek op werkdagen doorgaans mogelijk van 8.00 tot 16.00 uur. Raadpleeg de informatie van de kerk voor je bezoekdag."
+      }
+    ]
+  },
+  "tolne-skovpavillon": {
+    "history": "Tolne Skovpavillon staat sinds 1908 in het bos. Het was een bestemming voor dagjesmensen, een restaurant en een dansgelegenheid. Sinds 2004 beheert de vereniging Tolne Skovpavillon het gebouw en houdt ze het in stand als ontmoetingsplek.",
+    "visit": "Bekijk het paviljoen van buiten en let op de ligging tussen de bomen. Voor een wandeling leidt het pad bij het paviljoen onder het spoor door naar het zuidelijke deel van het bos. Bij aangekondigde activiteiten doet het gebouw onder meer dienst als plek voor concerten en tentoonstellingen.",
+    "access": "Volg de Bakkevej tot nummer 65, 9870 Sindal. De kaart wijst de toegang bij het paviljoen aan. Gebruik met de auto de aangegeven parkeerplaats bij het paviljoen en loop het laatste stuk naar het gebouw. Volg het voetpad bij het paviljoen voor de doorgang onder het spoor.",
+    "photoTip": "Fotografeer het paviljoen vanaf het toegangspad met de bosrand erbij. Houd bij een evenement de ingang vrij.",
+    "faq": [
+      {
+        "q": "Kan ik het paviljoen ook van binnen zien?",
+        "a": "Kijk bij de vereniging voor aangekondigde openbare activiteiten en eventuele zomerse horeca. Een bezoek aan de buitenkant en een boswandeling kun je los van het binnenprogramma plannen."
+      }
+    ]
   }
 }

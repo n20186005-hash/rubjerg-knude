@@ -35,6 +35,8 @@ export const managers = {
   'sct-hans-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-hans-kirke' },
   'bagterp-municipality': { name: 'Hjørring Kommune', url: 'https://www.visitdenmark.dk/danmark/explore/bagterp-plantage-hjoerring-gdk640460' },
   'sct-olai-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-olai-kirke' },
+  'hirtshals-parish': { name: 'Hirtshals Sogn', url: 'https://www.hirtshalssogn.dk/om-sogn-og-kirker/kirkerne/hirtshals-kirke' },
+  'tolne-pavilion': { name: 'Foreningen Tolne Skovpavillon', url: 'https://tolneskovpavillon.dk/foreningen/' },
   'kjul-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015' },
   'hjoerring-kommune': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD' },
   'hjoerring-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-catharina-kirke' },

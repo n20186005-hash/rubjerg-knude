@@ -564,5 +564,34 @@
       "https://hjoerring.dk/borger/miljoe-og-natur/vand/badevand",
       "https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015"
     ]
+  },
+  {
+    "slug": "hirtshals-kirke",
+    "group": "hirtshals",
+    "name": "Hirtshals Kirke",
+    "locality": "Hirtshals",
+    "kind": "heritage",
+    "manager": "hirtshals-parish",
+    "mapQuery": "57.5873333,9.9628784",
+    "sources": [
+      "https://www.hirtshalssogn.dk/om-sogn-og-kirker/kirkerne/hirtshals-kirke",
+      "https://sogn.dk/hirtshals"
+    ]
+  },
+  {
+    "slug": "tolne-skovpavillon",
+    "group": "tversted",
+    "name": "Tolne Skovpavillon",
+    "locality": "Tolne",
+    "kind": "heritage",
+    "manager": "tolne-pavilion",
+    "mapQuery": "57.487476384,10.326915652",
+    "sources": [
+      "https://tolneskovpavillon.dk/foreningen/",
+      "https://tolneskovpavillon.dk/",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tolne-skovpavillon-gdk1071183",
+      "https://naturparktolne.dk/friluftsliv",
+      "https://www.fredninger.dk/fredning/baalhoeje/"
+    ]
   }
 ]

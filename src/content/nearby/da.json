@@ -510,5 +510,29 @@
         "a": "Det er kommunens adresse for strandens handicaptoilet og et pejlemærke ved adgangen. Følg de lokale parkeringsskilte."
       }
     ]
+  },
+  "hirtshals-kirke": {
+    "history": "Hirtshals Kirke blev indviet i 1908, da byen endnu voksede frem fra det lille samfund Lilleheden. Carl Valdemar Harrild tegnede kirken. Byggegrunden lå ved den daværende østlige udkant, men byens vækst har siden gjort beliggenheden central.",
+    "visit": "Se den fuldrigger, der hænger over midtergangen. Byens borgere skænkede modellen ved indvielsen i 1908. Ved alteret står Eigil Wedel Schmidts valnøddetræsgruppe fra 1953, som afløste det oprindelige egetræskors. Kirken blev udvidet to gange i 1960’erne og fik nyt orgel under restaureringen i 2007.",
+    "access": "Fra Hirtshals Station kan du gå gennem byen til kirkebygningen på Kirkevænget 3, 9850 Hirtshals. Kortet viser kirken. Det er Kirkegade 14, du skal bruge til kirkecentret og kontoret. Kommer du i bil, så følg den aktuelle skiltning for parkering og gå det sidste stykke.",
+    "photoTip": "Find en vinkel fra adgangsstien, hvor tårnet og kirkens længde kan ses i samme billede. Hvis du fotograferer indenfor, så vis hensyn til besøgende og kirkelige handlinger.",
+    "faq": [
+      {
+        "q": "Kan man komme ind på en hverdag?",
+        "a": "Sognet oplyser, at kirken normalt er åben for besøg på hverdage kl. 8–16. Tjek sognets oplysninger for den dag, du planlægger at komme, især hvis du vil se kirkerummet."
+      }
+    ]
+  },
+  "tolne-skovpavillon": {
+    "history": "Tolne Skovpavillon har ligget i skoven siden 1908. Den blev brugt som udflugtsmål, restaurant og dansested. Foreningen Tolne Skovpavillon har stået for driften siden 2004 og arbejder med at bevare bygningen som mødested.",
+    "visit": "Se pavillonen udefra og læg mærke til, hvordan den ligger mellem træerne. Bliver du til en gåtur, giver stien ved pavillonen adgang til skoven syd for jernbanen gennem underføringen. Foreningen bruger huset til blandt andet koncerter og udstillinger, når der er annonceret et program.",
+    "access": "Følg Bakkevej til nummer 65, 9870 Sindal. Kortet viser ankomsten ved pavillonen. Hvis du kører, så brug den anviste parkering ved pavillonen og gå det sidste stykke til bygningen. Følg fodstien ved pavillonen, hvis du skal under banen.",
+    "photoTip": "Fotografér pavillonen fra adgangsstien, så skovbrynet bliver en del af motivet. Hvis der er et arrangement, så giv plads ved indgangen.",
+    "faq": [
+      {
+        "q": "Kan man regne med at komme ind i pavillonen?",
+        "a": "Brug foreningens aktuelle opslag til at finde offentlige arrangementer og eventuel sommerservering. En tur for at se bygningen udefra og gå i skoven kan planlægges uden at regne med indendørs adgang."
+      }
+    ]
   }
 }

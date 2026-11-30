@@ -510,5 +510,29 @@
         "a": "Die Gemeinde gibt dort die barrierefreie Toilette am Strandzugang an. Achten Sie beim Parken auf die örtlichen Schilder."
       }
     ]
+  },
+  "hirtshals-kirke": {
+    "history": "Die Kirche von Hirtshals wurde 1908 eingeweiht, als sich der Ort aus der kleinen Siedlung Lilleheden entwickelte. Der Architekt Carl Valdemar Harrild entwarf das Gebäude. Das Grundstück lag damals am östlichen Ortsrand und befindet sich heute mitten in der Stadt.",
+    "visit": "Über dem Mittelgang hängt das Modell eines Vollschiffs, das die Einwohner der Kirche zur Einweihung schenkten. Die Kreuzigungsgruppe aus Nussbaumholz von Eigil Wedel Schmidt ersetzte 1953 das ursprüngliche Eichenkreuz am Altar. In den 1960er-Jahren wurde die Kirche zweimal erweitert. Bei der Restaurierung 2007 erhielt sie eine neue Orgel.",
+    "access": "Vom Bahnhof Hirtshals gehen Sie durch den Ort zum Kirchengebäude am Kirkevænget 3, 9850 Hirtshals. Dorthin führt der Kartenpunkt. Das Gemeindezentrum mit dem Büro liegt an der Kirkegade 14. Falls Sie mit dem Auto anreisen, beachten Sie die Parkschilder vor Ort und gehen Sie das letzte Stück zu Fuß.",
+    "photoTip": "Wählen Sie auf dem Zugangsweg einen Blickwinkel, aus dem Turm und Langhaus gemeinsam zu sehen sind. Nehmen Sie bei Innenaufnahmen Rücksicht auf Besucher und Gottesdienste.",
+    "faq": [
+      {
+        "q": "Kann man die Kirche werktags von innen besichtigen?",
+        "a": "Die Gemeinde gibt für Besuche an Werktagen normalerweise 8 bis 16 Uhr an. Prüfen Sie die Angaben der Gemeinde für Ihren Besuchstag."
+      }
+    ]
+  },
+  "tolne-skovpavillon": {
+    "history": "Der Tolne Skovpavillon steht seit 1908 im Wald. Er war Ausflugsziel, Restaurant und Tanzlokal. Seit 2004 betreibt der Verein Tolne Skovpavillon das Haus und erhält es als Treffpunkt.",
+    "visit": "Sehen Sie sich den Pavillon von außen an und achten Sie auf seine Lage zwischen den Bäumen. Für einen Spaziergang führt der Weg am Pavillon durch eine Bahnunterführung in den südlichen Teil des Waldes. Bei angekündigten Veranstaltungen nutzt der Verein das Haus unter anderem für Konzerte und Ausstellungen.",
+    "access": "Folgen Sie der Bakkevej bis zur Hausnummer 65, 9870 Sindal. Der Kartenpunkt führt zum Pavillon. Nutzen Sie mit dem Auto den ausgewiesenen Parkplatz dort und gehen Sie das letzte Stück zu Fuß. Der Fußweg am Pavillon führt zur Bahnunterführung.",
+    "photoTip": "Fotografieren Sie den Pavillon vom Zugangsweg aus und nehmen Sie den Waldrand mit ins Bild. Lassen Sie bei Veranstaltungen den Eingang frei.",
+    "faq": [
+      {
+        "q": "Kann man den Pavillon von innen besichtigen?",
+        "a": "Öffentliche Veranstaltungen und eine mögliche Sommerbewirtung finden Sie in den aktuellen Hinweisen des Vereins. Einen Spaziergang und die Besichtigung von außen können Sie unabhängig davon planen."
+      }
+    ]
   }
 }

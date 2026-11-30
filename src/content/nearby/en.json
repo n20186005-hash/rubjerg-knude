@@ -510,5 +510,29 @@
         "a": "It is the municipality’s address for the accessible toilet and a landmark at the beach approach. Follow the parking signs once you arrive."
       }
     ]
+  },
+  "hirtshals-kirke": {
+    "history": "Hirtshals Kirke was consecrated in 1908 as the town grew out of the small settlement of Lilleheden. Carl Valdemar Harrild designed it. The plot lay at the eastern edge of town when it was chosen, and the town has since grown around it.",
+    "visit": "Look for the model full-rigged ship above the central aisle, given by residents at the church’s consecration. Eigil Wedel Schmidt’s walnut sculpture group replaced the original oak cross at the altar in 1953. The church was extended twice in the 1960s and received a new organ during its 2007 restoration.",
+    "access": "From Hirtshals Station, walk through town to the church at Kirkevænget 3, 9850 Hirtshals. The pin marks the church building. The parish office is at Kirkegade 14. If arriving by car, follow current parking signs and continue on foot to the church.",
+    "photoTip": "From the approach path, look for a view that takes in both the tower and the length of the church. Be considerate of worshippers and services if taking photos indoors.",
+    "faq": [
+      {
+        "q": "Can I go inside on a weekday?",
+        "a": "The parish lists regular weekday visits from 8 a.m. to 4 p.m. Check the parish page for your planned day, especially if seeing the interior is the main reason for your visit."
+      }
+    ]
+  },
+  "tolne-skovpavillon": {
+    "history": "Tolne Skovpavillon has stood in the woods since 1908. It served as an outing destination, a restaurant and a dance venue. The Tolne Skovpavillon association has run it since 2004 and works to preserve it as a gathering place.",
+    "visit": "See the pavilion from outside and look at how it sits among the trees. For a walk, the path by the pavilion passes under the railway into the woods to the south. When there is a scheduled programme, the building hosts events such as concerts and exhibitions.",
+    "access": "Follow Bakkevej to number 65, 9870 Sindal. The pin marks the approach to the pavilion. If driving, use the designated parking by the pavilion and walk the last stretch to the building. Take the footpath by the pavilion for the railway underpass.",
+    "photoTip": "Frame the pavilion from the approach path with the woodland edge around it. Keep the doorway clear if an event is taking place.",
+    "faq": [
+      {
+        "q": "Can I count on going inside the pavilion?",
+        "a": "Check the association’s current notices for public events and any summer refreshments. You can plan an outdoor visit to see the building and walk in the woods independently of the indoor programme."
+      }
+    ]
   }
 }
