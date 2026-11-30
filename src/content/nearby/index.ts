@@ -39,6 +39,7 @@ export const managers = {
   'tolne-pavilion': { name: 'Foreningen Tolne Skovpavillon', url: 'https://tolneskovpavillon.dk/foreningen/' },
   'hellehoej-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/udsigtspunkt/?id=631B6112-B046-11E8-85B9-0242AC120015' },
   'odden-collection': { name: 'Fonden Victor Petersens Willumsen-samling', url: 'https://www.jfwillumsenodden.dk/' },
+  'noerlev-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B9034-BF2E-11E7-BABC-0242AC120015' },
   'kjul-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015' },
   'hjoerring-kommune': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD' },
   'hjoerring-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-catharina-kirke' },

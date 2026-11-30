@@ -558,5 +558,29 @@
         "a": "Den ordinære besøgssæson løber fra april til oktober. Tjek samlingens egen hjemmeside for dagens åbningstid, inden du tager af sted."
       }
     ]
+  },
+  "asdal-voldanlaeg": {
+    "history": "Asdal Voldanlæg har rødder i 1300-tallet. Den middelalderlige borg lå på den høje borgbanke. Bygningerne er forsvundet, men banken, voldene og vandgravene viser stadig, hvordan borgen var beskyttet. Den nuværende herregårdsbygning blev opført i 1895 sydøst for voldstedet.",
+    "visit": "Begynd med et kig hen over graven mod den hævede borgbanke. Fra stien kan du aflæse både den flade top og jordvoldenes placering. Anlægget afgræsses af får. Giv dyrene plads, og luk låger efter dig, hvis stien fører gennem en låge.",
+    "access": "Gå ad Asdal Stierne fra den offentlige stiadgang ved Allingdamvej 22 i Åbyen, 9850 Hirtshals. Kortet viser adressen ved stiens start. Derfra fortsætter du til fods langs Kjul Å til voldanlægget. Følg lokal skiltning ved ankomst i bil.",
+    "photoTip": "Fotografér fra stien med grav og borgbanke i samme billede. Skråt lys gør højdeforskellen lettere at se.",
+    "faq": [
+      {
+        "q": "Kan man besøge den nuværende herregård på samme tur?",
+        "a": "Den dokumenterede offentlige adgang gælder selve voldanlægget. Brug stien ved Allingdamvej 22 og følg skiltene til jordværkerne."
+      }
+    ]
+  },
+  "noerlev-strand": {
+    "history": "Nørlev Strand ligger nord for Lønstrup på Vendsyssels vestkyst. Den brede sandstrand følger en kyst med klitter bag stranden. Den er et selvstændigt stop på Nordsøstien nord for Skallerup.",
+    "visit": "Gå langs den åbne sandkyst, eller brug Nørlev som vendepunkt på en tur mod Skallerup. Klitterne giver læ, når vinden står ind fra havet. Vil du bade, så læs dagens lokale skiltning og kommunens aktuelle oplysninger om badevand.",
+    "access": "Følg Nørlev Strandvej mod havet, og brug det markerede ankomstpunkt på kortet. Følg de lokale parkeringsskilte og gå det sidste stykke til sandet. Kommunen angiver Nørlev Strandvej 500 som adresse for strandtoilettet.",
+    "photoTip": "Kompositionen kan bygges op omkring linjen, hvor sandet møder vandet. Tag billedet fra stranden eller adgangsstien, og hold afstand til eventuel biltrafik på sandet.",
+    "faq": [
+      {
+        "q": "Kan jeg gå dertil fra Lønstrup?",
+        "a": "Nordsøstien forbinder Lønstrup med Nørlev via Harrerenden og Skallerup. Følg markeringerne, og tjek forholdene på den dag, du går."
+      }
+    ]
   }
 }

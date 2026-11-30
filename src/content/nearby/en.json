@@ -558,5 +558,29 @@
         "a": "The regular visitor season runs from April to October. Check the collection’s website for opening times on the day you plan to visit."
       }
     ]
+  },
+  "asdal-voldanlaeg": {
+    "history": "Asdal Voldanlæg dates back to the 14th century. A medieval castle stood on the raised platform. Its buildings have gone, but the castle mound, ramparts and moats still show how the site was defended. The present manor house was built in 1895 to the southeast of the earthworks.",
+    "visit": "Start by looking across the moat towards the raised castle platform. From the path you can make out the flat summit and the line of the ramparts. Sheep graze the site, so give them space and close any gates you pass through.",
+    "access": "Use the public Asdal Stierne trail access by Allingdamvej 22 in Åbyen, 9850 Hirtshals. The pin marks the address by the start of the path. Continue on foot alongside Kjul Å to the earthworks. If arriving by car, follow local signs on arrival.",
+    "photoTip": "From the path, frame the moat and the raised platform together. Side light helps show the change in height.",
+    "faq": [
+      {
+        "q": "Can I visit the present manor house on the same walk?",
+        "a": "The documented public access is to the medieval earthworks. Use the path by Allingdamvej 22 and follow the signs to the site."
+      }
+    ]
+  },
+  "noerlev-strand": {
+    "history": "Nørlev Strand lies north of Lønstrup on the west coast of Vendsyssel. Dunes rise behind its broad sandy shore. It is a separate stop on the North Sea Trail north of Skallerup.",
+    "visit": "Walk the open sand or use Nørlev as the turnaround point for a walk towards Skallerup. The dunes provide some shelter when the wind blows in from the sea. Before swimming, read the local signs and check the municipality’s current bathing-water information.",
+    "access": "Follow Nørlev Strandvej towards the sea and use the arrival point on the map. Follow the local parking signs, then walk the last stretch onto the sand. The municipality lists Nørlev Strandvej 500 for the beach toilet.",
+    "photoTip": "Use the line where the sand meets the water to frame a coastal photo. Shoot from the beach or access path and keep clear of any vehicles on the sand.",
+    "faq": [
+      {
+        "q": "Can I walk here from Lønstrup?",
+        "a": "The North Sea Trail connects Lønstrup and Nørlev via Harrerenden and Skallerup. Follow the waymarks and check conditions on the day of your walk."
+      }
+    ]
   }
 }

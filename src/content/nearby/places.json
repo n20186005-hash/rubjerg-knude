@@ -622,5 +622,34 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/herregaarden-odden-gdk594870",
       "https://www.danskeherregaarde.dk/nutid/odden"
     ]
+  },
+  {
+    "slug": "asdal-voldanlaeg",
+    "group": "hirtshals",
+    "name": "Asdal Voldanlæg",
+    "locality": "Asdal",
+    "kind": "heritage",
+    "manager": null,
+    "mapQuery": "Allingdamvej 22, 9850 Hirtshals, Denmark",
+    "sources": [
+      "https://www.visitdenmark.dk/danmark/explore/asdal-voldanlaeg-gdk594890",
+      "https://trap.lex.dk/Borg%2FVoldsted%2C_Asdal_Voldsted",
+      "https://hirtshals.dk/asdal-hovedgaard/",
+      "https://arkiv.flaskeposten.nu/?p=162324"
+    ]
+  },
+  {
+    "slug": "noerlev-strand",
+    "group": "rubjerg",
+    "name": "Nørlev Strand",
+    "locality": "Nørlev",
+    "kind": "beach",
+    "manager": "noerlev-municipality",
+    "mapQuery": "57.51018,9.856787",
+    "sources": [
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/noerlev-strand-gdk595188",
+      "https://hjoerring.dk/borger/miljoe-og-natur/vand/badevand",
+      "https://udinaturen.dk/facilitet/badested/?id=BD0B9034-BF2E-11E7-BABC-0242AC120015"
+    ]
   }
 ]

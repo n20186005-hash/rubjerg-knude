@@ -558,5 +558,29 @@
         "a": "Die reguläre Besuchssaison reicht von April bis Oktober. Prüfen Sie vor der Fahrt die Öffnungszeiten für Ihren Besuchstag auf der Website der Sammlung."
       }
     ]
+  },
+  "asdal-voldanlaeg": {
+    "history": "Die Wälle von Asdal gehen auf das 14. Jahrhundert zurück. Die mittelalterliche Burg stand auf einer erhöhten Burgplattform. Die Gebäude sind verschwunden, doch Burgberg, Wälle und Wassergräben zeigen noch, wie die Anlage geschützt war. Das heutige Herrenhaus entstand 1895 südöstlich der Burgstelle.",
+    "visit": "Schauen Sie zunächst über den Wassergraben zur erhöhten Burgplattform. Vom Weg aus lassen sich die flache Kuppe und der Verlauf der Erdwälle erkennen. Auf dem Gelände weiden Schafe. Halten Sie Abstand zu den Tieren und schließen Sie etwaige Weidetore hinter sich.",
+    "access": "Beginnen Sie am öffentlichen Zugang zu den Asdal Stierne bei Allingdamvej 22 in Åbyen, 9850 Hirtshals. Der Kartenpunkt zeigt die Adresse am Weganfang. Folgen Sie zu Fuß dem Weg am Kjul Å zur Burgstelle. Beachten Sie bei Anreise mit dem Auto die örtliche Beschilderung.",
+    "photoTip": "Nehmen Sie vom Weg aus den Graben und die erhöhte Burgplattform in dasselbe Bild. Seitliches Licht macht den Höhenunterschied deutlicher.",
+    "faq": [
+      {
+        "q": "Kann ich auf demselben Ausflug das heutige Herrenhaus besuchen?",
+        "a": "Der belegte öffentliche Zugang führt zur historischen Wallanlage. Nehmen Sie den Weg bei Allingdamvej 22 und folgen Sie den Schildern zu den Erdwällen."
+      }
+    ]
+  },
+  "noerlev-strand": {
+    "history": "Nørlev Strand liegt nördlich von Lønstrup an der Westküste von Vendsyssel. Hinter dem breiten Sandstrand erheben sich Dünen. Nørlev ist ein eigener Halt am Nordseewanderweg nördlich von Skallerup.",
+    "visit": "Gehen Sie am offenen Sandstrand entlang oder nutzen Sie Nørlev als Wendepunkt einer Wanderung in Richtung Skallerup. Die Dünen bieten bei Wind vom Meer etwas Schutz. Lesen Sie vor dem Baden die Hinweise vor Ort und die aktuellen Badeinformationen der Gemeinde.",
+    "access": "Folgen Sie der Nørlev Strandvej zum Meer und nutzen Sie den Ankunftspunkt auf der Karte. Beachten Sie die örtlichen Parkschilder und gehen Sie das letzte Stück zum Sand zu Fuß. Die Gemeinde nennt Nørlev Strandvej 500 als Adresse der Strandtoilette.",
+    "photoTip": "Nutzen Sie die Linie zwischen Wasser und Sand für ein Küstenfoto. Fotografieren Sie vom Strand oder vom Zugangsweg und halten Sie Abstand zu Fahrzeugen auf dem Sand.",
+    "faq": [
+      {
+        "q": "Kann man von Lønstrup aus zu Fuß dorthin gelangen?",
+        "a": "Der Nordseewanderweg verbindet Lønstrup über Harrerenden und Skallerup mit Nørlev. Folgen Sie den Markierungen und prüfen Sie die Verhältnisse am Tag der Wanderung."
+      }
+    ]
   }
 }

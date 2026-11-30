@@ -558,5 +558,29 @@
         "a": "Het reguliere bezoekersseizoen loopt van april tot en met oktober. Controleer op de website van de collectie de openingstijden voor je bezoekdag."
       }
     ]
+  },
+  "asdal-voldanlaeg": {
+    "history": "Asdal Voldanlæg gaat terug tot de veertiende eeuw. Het middeleeuwse kasteel stond op een verhoogd terrein. De gebouwen zijn verdwenen, maar aan de hoogte, wallen en grachten zie je nog hoe de burcht werd verdedigd. Het huidige landhuis werd in 1895 ten zuidoosten van de oude burcht gebouwd.",
+    "visit": "Kijk eerst over de gracht naar het verhoogde burchtterrein. Vanaf het pad zie je de vlakke bovenkant en het verloop van de aarden wallen. Er grazen schapen op het terrein. Geef ze ruimte en sluit eventuele hekken achter je.",
+    "access": "Begin bij het openbare wandelpad Asdal Stierne ter hoogte van Allingdamvej 22 in Åbyen, 9850 Hirtshals. De kaart markeert dit adres bij het begin van het pad. Volg het pad langs de Kjul Å naar de wallen. Kom je met de auto, volg dan de borden ter plaatse.",
+    "photoTip": "Breng vanaf het pad zowel de gracht als de verhoogde burchtgrond in beeld. Strijklicht laat het hoogteverschil beter zien.",
+    "faq": [
+      {
+        "q": "Kan ik tijdens deze wandeling ook het huidige landhuis bezoeken?",
+        "a": "De bevestigde openbare toegang geldt voor de historische wallen en grachten. Neem het pad bij Allingdamvej 22 en volg de borden naar het terrein."
+      }
+    ]
+  },
+  "noerlev-strand": {
+    "history": "Nørlev Strand ligt ten noorden van Lønstrup aan de westkust van Vendsyssel. Achter het brede zandstrand liggen duinen. Nørlev is een eigen halte aan het Noordzeepad ten noorden van Skallerup.",
+    "visit": "Wandel over het open strand of gebruik Nørlev als keerpunt van een wandeling richting Skallerup. Bij wind vanaf zee bieden de duinen wat beschutting. Lees voor het zwemmen de borden ter plaatse en bekijk de actuele zwemwaterinformatie van de gemeente.",
+    "access": "Volg de Nørlev Strandvej richting zee en gebruik het aankomstpunt op de kaart. Volg de parkeerborden en loop het laatste stuk naar het zand. De gemeente vermeldt Nørlev Strandvej 500 als adres van het strandtoilet.",
+    "photoTip": "Gebruik de lijn tussen water en zand als basis voor een kustfoto. Fotografeer vanaf het strand of het toegangspad en houd afstand van voertuigen op het zand.",
+    "faq": [
+      {
+        "q": "Kan ik hier vanuit Lønstrup naartoe lopen?",
+        "a": "Het Noordzeepad verbindt Lønstrup via Harrerenden en Skallerup met Nørlev. Volg de markeringen en houd rekening met de omstandigheden op de dag van je wandeling."
+      }
+    ]
   }
 }
