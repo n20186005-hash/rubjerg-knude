@@ -462,5 +462,29 @@
         "a": "The municipal eastern section is open to the public. The western part has no public access. Follow the signs on site."
       }
     ]
+  },
+  "lilleheden-klitplantage": {
+    "history": "Lilleheden Klitplantage begins east of Hirtshals. The Danish Nature Agency dates the first planting to 1888. Trees were planted to curb drifting sand on the raised former seabed.",
+    "visit": "Follow forest roads across the dune terrain. The long sand ridges run mainly east to west, and you can still see how they shape the ground beneath the trees.",
+    "access": "Drive to the marked car park on Lilleheden Skovvej. From there, walk into the plantation along the forest road. The map pin marks the parking and walking start.",
+    "photoTip": "From the forest road, frame a sand ridge between the trees. Stay on the road while taking the picture.",
+    "faq": [
+      {
+        "q": "Are Lilleheden and Uggerby the same plantation?",
+        "a": "They are separate areas connected by Lilleheden Skovvej. Use the car park on this page if Lilleheden is your destination."
+      }
+    ]
+  },
+  "bindslev-gl-elvaerk": {
+    "history": "Bindslev Gl. Elværk stands beside the Uggerby Å. From 1920 to 1968 it supplied direct-current electricity to Bindslev and the surrounding area. Turbines and generators survive in the former machine house.",
+    "visit": "Start at the power station building. If it is open, look at the machinery to see how the river was used to generate power. The nearby fish ladder is an additional outdoor stop.",
+    "access": "Navigate to Sdr. Bindslevvej 2, 9881 Bindslev. Look for the designated car park at the site and continue on foot to the machine house. The map points to the visitor site.",
+    "photoTip": "Frame the building and riverbank from the public approach. Keep away from the water’s edge and follow the signs.",
+    "faq": [
+      {
+        "q": "Is the machine house open whenever I visit?",
+        "a": "Outdoor access and machine-house access are separate. Check the operator’s information before making a trip to see the machinery."
+      }
+    ]
   }
 }

@@ -462,5 +462,29 @@
         "a": "Den kommunale, østlige del har offentlig adgang. Den vestlige del er område uden offentlig adgang. Følg afmærkningen på stedet."
       }
     ]
+  },
+  "lilleheden-klitplantage": {
+    "history": "Lilleheden Klitplantage begynder øst for Hirtshals. Naturstyrelsens skovbeskrivelse daterer den første tilplantning til 1888. Træerne blev plantet for at dæmpe sandflugten på den hævede havbund.",
+    "visit": "Følg skovvejene gennem det kuperede klitterræn. De lange sandrygge løber overvejende øst–vest. Læg mærke til, hvordan de stadig præger landskabet under træerne.",
+    "access": "Kør til p-pladsen på Lilleheden Skovvej, som er markeret på kortet. Herfra går du ind i skoven ad skovvejen. P-pladsen er et startpunkt for turen.",
+    "photoTip": "Fotografér fra skovvejen, hvor en sandryg bryder linjen mellem træerne. Bliv på vejen, når du tager billedet.",
+    "faq": [
+      {
+        "q": "Er Lilleheden og Uggerby den samme plantage?",
+        "a": "De er to forskellige plantager, selv om Lilleheden Skovvej forbinder dem. Brug p-pladsen på kortet, hvis Lilleheden er dit mål."
+      }
+    ]
+  },
+  "bindslev-gl-elvaerk": {
+    "history": "Bindslev Gl. Elværk ligger ved Uggerby Å. Fra 1920 til 1968 leverede værket jævnstrøm til Bindslev og oplandet. Turbiner og generatorer er bevaret i den tidligere maskinbygning.",
+    "visit": "Begynd ved værkets bygning. Hvis der er åbent, kan du se maskinerne og få en fornemmelse af, hvordan åens vand blev brugt til at producere strøm. Fisketrappen ligger ved siden af som et udendørs stop.",
+    "access": "Brug Sdr. Bindslevvej 2, 9881 Bindslev. Se efter den anviste p-plads ved anlægget, og gå det sidste stykke til værksbygningen. Kortet peger mod besøgsstedet.",
+    "photoTip": "Fra den offentlige adgang kan du få bygningen og åens bred med i samme billede. Hold afstand til vandkanten, og følg stedets skilte.",
+    "faq": [
+      {
+        "q": "Kan jeg se maskinbygningen ved ethvert besøg?",
+        "a": "Udendørsområdet og adgangen til maskinbygningen er to forskellige dele af besøget. Tjek elværkets egen hjemmeside, før du tager af sted for at se maskinerne."
+      }
+    ]
   }
 }

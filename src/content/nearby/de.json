@@ -462,5 +462,29 @@
         "a": "Der städtische Ostteil ist öffentlich zugänglich. Im Westteil gibt es keinen öffentlichen Zugang. Beachten Sie die Beschilderung."
       }
     ]
+  },
+  "lilleheden-klitplantage": {
+    "history": "Der Dünenwald Lilleheden liegt östlich von Hirtshals. Die dänische Naturbehörde datiert die ersten Pflanzungen auf 1888. Die Bäume sollten den Flugsand auf dem ehemaligen Meeresboden eindämmen.",
+    "visit": "Folgen Sie den Waldwegen durch das hügelige Dünengelände. Die langen Sandrücken verlaufen vorwiegend von Ost nach West. Ihre Form ist zwischen den Bäumen noch erkennbar.",
+    "access": "Fahren Sie zum markierten Parkplatz an der Lilleheden Skovvej. Von dort gehen Sie auf dem Waldweg in die Plantage. Der Kartenpunkt zeigt den Ausgangspunkt der Wanderung.",
+    "photoTip": "Fotografieren Sie vom Waldweg aus eine Sandkuppe zwischen den Bäumen. Bleiben Sie beim Fotografieren auf dem Weg.",
+    "faq": [
+      {
+        "q": "Sind Lilleheden und Uggerby derselbe Dünenwald?",
+        "a": "Es sind zwei verschiedene Waldgebiete, die über die Lilleheden Skovvej verbunden sind. Für Lilleheden nutzen Sie den auf dieser Karte markierten Parkplatz."
+      }
+    ]
+  },
+  "bindslev-gl-elvaerk": {
+    "history": "Das alte Elektrizitätswerk liegt am Fluss Uggerby Å. Von 1920 bis 1968 versorgte es Bindslev und die Umgebung mit Gleichstrom. Die Turbinen und Generatoren sind im ehemaligen Maschinenhaus erhalten.",
+    "visit": "Beginnen Sie am Kraftwerksgebäude. Ist es geöffnet, lässt sich an den Maschinen nachvollziehen, wie das Wasser des Flusses zur Stromerzeugung genutzt wurde. Daneben liegt die Fischtreppe als Station im Freien.",
+    "access": "Fahren Sie zum Sdr. Bindslevvej 2, 9881 Bindslev. Achten Sie auf den ausgewiesenen Parkplatz der Anlage und gehen Sie zum Maschinenhaus. Der Kartenpunkt führt zum Besucherziel.",
+    "photoTip": "Vom öffentlichen Zugang aus können Sie das Gebäude zusammen mit dem Flussufer fotografieren. Halten Sie Abstand zur Wasserkante und beachten Sie die Schilder.",
+    "faq": [
+      {
+        "q": "Ist das Maschinenhaus immer zugänglich?",
+        "a": "Der Außenbereich und das Maschinenhaus sind getrennte Besuchsteile. Prüfen Sie die Hinweise des Kraftwerks vor der Fahrt, wenn Sie die Maschinen sehen möchten."
+      }
+    ]
   }
 }

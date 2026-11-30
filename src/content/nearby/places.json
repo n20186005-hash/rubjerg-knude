@@ -507,5 +507,33 @@
       "https://www.visitdenmark.dk/danmark/explore/bagterp-plantage-hjoerring-gdk640460",
       "https://udinaturen.dk/facilitet/p-plads/?id=F22B66AB-68A2-4397-98D4-5A4FB2B8AA71"
     ]
+  },
+  {
+    "slug": "lilleheden-klitplantage",
+    "group": "hirtshals",
+    "name": "Lilleheden Klitplantage",
+    "locality": "Hirtshals",
+    "kind": "nature",
+    "manager": "agency",
+    "mapQuery": "57.579617416864508,10.020502294150766",
+    "sources": [
+      "https://naturstyrelsen.dk/media/nhpdzfn1/lillehedens43.pdf",
+      "https://udinaturen.dk/facilitet/p-plads/?id=85B5B640-81ED-493E-90C8-E57032BEE98A",
+      "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=D27DA832-F458-4DEA-B883-F0BE5B2551D6"
+    ]
+  },
+  {
+    "slug": "bindslev-gl-elvaerk",
+    "group": "tversted",
+    "name": "Bindslev Gl. Elværk",
+    "locality": "Bindslev",
+    "kind": "heritage",
+    "manager": "bindslev-elvaerk",
+    "mapQuery": "Bindslev Gl. Elværk, Sdr. Bindslevvej 2, 9881 Bindslev, Denmark",
+    "sources": [
+      "https://www.bindslevglel.dk/main/Default.htm",
+      "https://visitvendsyssel.dk/gl-elvaerk/",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/fisketrappen-i-bindslev-gdk599013"
+    ]
   }
 ]

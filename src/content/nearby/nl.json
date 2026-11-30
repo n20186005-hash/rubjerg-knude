@@ -462,5 +462,29 @@
         "a": "Het gemeentelijke oostelijke deel is openbaar toegankelijk. Het westelijke deel is gesloten voor het publiek. Volg de borden ter plaatse."
       }
     ]
+  },
+  "lilleheden-klitplantage": {
+    "history": "Het duinbos Lilleheden begint ten oosten van Hirtshals. De Deense natuurbeheerder dateert de eerste aanplant in 1888. De bomen moesten stuivend zand op de omhooggekomen zeebodem tegenhouden.",
+    "visit": "Volg de boswegen door het golvende duingebied. De lange zandruggen lopen vooral van oost naar west en geven de bodem onder de bomen nog altijd vorm.",
+    "access": "Rijd naar de gemarkeerde parkeerplaats aan de Lilleheden Skovvej. Loop vanaf daar over de bosweg het duinbos in. De kaart markeert het vertrekpunt van de wandeling.",
+    "photoTip": "Fotografeer vanaf de bosweg een zandrug tussen de bomen. Blijf bij het fotograferen op de weg.",
+    "faq": [
+      {
+        "q": "Zijn Lilleheden en Uggerby hetzelfde duinbos?",
+        "a": "Het zijn twee afzonderlijke gebieden die via de Lilleheden Skovvej verbonden zijn. Gebruik de parkeerplaats op deze kaart voor een bezoek aan Lilleheden."
+      }
+    ]
+  },
+  "bindslev-gl-elvaerk": {
+    "history": "De oude elektriciteitscentrale ligt aan de Uggerby Å. Van 1920 tot 1968 leverde het gebouw gelijkstroom aan Bindslev en de omgeving. De turbines en generatoren zijn bewaard in de voormalige machinehal.",
+    "visit": "Begin bij het gebouw van de centrale. Als het open is, laten de machines zien hoe het rivierwater werd gebruikt om stroom op te wekken. De vistrap ernaast is een extra stop in de buitenlucht.",
+    "access": "Gebruik Sdr. Bindslevvej 2, 9881 Bindslev. Zoek de aangegeven parkeerplaats bij het complex en loop daarna naar de machinehal. Het kaartpunt wijst naar de bezoekerslocatie.",
+    "photoTip": "Neem vanaf de openbare toegang het gebouw en de rivieroever samen in beeld. Houd afstand van het water en volg de borden.",
+    "faq": [
+      {
+        "q": "Is de machinehal altijd toegankelijk?",
+        "a": "De buitenlocatie en de machinehal hebben aparte toegang. Kijk vóór vertrek op de site van de centrale als je speciaal voor de machines komt."
+      }
+    ]
   }
 }
