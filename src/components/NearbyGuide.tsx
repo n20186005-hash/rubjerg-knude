@@ -6,10 +6,10 @@ import { ATTRACTION } from '@/data/facts';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
-function Section({ title, children }: { title: string; children: ReactNode }) {
+function Section({ title, children }: { title?: string; children: ReactNode }) {
   return (
     <section className="border-b py-6" style={{ borderColor: 'var(--border-color)' }}>
-      <h2 className="font-display mb-2 text-2xl font-semibold">{title}</h2>
+      {title && <h2 className="font-display mb-2 text-2xl font-semibold">{title}</h2>}
       <div className="space-y-3 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{children}</div>
     </section>
   );
@@ -52,8 +52,9 @@ export default function NearbyGuide({ locale, place }: { locale: AppLocale; plac
         </div>
 
         <div className="mx-auto max-w-5xl px-4 pb-12 sm:px-6">
-          <Section title={t.manager}>
-            {manager ? <a className="underline" href={manager.url}>{manager.name}</a> : <p>{t.managerPending}</p>}
+          <Section title={manager || !place.hideManagerPlaceholder ? t.manager : undefined}>
+            {manager && <a className="underline" href={manager.url}>{manager.name}</a>}
+            {!manager && !place.hideManagerPlaceholder && <p>{t.managerPending}</p>}
             <p className="text-sm">{t.reviewed} <time dateTime={nearbyReviewed}>{nearbyReviewed}</time></p>
           </Section>
           <div className="grid gap-x-10 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">

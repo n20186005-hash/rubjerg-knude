@@ -582,5 +582,29 @@
         "a": "Nordsøstien forbinder Lønstrup med Nørlev via Harrerenden og Skallerup. Følg markeringerne, og tjek forholdene på den dag, du går."
       }
     ]
+  },
+  "christiansgave": {
+    "history": "Christiansgave er Hjørrings ældste bypark. Staten anlagde en planteskole her i 1821, og seks år senere blev arealet tilplantet. Christian VIII gav plantagen til byen i 1843. Parken blev siden brugt til grundlovsfester, sommermarkeder og andre lokale sammenkomster.",
+    "visit": "Gå en runde mellem de gamle bøge og egetræer, og se efter platanerne, som H.C. Andersen omtalte i sin rejsebeskrivelse fra 1859. Lindealléen ved Skolegade giver en god start. Fortsæt ind på parkens stier og se, hvordan de formelle anlæg afløses af partier med store træer.",
+    "access": "Til fods fra bymidten kan du gå ind gennem gitterporten ved Skolegade. Det officielle kortpunkt viser parken fra Christiansgade. Kommer du i bil, så følg byens parkeringsskilte og gå det sidste stykke til parken.",
+    "photoTip": "Stil dig på stien ved lindealléen, og brug træernes rækker til at lede blikket ind i billedet. I den ældre del kan du fotografere de store kroner nedefra.",
+    "faq": [
+      {
+        "q": "Hvorfra er det nemt at begynde en kort gåtur?",
+        "a": "Begynd ved gitterporten på Skolegade, gå gennem lindealléen og fortsæt ad parkstierne, så langt du vil."
+      }
+    ]
+  },
+  "horne-kirke": {
+    "history": "Horne Kirke blev bygget af tilhugne granitkvadre i romansk stil. Pastoratet daterer den sandsynligvis til begyndelsen af 1100-tallet. Det gamle tårn styrtede sammen i 1600-tallet. Det nuværende tårn blev opført i 1960 på det oprindelige fundament.",
+    "visit": "Se østvinduet i koret udefra. Overliggeren over åbningen er hugget af én sten. Ved nordindgangen står våbenhuset, som blev bygget omkring 1630 med sten fra det ældre tårn. Hvis kirken er åben, kan du se de genbrugte sten nærmere i våbenhuset.",
+    "access": "Kør eller gå til Horne Kirke, Tornbyvej 11A, Horne, 9850 Hirtshals. Kortet viser kirkebygningen. Følg de lokale skilte til parkering og fortsæt ad kirkegårdens sti mod våbenhuset ved nordindgangen.",
+    "photoTip": "Brug sidelys til at få granitkvadrenes fuger frem, eller find en vinkel med både kor og tårn i billedet. Tag hensyn til besøgende på kirkegården.",
+    "faq": [
+      {
+        "q": "Kan man regne med at komme ind?",
+        "a": "Kontakt Horne og Asdal Pastorat, hvis du vil se kirkerummet på en bestemt dag. Granitmurene, korets østvindue og tårnet kan ses udefra."
+      }
+    ]
   }
 }

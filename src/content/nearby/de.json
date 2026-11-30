@@ -582,5 +582,29 @@
         "a": "Der Nordseewanderweg verbindet Lønstrup über Harrerenden und Skallerup mit Nørlev. Folgen Sie den Markierungen und prüfen Sie die Verhältnisse am Tag der Wanderung."
       }
     ]
+  },
+  "christiansgave": {
+    "history": "Christiansgave ist der älteste Stadtpark von Hjørring. Der Staat legte 1821 hier eine Baumschule an und ließ das Gelände sechs Jahre später bepflanzen. 1843 schenkte Christian VIII. die Pflanzung der Stadt. Später fanden im Park Verfassungsfeiern, Sommermärkte und andere Feste statt.",
+    "visit": "Spazieren Sie zwischen alten Buchen und Eichen und halten Sie nach den Platanen Ausschau, die H. C. Andersen 1859 in einem Reisebericht erwähnte. Die Lindenallee an der Skolegade ist ein guter Ausgangspunkt. Auf den Parkwegen wechseln gestaltete Partien und Bereiche mit großen Bäumen einander ab.",
+    "access": "Von der Innenstadt erreichen Sie den Park zu Fuß durch das Gittertor an der Skolegade. Der offizielle Kartenpunkt weist zum Park an der Christiansgade. Wenn Sie mit dem Auto kommen, folgen Sie den städtischen Parkschildern und gehen Sie das letzte Stück zu Fuß.",
+    "photoTip": "Nutzen Sie die Baumreihen der Lindenallee als Linien, die den Blick ins Bild führen. Im älteren Parkteil lassen sich die großen Baumkronen vom Weg aus fotografieren.",
+    "faq": [
+      {
+        "q": "Wo beginne ich einen kurzen Spaziergang?",
+        "a": "Gehen Sie durch das Gittertor an der Skolegade, dann durch die Lindenallee. Von dort können Sie die Wegstrecke im Park selbst wählen."
+      }
+    ]
+  },
+  "horne-kirke": {
+    "history": "Horne Kirke wurde aus behauenen Granitquadern im romanischen Stil errichtet. Das Pastorat vermutet eine Entstehung zu Beginn des 12. Jahrhunderts. Der ältere Turm stürzte im 17. Jahrhundert ein. Der heutige Turm wurde 1960 auf dem ursprünglichen Fundament gebaut.",
+    "visit": "Betrachten Sie von außen das Ostfenster des Chors. Sein Sturz besteht aus einem einzigen Stein. Vor dem Nordeingang steht die um 1630 errichtete Vorhalle, in der Steine des früheren Turms wiederverwendet wurden. Wenn die Kirche geöffnet ist, lassen sie sich in der Vorhalle genauer ansehen.",
+    "access": "Fahren oder gehen Sie zur Horne Kirke, Tornbyvej 11A, Horne, 9850 Hirtshals. Der Kartenpunkt zeigt das Kirchengebäude. Beachten Sie die Parkschilder vor Ort und folgen Sie dem Friedhofsweg zur Vorhalle am Nordeingang.",
+    "photoTip": "Seitliches Licht hebt die Fugen der Granitquader hervor. Suchen Sie vom Weg aus einen Blickwinkel, der auch den Chor und den Turm erfasst, und nehmen Sie Rücksicht auf Friedhofsbesucher.",
+    "faq": [
+      {
+        "q": "Kann man die Kirche von innen besichtigen?",
+        "a": "Fragen Sie beim Pastorat Horne und Asdal nach, wenn Sie das Innere an einem bestimmten Tag sehen möchten. Granitmauern, Chorfenster und Turm sind von außen sichtbar."
+      }
+    ]
   }
 }

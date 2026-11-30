@@ -636,7 +636,8 @@
       "https://trap.lex.dk/Borg%2FVoldsted%2C_Asdal_Voldsted",
       "https://hirtshals.dk/asdal-hovedgaard/",
       "https://arkiv.flaskeposten.nu/?p=162324"
-    ]
+    ],
+    "hideManagerPlaceholder": true
   },
   {
     "slug": "noerlev-strand",
@@ -650,6 +651,35 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/noerlev-strand-gdk595188",
       "https://hjoerring.dk/borger/miljoe-og-natur/vand/badevand",
       "https://udinaturen.dk/facilitet/badested/?id=BD0B9034-BF2E-11E7-BABC-0242AC120015"
+    ]
+  },
+  {
+    "slug": "christiansgave",
+    "group": "hjoerring",
+    "name": "Christiansgave",
+    "locality": "Hjørring",
+    "kind": "nature",
+    "manager": "christiansgave-municipality",
+    "mapQuery": "57.458289291,9.9810088296",
+    "sources": [
+      "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26994F86-A392-11EC-9E60-062AD32497BD",
+      "https://vhm.dk/den-gode-historie/hjoerringhistorier/christiansgave/",
+      "https://www.visitdenmark.dk/danmark/explore/christiansgave-hjoerring-gdk640686",
+      "https://www.fblihjoerring.dk/?page_id=7635"
+    ]
+  },
+  {
+    "slug": "horne-kirke",
+    "group": "hirtshals",
+    "name": "Horne Kirke",
+    "locality": "Horne",
+    "kind": "heritage",
+    "manager": "horne-parish",
+    "mapQuery": "57.55935,9.979012",
+    "sources": [
+      "https://www.asdalkirke.dk/om-kirkerne/horne-kirke",
+      "https://sogn.dk/horne-hjoerring",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/horne-kirke-gdk595035"
     ]
   }
 ]

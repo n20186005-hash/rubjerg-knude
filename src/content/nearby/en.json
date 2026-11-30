@@ -582,5 +582,29 @@
         "a": "The North Sea Trail connects Lønstrup and Nørlev via Harrerenden and Skallerup. Follow the waymarks and check conditions on the day of your walk."
       }
     ]
+  },
+  "christiansgave": {
+    "history": "Christiansgave is Hjørring’s oldest city park. The state established a tree nursery here in 1821, and the grounds were planted six years later. Christian VIII gave the plantation to the town in 1843. It later hosted Constitution Day celebrations, summer markets and local festivities.",
+    "visit": "Walk among mature beeches and oaks and look for the plane trees H. C. Andersen mentioned in a travel account in 1859. The lime avenue at Skolegade makes a good starting point. Follow the park paths to see the change from formal planting to stands of large trees.",
+    "access": "Walk from the town centre and enter through the iron gate at Skolegade. The official map pin points to the park from Christiansgade. If arriving by car, follow the city’s parking signs and walk the last stretch into the park.",
+    "photoTip": "Use the lines of the lime avenue to lead the eye into a photo. In the older part of the park, try framing the large canopies from the path.",
+    "faq": [
+      {
+        "q": "Where can I start a short walk?",
+        "a": "Enter through the Skolegade gate, walk down the lime avenue and choose how far you want to continue along the park paths."
+      }
+    ]
+  },
+  "horne-kirke": {
+    "history": "Horne Kirke was built of dressed granite blocks in the Romanesque style. The parish dates it to the early 12th century. The older tower collapsed in the 17th century, and the present tower was built on its original foundation in 1960.",
+    "visit": "Look at the east window of the chancel from outside. Its lintel is made from a single stone. The porch by the north entrance dates to around 1630 and incorporates stone from the earlier tower. If the church is open, you can see reused stonework inside the porch.",
+    "access": "Drive or walk to Horne Kirke, Tornbyvej 11A, Horne, 9850 Hirtshals. The pin shows the church building. Follow local parking signs and continue along the churchyard path to the porch at the north entrance.",
+    "photoTip": "Use side light to bring out the joints between the granite blocks, or find a view that includes both the chancel and tower. Be considerate of churchyard visitors.",
+    "faq": [
+      {
+        "q": "Can I go inside the church?",
+        "a": "Ask the Horne and Asdal parish if you want to see the interior on a specific day. The granite walls, east window and tower can be viewed from outside."
+      }
+    ]
   }
 }

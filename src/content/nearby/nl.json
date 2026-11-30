@@ -582,5 +582,29 @@
         "a": "Het Noordzeepad verbindt Lønstrup via Harrerenden en Skallerup met Nørlev. Volg de markeringen en houd rekening met de omstandigheden op de dag van je wandeling."
       }
     ]
+  },
+  "christiansgave": {
+    "history": "Christiansgave is het oudste stadspark van Hjørring. De staat begon hier in 1821 een boomkwekerij. Zes jaar later werd het terrein beplant. Christian VIII schonk de aanplant in 1843 aan de stad. Later werden in het park onder meer grondwetsfeesten en zomermarkten gehouden.",
+    "visit": "Loop tussen oude beuken en eiken en let op de platanen die H. C. Andersen in 1859 in een reisverslag noemde. De lindelaan bij Skolegade is een goed vertrekpunt. Volg de parkpaden van de aangelegde delen naar de grotere bomen.",
+    "access": "Loop vanuit het centrum door het ijzeren hek aan Skolegade. De officiële kaart wijst het park aan bij Christiansgade. Kom je met de auto, volg dan de parkeerborden in de stad en loop het laatste stuk naar het park.",
+    "photoTip": "Gebruik de rijen linden om diepte in je foto te brengen. In het oudere deel kun je vanaf het pad de grote boomkronen van onderen fotograferen.",
+    "faq": [
+      {
+        "q": "Waar begin ik een korte wandeling?",
+        "a": "Ga door het hek aan Skolegade, loop door de lindelaan en volg de parkpaden zo ver als je wilt."
+      }
+    ]
+  },
+  "horne-kirke": {
+    "history": "Horne Kirke is in romaanse stijl gebouwd met behakte granietblokken. De parochie dateert de kerk vermoedelijk aan het begin van de twaalfde eeuw. De oudere toren stortte in de zeventiende eeuw in. De huidige toren werd in 1960 op het oorspronkelijke fundament gebouwd.",
+    "visit": "Bekijk van buiten het oostelijke koorraam. De latei erboven bestaat uit één steen. Het portaal bij de noordelijke ingang dateert van omstreeks 1630 en bevat stenen uit de vroegere toren. Als de kerk open is, kun je het hergebruikte metselwerk in het portaal van dichtbij zien.",
+    "access": "Rijd of loop naar Horne Kirke, Tornbyvej 11A, Horne, 9850 Hirtshals. De kaart wijst het kerkgebouw aan. Volg de plaatselijke parkeerborden en loop via het kerkhofpad naar het portaal bij de noordelijke ingang.",
+    "photoTip": "Strijklicht benadrukt de voegen tussen de granietblokken. Zoek vanaf het pad een hoek waarin je zowel het koor als de toren ziet en houd rekening met bezoekers van het kerkhof.",
+    "faq": [
+      {
+        "q": "Kan ik de kerk van binnen bekijken?",
+        "a": "Vraag bij de parochie Horne en Asdal na of je op de gewenste dag naar binnen kunt. De granieten muren, het koorraam en de toren zijn van buiten te bekijken."
+      }
+    ]
   }
 }

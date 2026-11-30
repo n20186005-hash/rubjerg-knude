@@ -40,6 +40,8 @@ export const managers = {
   'hellehoej-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/udsigtspunkt/?id=631B6112-B046-11E8-85B9-0242AC120015' },
   'odden-collection': { name: 'Fonden Victor Petersens Willumsen-samling', url: 'https://www.jfwillumsenodden.dk/' },
   'noerlev-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B9034-BF2E-11E7-BABC-0242AC120015' },
+  'christiansgave-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26994F86-A392-11EC-9E60-062AD32497BD' },
+  'horne-parish': { name: 'Horne og Asdal Pastorat', url: 'https://www.asdalkirke.dk/om-kirkerne/horne-kirke' },
   'kjul-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015' },
   'hjoerring-kommune': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD' },
   'hjoerring-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-catharina-kirke' },
@@ -65,6 +67,7 @@ export type NearbyPlace = {
   locality: string;
   kind: 'nature' | 'beach' | 'museum' | 'heritage';
   manager: keyof typeof managers | null;
+  hideManagerPlaceholder?: boolean;
   sources: string[];
   photo?: Photo | null;
   mapQuery?: string;
