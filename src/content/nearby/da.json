@@ -630,5 +630,29 @@
         "a": "Spørg Horne og Asdal Pastorat om adgang på den valgte dag. Våbenhusets bindingsværk og klokkestablen kan ses udefra."
       }
     ]
+  },
+  "tornby-kirke": {
+    "history": "Tornby Kirkes ældste dele er det romanske skib, kor og apsis. En runeindskrift i korets gamle kalkpuds peger på tiden omkring år 1200. Den blev fundet ved restaureringen i 1908 og er i dag beskyttet bag glas.",
+    "visit": "Se apsissen og den tilmurede syddør fra kirkegården. Hvis kirken er åben, kan du lede efter runerne på korets nordside og se kirkeskibet Juno. Modellen knytter sig til et norsk skib, der forliste ud for Tornby i 1849.",
+    "access": "Kør eller gå til Tornby Kirke, Nejstgårdvej 1, 9850 Hirtshals. Kortet viser selve kirken. Gå ad kirkegårdens sti til den nordlige indgang. Kommer du i bil, så følg den lokale skiltning for parkering.",
+    "photoTip": "Find en vinkel fra kirkegårdens sti, hvor den rundede apsis ses tydeligt. Undgå at fotografere besøgende ved grave eller under en kirkelig handling.",
+    "faq": [
+      {
+        "q": "Kan jeg regne med at se runeindskriften?",
+        "a": "Runerne sidder inde i koret. Spørg Tornby og Vidstrup Sogne om adgang den dag, du planlægger at komme."
+      }
+    ]
+  },
+  "sct-knuds-kilde": {
+    "history": "Sct. Knuds Kilde var et valfartssted i middelalderen. Kilden blev dækket til i 1887 og renset frem igen i 1903. Hjørring Kommune anlagde parken i 1904, og i 1909 blev den en mindepark med granitsten om Vendsyssels historie.",
+    "visit": "Gå en runde mellem dammene, den våde eng og de krogede bøge. Mindestenene giver et andet indblik i landskabet end stierne langs vandet. Friluftsteatret er også en del af parken, og en almindelig gåtur kræver ingen forestilling.",
+    "access": "Gå til parken fra Åstrupvej i det vestlige Hjørring. Kortet viser den officielle ankomst på Åstrupvej. Fortsæt til fods ad parkstierne mod dammene og mindestenene. Følg byens parkeringsskilte, hvis du kommer i bil.",
+    "photoTip": "Fotografér fra stien med en dam i forgrunden og træerne på den modsatte bred. Ved mindestenene kan skråt lys gøre bogstaverne tydeligere.",
+    "faq": [
+      {
+        "q": "Kan jeg besøge parken uden at se en forestilling?",
+        "a": "Ja. Dammene, stierne og mindestenene er selvstændige besøgssteder i parken. Se arrangørens opslag, hvis du vil til et bestemt arrangement."
+      }
+    ]
   }
 }

@@ -630,5 +630,29 @@
         "a": "Ask the Horne and Asdal parish about access on the day you intend to visit. The half-timbered porch and bell frame can be viewed from outside."
       }
     ]
+  },
+  "tornby-kirke": {
+    "history": "The Romanesque nave, chancel and apse are the oldest parts of Tornby Kirke. Runes in the chancel’s old lime plaster point to a date around 1200. The inscription was uncovered during restoration in 1908 and is now protected behind glass.",
+    "visit": "From the churchyard, look for the apse and the blocked south doorway. If the church is open, look for the runes on the north side of the chancel and the model ship Juno. The model is associated with a Norwegian vessel that was wrecked off Tornby in 1849.",
+    "access": "Drive or walk to Tornby Kirke at Nejstgårdvej 1, 9850 Hirtshals. The map marks the church building. Follow the churchyard path to the north entrance. If driving, follow the local parking signs.",
+    "photoTip": "Find a view from the churchyard path that shows the curve of the apse. Give people visiting graves or attending services space when taking photos.",
+    "faq": [
+      {
+        "q": "Can I count on seeing the rune inscription?",
+        "a": "The inscription is inside the chancel. Ask the Tornby and Vidstrup parishes whether the interior will be accessible on the day of your visit."
+      }
+    ]
+  },
+  "sct-knuds-kilde": {
+    "history": "Sct. Knuds Kilde was a place of pilgrimage in the Middle Ages. The spring was filled in in 1887 and uncovered again in 1903. Hjørring established the park in 1904, and in 1909 it became a memorial park with granite stones commemorating the history of Vendsyssel.",
+    "visit": "Walk among the ponds, wet meadow and crooked beeches. The memorial stones tell a different part of the story from the paths by the water. There is also an open-air theatre, and the park itself is worth a walk between performances.",
+    "access": "Approach from Åstrupvej in western Hjørring. The pin marks the official destination on that road. Continue on foot along the park paths towards the ponds and memorial stones. If arriving by car, follow the local parking signs.",
+    "photoTip": "Photograph from the path with a pond in the foreground and trees across the water. At the memorial stones, side light can make the lettering easier to see.",
+    "faq": [
+      {
+        "q": "Can I visit the park without attending a performance?",
+        "a": "Yes. The ponds, paths and memorial stones are part of an ordinary park visit. Check the organiser’s information if you are coming for a specific event."
+      }
+    ]
   }
 }

@@ -630,5 +630,29 @@
         "a": "Erkundigen Sie sich beim Pastorat Horne und Asdal nach dem Zugang am gewünschten Tag. Fachwerkvorhalle und Glockenstuhl sind von außen sichtbar."
       }
     ]
+  },
+  "tornby-kirke": {
+    "history": "Langhaus, Chor und Apsis sind die ältesten romanischen Teile der Tornby Kirke. Eine Runeninschrift im alten Kalkputz des Chors weist in die Zeit um 1200. Sie kam bei der Restaurierung 1908 zum Vorschein und ist heute durch eine Glasscheibe geschützt.",
+    "visit": "Betrachten Sie vom Friedhof aus die Apsis und die zugemauerte Südtür. Ist die Kirche geöffnet, suchen Sie auf der Nordseite des Chors nach den Runen und halten Sie nach dem Votivschiff Juno Ausschau. Das Modell erinnert an ein norwegisches Schiff, das 1849 vor Tornby sank.",
+    "access": "Fahren oder gehen Sie zur Tornby Kirke, Nejstgårdvej 1, 9850 Hirtshals. Der Kartenpunkt zeigt das Kirchengebäude. Folgen Sie dem Friedhofsweg zum Nordeingang. Beachten Sie bei der Anfahrt mit dem Auto die Parkschilder vor Ort.",
+    "photoTip": "Suchen Sie vom Friedhofsweg aus einen Winkel, der die Rundung der Apsis zeigt. Halten Sie beim Fotografieren Abstand zu Menschen an den Gräbern und zu Gottesdiensten.",
+    "faq": [
+      {
+        "q": "Kann ich die Runen bei meinem Besuch sehen?",
+        "a": "Die Inschrift befindet sich im Chor. Fragen Sie bei den Gemeinden Tornby und Vidstrup nach, ob die Kirche am gewünschten Tag zugänglich ist."
+      }
+    ]
+  },
+  "sct-knuds-kilde": {
+    "history": "Sct. Knuds Kilde war im Mittelalter ein Wallfahrtsort. Die Quelle wurde 1887 zugeschüttet und 1903 wieder freigelegt. Hjørring legte 1904 den Park an. Seit 1909 erinnern Granitsteine dort an Ereignisse und Personen aus Vendsyssel.",
+    "visit": "Spazieren Sie zwischen Teichen, Feuchtwiese und knorrigen Buchen. Die Gedenksteine erzählen eine andere Seite der Landschaft als die Wege am Wasser. Zum Park gehört auch eine Freilichtbühne. Die Wege lassen sich unabhängig vom Spielplan besuchen.",
+    "access": "Gehen Sie von der Åstrupvej im Westen von Hjørring in den Park. Der Kartenpunkt zeigt den offiziellen Zielpunkt an der Åstrupvej. Folgen Sie den Parkwegen zu den Teichen und Gedenksteinen. Beachten Sie bei Anreise mit dem Auto die örtliche Parkbeschilderung.",
+    "photoTip": "Fotografieren Sie vom Weg mit einem Teich im Vordergrund und den Bäumen am anderen Ufer. Seitliches Licht lässt die Schrift auf den Gedenksteinen deutlicher hervortreten.",
+    "faq": [
+      {
+        "q": "Kann ich den Park ohne Theaterbesuch erkunden?",
+        "a": "Ja. Teiche, Wege und Gedenksteine lassen sich bei einem Spaziergang anschauen. Für eine bestimmte Veranstaltung gelten die Angaben des Veranstalters."
+      }
+    ]
   }
 }

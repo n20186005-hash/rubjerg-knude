@@ -630,5 +630,29 @@
         "a": "Vraag bij de parochie Horne en Asdal naar de toegang op de dag waarop je wilt komen. Het vakwerkportaal en de klokkenstoel zijn van buiten te zien."
       }
     ]
+  },
+  "tornby-kirke": {
+    "history": "Het romaanse schip, het koor en de apsis zijn de oudste delen van Tornby Kirke. Een runeninscriptie in het oude kalkpleister van het koor wijst op de tijd rond 1200. De inscriptie kwam bij de restauratie van 1908 aan het licht en zit nu achter beschermend glas.",
+    "visit": "Bekijk vanaf het kerkhof de apsis en de dichtgemetselde zuiddeur. Is de kerk open, zoek dan de runen aan de noordkant van het koor en het scheepsmodel Juno. Het model houdt verband met een Noors schip dat in 1849 voor de kust bij Tornby verging.",
+    "access": "Rijd of loop naar Tornby Kirke aan Nejstgårdvej 1, 9850 Hirtshals. De kaart wijst het kerkgebouw aan. Loop via het kerkhofpad naar de ingang aan de noordkant. Volg bij aankomst met de auto de plaatselijke parkeerborden.",
+    "photoTip": "Zoek vanaf het kerkhofpad een hoek waarin de kromming van de apsis goed te zien is. Geef mensen bij de graven of tijdens een dienst de ruimte als je fotografeert.",
+    "faq": [
+      {
+        "q": "Kan ik de runen tijdens mijn bezoek zien?",
+        "a": "De inscriptie staat binnen in het koor. Vraag bij de parochies Tornby en Vidstrup of de kerk op de gewenste dag toegankelijk is."
+      }
+    ]
+  },
+  "sct-knuds-kilde": {
+    "history": "Sct. Knuds Kilde was in de middeleeuwen een bedevaartsoord. De bron werd in 1887 gedempt en in 1903 weer vrijgemaakt. Hjørring legde in 1904 het park aan. Sinds 1909 herinneren granieten gedenkstenen aan de geschiedenis van Vendsyssel.",
+    "visit": "Wandel tussen de vijvers, het natte grasland en de grillige beuken. De gedenkstenen vertellen een ander deel van het verhaal dan de paden langs het water. Het park heeft ook een openluchttheater. Voor een wandeling ben je niet afhankelijk van een voorstelling.",
+    "access": "Ga naar het park vanaf de Åstrupvej in het westen van Hjørring. De kaart wijst de officiële bestemming aan die weg aan. Loop verder over de parkpaden naar de vijvers en gedenkstenen. Volg bij aankomst met de auto de plaatselijke parkeerborden.",
+    "photoTip": "Fotografeer vanaf het pad met een vijver op de voorgrond en bomen aan de overkant. Strijklicht kan de letters op de gedenkstenen duidelijker maken.",
+    "faq": [
+      {
+        "q": "Kan ik het park bezoeken zonder naar een voorstelling te gaan?",
+        "a": "Ja. De vijvers, paden en gedenkstenen zijn tijdens een gewone wandeling te bekijken. Raadpleeg de organisator als je voor een specifieke activiteit komt."
+      }
+    ]
   }
 }

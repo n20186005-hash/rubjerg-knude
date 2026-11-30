@@ -710,5 +710,34 @@
       "https://sogn.dk/asdal",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/asdal-kirke-gdk594755"
     ]
+  },
+  {
+    "slug": "tornby-kirke",
+    "group": "hirtshals",
+    "name": "Tornby Kirke",
+    "locality": "Tornby",
+    "kind": "heritage",
+    "manager": "tornby-parish",
+    "mapQuery": "57.527244,9.9481799999",
+    "sources": [
+      "https://www.tornby-vidstrup-sogne.dk/kirker-og-garde/tornby-kirkes-historie",
+      "https://sogn.dk/tornby/",
+      "https://lex.dk/Tornby_Kirke",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tornby-kirke-gdk594746"
+    ]
+  },
+  {
+    "slug": "sct-knuds-kilde",
+    "group": "hjoerring",
+    "name": "Sct. Knuds Kilde",
+    "locality": "Hjørring",
+    "kind": "nature",
+    "manager": "knuds-kilde-municipality",
+    "mapQuery": "57.454025,9.971951",
+    "sources": [
+      "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26963AF8-A392-11EC-9E38-062AD32497BD",
+      "https://www.visitdenmark.dk/danmark/explore/sct-knuds-kilde-gdk642811",
+      "https://historiskatlas.dk/Sct._Knuds_Kilde_%2811820%29"
+    ]
   }
 ]
