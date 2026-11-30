@@ -738,5 +738,17 @@
         "a": "Kontakt Bindslev-Sørig Pastorat for at bekræfte adgangen til kirkerummet før besøget. Friserne og den tilmurede dør kan ses udefra."
       }
     ]
+  },
+  "soerig-kirke": {
+    "history": "Sørig Kirke blev bygget fra 1899 til 1901 efter tegninger af Vilhelm Ahlmann. Sognet fortæller, at befolkningen var vokset, og at vejen til kirken i Tversted var lang. Den nye kirke blev indviet 1. oktober 1901.",
+    "visit": "Se de buede felter under østvinduet og den lille tagrytter på den røde murstenskirke. Hvis kirken er åben, kan du kigge op på det tøndehvælvede træloft og se Palle Bruuns glasmosaik fra 1956 i rosetvinduet over alteret.",
+    "access": "Brug kirkens besøgsadresse Tuenvej 15, 9881 Bindslev, i Sørig. Kortet viser kirken. Gå fra vejen mod våbenhuset i vestenden, og følg den lokale skiltning, hvis du kommer i bil.",
+    "photoTip": "Fra adgangsstien kan du bruge skråt lys til at fremhæve de buede murfelter. Giv plads til andre besøgende.",
+    "faq": [
+      {
+        "q": "Kan jeg se glasmosaikken på en bestemt dag?",
+        "a": "Kontakt Bindslev-Sørig Pastorat for at få bekræftet adgang til kirkerummet. Østgavlens rosetvindue kan også ses udefra."
+      }
+    ]
   }
 }

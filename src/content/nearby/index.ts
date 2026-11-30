@@ -51,6 +51,7 @@ export const managers = {
   'tornby-bjerg-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/udsigtspunkt/?id=631B8502-B046-11E8-85B9-0242AC120015' },
   'vidstrup-parish': { name: 'Tornby og Vidstrup Sogne', url: 'https://www.tornby-vidstrup-sogne.dk/kirker-og-garde/vidstrup-kirkes-historie' },
   'bindslev-parish': { name: 'Bindslev-Sørig Pastorat', url: 'https://www.bindslev-soerig-kirker.dk/kirker/bindslev-kirke' },
+  'soerig-parish': { name: 'Bindslev-Sørig Pastorat', url: 'https://www.bindslev-soerig-kirker.dk/kirker/sorig-kirke' },
   'kjul-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015' },
   'hjoerring-kommune': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD' },
   'hjoerring-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-catharina-kirke' },

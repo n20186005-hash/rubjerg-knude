@@ -839,5 +839,18 @@
       "https://sogn.dk/bindslev",
       "https://lex.dk/Bindslev_Kirke"
     ]
+  },
+  {
+    "slug": "soerig-kirke",
+    "group": "tversted",
+    "name": "Sørig Kirke",
+    "locality": "Sørig",
+    "kind": "heritage",
+    "manager": "soerig-parish",
+    "mapQuery": "Sørig Kirke, Tuenvej 15, 9881 Bindslev, Denmark",
+    "sources": [
+      "https://www.bindslev-soerig-kirker.dk/kirker/sorig-kirke",
+      "https://lex.dk/S%C3%B8rig_Kirke"
+    ]
   }
 ]

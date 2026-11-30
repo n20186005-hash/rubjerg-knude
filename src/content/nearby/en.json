@@ -738,5 +738,17 @@
         "a": "Ask the Bindslev-Sørig parish about access to the interior before your visit. The brick friezes and the blocked door are visible from outside."
       }
     ]
+  },
+  "soerig-kirke": {
+    "history": "Sørig Kirke was built between 1899 and 1901 to designs by Vilhelm Ahlmann. The parish records that the settlement was growing and people had a long journey to church in Tversted. The new church was consecrated on 1 October 1901.",
+    "visit": "Look for the arched panels below the east window and the small spire on the roof of the red-brick church. If the church is open, look up at the barrel-vaulted timber ceiling and see Palle Bruun’s 1956 glass mosaic in the rose window above the altar.",
+    "access": "Use the church’s visitor address at Tuenvej 15, 9881 Bindslev, in Sørig. The map marks the church. Walk from the road towards the porch at the west end and follow local signs if arriving by car.",
+    "photoTip": "From the approach path, use side light to bring out the arched brick panels. Give other visitors room as you take photos.",
+    "faq": [
+      {
+        "q": "Can I see the glass mosaic on a particular day?",
+        "a": "Contact the Bindslev-Sørig parish to confirm interior access. The rose window in the east gable can also be seen from outside."
+      }
+    ]
   }
 }
