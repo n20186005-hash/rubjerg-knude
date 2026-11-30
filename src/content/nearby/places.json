@@ -593,5 +593,34 @@
       "https://naturparktolne.dk/friluftsliv",
       "https://www.fredninger.dk/fredning/baalhoeje/"
     ]
+  },
+  {
+    "slug": "hellehoej",
+    "group": "hirtshals",
+    "name": "Hellehøj",
+    "locality": "Bjergby",
+    "kind": "nature",
+    "manager": "hellehoej-municipality",
+    "mapQuery": "57.534257216741743,10.037153878511674",
+    "sources": [
+      "https://udinaturen.dk/facilitet/udsigtspunkt/?id=631B6112-B046-11E8-85B9-0242AC120015",
+      "https://udinaturen.dk/facilitet/p-plads/?id=631c8ccc-b046-11e8-85b9-0242ac120015",
+      "https://geovendia.dk/udsigtspunkter/helleh-j",
+      "https://www.fredninger.dk/fredning/hellehoej/"
+    ]
+  },
+  {
+    "slug": "herregaarden-odden",
+    "group": "tversted",
+    "name": "Herregården Odden",
+    "locality": "Mygdal",
+    "kind": "museum",
+    "manager": "odden-collection",
+    "mapQuery": "57.537064,10.0934998",
+    "sources": [
+      "https://www.jfwillumsenodden.dk/",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/herregaarden-odden-gdk594870",
+      "https://www.danskeherregaarde.dk/nutid/odden"
+    ]
   }
 ]

@@ -534,5 +534,29 @@
         "a": "Check the association’s current notices for public events and any summer refreshments. You can plan an outdoor visit to see the building and walk in the woods independently of the indoor programme."
       }
     ]
+  },
+  "hellehoej": {
+    "history": "Hellehøj rises to 89 metres above sea level on a moraine formed during the Ice Age. A Bronze Age burial mound once stood on the summit, though most of it has been dug away. The hill was also used as a beacon site and was protected in 1972.",
+    "visit": "On a clear day you can look towards Tannis Bay to the north, Rubjerg Knude to the west and Hjørring to the south. The open country makes the rolling contours easy to see. The granite block at the top marks a point used for land surveying.",
+    "access": "From Bjergby, take Brudehøjvej and then Hellehøjvej. The pin leads to the car park at the foot of the hill. Continue uphill on the path to the viewpoint. There is a table with benches by the car park.",
+    "photoTip": "Frame the rolling skyline for a panorama, or turn towards the coast. Keep to the path around the remains of the burial mound.",
+    "faq": [
+      {
+        "q": "Is the burial mound 89 metres tall?",
+        "a": "The 89 metres describe the summit’s elevation above sea level. The small rise on top of the moraine is what remains of the Bronze Age mound."
+      }
+    ]
+  },
+  "herregaarden-odden": {
+    "history": "The history of Herregården Odden can be traced to the 15th century, and its present buildings have roots in the 16th. The estate takes its name from the spit of land on which it once stood, surrounded by water. Victor Petersen’s Willumsen collection moved here from Ribe in 1989.",
+    "visit": "Look at J. F. Willumsen’s preparatory studies to see how he developed his finished works. The sketches are displayed in the rooms of the manor. The former kitchen serves as a café during the visitor season, and the courtyard gives a view of the buildings together.",
+    "access": "Drive to Oddenvej 31, Mygdal, 9800 Hjørring. The pin marks the manor approach. Coming from Skagen Landevej, there is a car park before the buildings. Follow the signs, then walk through the courtyard to the marked visitor entrance.",
+    "photoTip": "From the courtyard, look for a view that takes in the different wings of the manor. Ask staff about photography in the exhibition rooms.",
+    "faq": [
+      {
+        "q": "When can I usually see the collection?",
+        "a": "The regular visitor season runs from April to October. Check the collection’s website for opening times on the day you plan to visit."
+      }
+    ]
   }
 }

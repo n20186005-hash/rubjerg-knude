@@ -534,5 +534,29 @@
         "a": "Kijk bij de vereniging voor aangekondigde openbare activiteiten en eventuele zomerse horeca. Een bezoek aan de buitenkant en een boswandeling kun je los van het binnenprogramma plannen."
       }
     ]
+  },
+  "hellehoej": {
+    "history": "Hellehøj ligt 89 meter boven zeeniveau op een stuwwal uit de ijstijd. Op de top lag een grafheuvel uit de bronstijd, waarvan het grootste deel is afgegraven. De heuvel diende ook als plek voor een seinvuur en is sinds 1972 beschermd.",
+    "visit": "Bij helder weer zie je de Tannisbaai in het noorden, Rubjerg Knude in het westen en Hjørring in het zuiden. In het open landschap vallen de golvende heuvels goed op. Het granietblok op de top markeert een vast punt voor landmetingen.",
+    "access": "Rijd vanuit Bjergby via Brudehøjvej naar Hellehøjvej. De kaart wijst de parkeerplaats aan de voet van de heuvel aan. Volg vanaf daar het pad omhoog naar het uitzichtpunt. Bij de parkeerplaats staan een tafel en banken.",
+    "photoTip": "Gebruik de golvende horizon voor een panorama of draai de camera richting kust. Blijf bij de resten van de grafheuvel op het pad.",
+    "faq": [
+      {
+        "q": "Is de grafheuvel 89 meter hoog?",
+        "a": "De 89 meter geeft de hoogte van de top boven zeeniveau aan. Het kleine bultje boven op de stuwwal is wat er van de grafheuvel uit de bronstijd overblijft."
+      }
+    ]
+  },
+  "herregaarden-odden": {
+    "history": "De geschiedenis van landgoed Odden gaat terug tot de vijftiende eeuw en de huidige gebouwen hebben hun oorsprong in de zestiende. De naam verwijst naar de landtong waarop het landhuis vroeger door water was omgeven. De Willumsen-collectie van Victor Petersen verhuisde in 1989 van Ribe naar Odden.",
+    "visit": "Aan de voorbereidende studies zie je hoe J. F. Willumsen tot zijn uiteindelijke werken kwam. De schetsen hangen in de vertrekken van het landhuis. In het bezoekersseizoen dient de oude keuken als café. Vanaf de binnenplaats zie je de gebouwen in samenhang.",
+    "access": "Rijd naar Oddenvej 31, Mygdal, 9800 Hjørring. De kaart wijst de toegang tot het landgoed aan. Kom je vanaf Skagen Landevej, dan ligt vóór de gebouwen een parkeerterrein. Volg de borden en loop via de binnenplaats naar de aangegeven bezoekersingang.",
+    "photoTip": "Zoek vanaf de binnenplaats een hoek waarin meerdere vleugels van het landhuis in beeld komen. Vraag het personeel naar de fotoregels voor de expositieruimtes.",
+    "faq": [
+      {
+        "q": "Wanneer kan ik de collectie normaal bezoeken?",
+        "a": "Het reguliere bezoekersseizoen loopt van april tot en met oktober. Controleer op de website van de collectie de openingstijden voor je bezoekdag."
+      }
+    ]
   }
 }

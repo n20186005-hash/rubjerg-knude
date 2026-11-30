@@ -534,5 +534,29 @@
         "a": "Öffentliche Veranstaltungen und eine mögliche Sommerbewirtung finden Sie in den aktuellen Hinweisen des Vereins. Einen Spaziergang und die Besichtigung von außen können Sie unabhängig davon planen."
       }
     ]
+  },
+  "hellehoej": {
+    "history": "Hellehøj erreicht 89 Meter über dem Meeresspiegel und liegt auf einem eiszeitlichen Moränenhügel. Oben befand sich ein bronzezeitlicher Grabhügel, von dem der größte Teil abgetragen wurde. Die Anhöhe diente auch als Standort für Signalfeuer und steht seit 1972 unter Schutz.",
+    "visit": "Bei klarem Wetter reicht der Blick nach Norden bis zur Tannis Bucht, nach Westen bis Rubjerg Knude und nach Süden bis Hjørring. In der offenen Landschaft zeichnen sich die Hügel gut ab. Der Granitblock oben ist ein Festpunkt der Landesvermessung.",
+    "access": "Fahren Sie ab Bjergby über die Brudehøjvej zur Hellehøjvej. Der Kartenpunkt führt zum Parkplatz am Fuß des Hügels. Von dort gehen Sie auf dem Pfad bergauf zum Aussichtspunkt. Am Parkplatz stehen Tisch und Bänke.",
+    "photoTip": "Nutzen Sie die geschwungene Horizontlinie für ein Panorama oder richten Sie die Kamera zur Küste. Bleiben Sie am Grabhügelrest auf dem Pfad.",
+    "faq": [
+      {
+        "q": "Beziehen sich die 89 Meter auf den Grabhügel?",
+        "a": "Die Zahl bezeichnet die Höhe des Aussichtspunkts über dem Meer. Die kleine Erhebung oben auf dem Moränenhügel ist der Rest des bronzezeitlichen Grabs."
+      }
+    ]
+  },
+  "herregaarden-odden": {
+    "history": "Die Geschichte des Gutshofs Odden lässt sich bis ins 15. Jahrhundert zurückverfolgen. Die heutigen Gebäude gehen auf das 16. Jahrhundert zurück. Der Name erinnert an die Landzunge, auf der der Gutshof früher von Wasser umgeben lag. 1989 zog Victor Petersens Willumsen-Sammlung von Ribe nach Odden.",
+    "visit": "Die Vorstudien zeigen, welche Entscheidungen J. F. Willumsen auf dem Weg zum fertigen Werk traf. Die Skizzen sind in den Räumen des Herrenhauses ausgestellt. In der Besuchssaison dient die alte Küche als Café. Vom Hof aus lässt sich das Gebäudeensemble überblicken.",
+    "access": "Fahren Sie zur Oddenvej 31, Mygdal, 9800 Hjørring. Der Kartenpunkt zeigt die Zufahrt zum Gutshof. Von der Skagen Landevej aus liegt vor den Gebäuden ein Parkplatz. Folgen Sie der Beschilderung und gehen Sie von dort über den Hof zum ausgewiesenen Besuchereingang.",
+    "photoTip": "Suchen Sie im Hof einen Blickwinkel, der die Gebäudeflügel zusammen zeigt. Fragen Sie in den Ausstellungsräumen das Personal nach den Fotoregeln.",
+    "faq": [
+      {
+        "q": "Wann ist die Sammlung regulär zu sehen?",
+        "a": "Die reguläre Besuchssaison reicht von April bis Oktober. Prüfen Sie vor der Fahrt die Öffnungszeiten für Ihren Besuchstag auf der Website der Sammlung."
+      }
+    ]
   }
 }

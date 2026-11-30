@@ -534,5 +534,29 @@
         "a": "Brug foreningens aktuelle opslag til at finde offentlige arrangementer og eventuel sommerservering. En tur for at se bygningen udefra og gå i skoven kan planlægges uden at regne med indendørs adgang."
       }
     ]
+  },
+  "hellehoej": {
+    "history": "Hellehøj når 89 meter over havet og ligger på en morænebakke, som blev dannet under istiden. På toppen lå en gravhøj fra bronzealderen. Det meste af gravhøjen er gravet væk, og terrænet har også været brugt som bauneplads. Området blev fredet i 1972.",
+    "visit": "Fra toppen kan man i klart vejr se Tannis Bugt mod nord, Rubjerg Knude mod vest og Hjørring mod syd. Det åbne land gør det let at følge bakkernes konturer. Granitblokken ved toppen er et målepunkt, som har været brugt ved kortlægning.",
+    "access": "Kør via Bjergby, Brudehøjvej og Hellehøjvej. Kortet fører til p-pladsen ved bakkens fod. Herfra går du op ad stien til udsigtspunktet. Der er bord og bænke ved parkeringspladsen.",
+    "photoTip": "Brug den bølgede horisont til et bredt landskabsbillede, eller vend kameraet mod kysten. Bliv på stien ved resterne af gravhøjen.",
+    "faq": [
+      {
+        "q": "Er de 89 meter gravhøjens højde?",
+        "a": "De 89 meter angiver toppens højde over havet. Den lille forhøjning oven på bakken er resten af bronzealderens gravhøj."
+      }
+    ]
+  },
+  "herregaarden-odden": {
+    "history": "Herregården Oddens historie kan følges tilbage til 1400-tallet. De nuværende bygninger har rødder i 1500-tallet. Landskabet har givet stedet navn, fordi gården lå på en odde omgivet af vand. Victor Petersens Willumsen-samling flyttede fra Ribe til Odden i 1989.",
+    "visit": "Se, hvordan J.F. Willumsens forstudier viser de valg, der ligger bag et færdigt værk. Skitserne er udstillet i herregårdens rum. Det gamle køkken bruges som café i besøgssæsonen, og fra gårdspladsen kan du se bygningerne som helhed.",
+    "access": "Kør til Oddenvej 31, Mygdal, 9800 Hjørring. Kortet viser ankomsten til herregården. Fra Skagen Landevej ligger en parkeringsplads før bygningerne. Følg skiltningen, og gå derfra til gårdspladsen og den anviste besøgsindgang.",
+    "photoTip": "Se efter en vinkel fra gårdspladsen, hvor gårdrummet og bygningsfløjene hænger sammen. Spørg personalet om fotografering i udstillingsrummene.",
+    "faq": [
+      {
+        "q": "Hvornår kan man normalt se samlingen?",
+        "a": "Den ordinære besøgssæson løber fra april til oktober. Tjek samlingens egen hjemmeside for dagens åbningstid, inden du tager af sted."
+      }
+    ]
   }
 }
