@@ -654,5 +654,29 @@
         "a": "Ja. Dammene, stierne og mindestenene er selvstændige besøgssteder i parken. Se arrangørens opslag, hvis du vil til et bestemt arrangement."
       }
     ]
+  },
+  "tversted-kirke": {
+    "history": "Tversted Kirke begyndte som en romansk stenkirke med kor og skib af tilhuggede granitkvadre. Siden blev den forlænget mod vest. Det nuværende våbenhus mod nord er fra 1890 og står på en granitsokkel.",
+    "visit": "Se det omvendte dyrehoved, der er hugget ind i granitten under skibets vestligste vindue mod syd. Hvis kirken er åben, kan du se granitdøbefonten, de to messingdåbsfade og den firemastede skonnert Skjold, der hænger som kirkeskib.",
+    "access": "Brug sognets besøgsadresse Skagensvej 61, 9881 Bindslev, i Tversted. Kortet fører til kirken. Fra Skagensvej følger du adgangsstien gennem kirkegården til våbenhuset på nordsiden. Følg lokal skiltning, hvis du kommer i bil.",
+    "photoTip": "Fra kirkegårdens sti kan du få stendiget og granitmurene med i samme billede. Skråt lys gør det lettere at se relieffet på sydmuren.",
+    "faq": [
+      {
+        "q": "Kan jeg regne med at se dåbsfadene?",
+        "a": "Dåbsfadene er inde i kirken. Kontakt Tversted og Uggerby Sogne, hvis du vil se interiøret på en bestemt dag."
+      }
+    ]
+  },
+  "baalhoeje": {
+    "history": "De fire gravhøje ved Bålhøje syd for Dvergetvedvej stammer fra bronzealderen. Den største fik langt senere en anden funktion som bavnehøj. Naturpark Tolne beskriver, hvordan den blev brugt til at holde udkig efter fjendtlige skibe under Englandskrigene fra 1807 til 1814.",
+    "visit": "Fra stien ved højene kan man se østpå over terrænet ved Tolne. Læg mærke til de lave, runde højprofiler og overgangen mellem det åbne, enebærprægede landskab og skoven. Besøget kan være en kort afstikker til udsigten.",
+    "access": "Kør til parkeringspladsen på Dvergetvedvej lige øst for T-krydset ved Tolnevej. Kortet viser parkeringspladsen. Fortsæt til fods ad stien mod Bålhøje syd for vejen. Tolne Skovpavillon har sin egen adgang fra Bakkevej.",
+    "photoTip": "Fotografér højprofilerne fra stien med den østlige horisont bagved. Lad gravhøjenes overflader være i fred, og bliv på den eksisterende sti.",
+    "faq": [
+      {
+        "q": "Hvor begynder den korte tur til gravhøjene?",
+        "a": "Begynd ved Dvergetvedvej. Herfra kan du gå til udsigtspunktet og tilbage ad samme sti."
+      }
+    ]
   }
 }

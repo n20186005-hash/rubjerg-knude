@@ -739,5 +739,34 @@
       "https://www.visitdenmark.dk/danmark/explore/sct-knuds-kilde-gdk642811",
       "https://historiskatlas.dk/Sct._Knuds_Kilde_%2811820%29"
     ]
+  },
+  {
+    "slug": "tversted-kirke",
+    "group": "tversted",
+    "name": "Tversted Kirke",
+    "locality": "Tversted",
+    "kind": "heritage",
+    "manager": "tversted-parish",
+    "mapQuery": "Tversted Kirke, Skagensvej 61, 9881 Bindslev, Denmark",
+    "sources": [
+      "https://www.tversted-uggerby.dk/kirker-og-kirkegarde/tversted-kirke",
+      "https://sogn.dk/tversted/",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tversted-kirke-gdk599156"
+    ]
+  },
+  {
+    "slug": "baalhoeje",
+    "group": "tversted",
+    "name": "Bålhøje",
+    "locality": "Tolne",
+    "kind": "heritage",
+    "manager": null,
+    "mapQuery": "57.4785167,10.3316333",
+    "sources": [
+      "https://naturparktolne.dk/24-historier/23-baalhoeje",
+      "https://www.fredninger.dk/fredning/baalhoeje/",
+      "https://www.fredninger.dk/fredning/tolne-skov/",
+      "https://udinaturen.dk/rute/vandrerute/?routeid=CF98D5E8-9EEC-11EC-8329-062AD32497BD"
+    ]
   }
 ]

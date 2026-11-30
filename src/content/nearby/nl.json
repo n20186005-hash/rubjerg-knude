@@ -654,5 +654,29 @@
         "a": "Ja. De vijvers, paden en gedenkstenen zijn tijdens een gewone wandeling te bekijken. Raadpleeg de organisator als je voor een specifieke activiteit komt."
       }
     ]
+  },
+  "tversted-kirke": {
+    "history": "Tversted Kirke begon als romaanse stenen kerk met een koor en een schip van behakte granietblokken. Later werd de kerk naar het westen uitgebreid. Het huidige noordportaal dateert uit 1890 en staat op een granieten sokkel.",
+    "visit": "Zoek onder het meest westelijke raam aan de zuidkant naar de omgekeerde dierenkop in het graniet. Als de kerk open is, kun je het granieten doopvont, twee messing doopschalen en het model van de viermastige schoener Skjold bekijken.",
+    "access": "Gebruik het bezoekersadres van de parochie, Skagensvej 61, 9881 Bindslev, in Tversted. De kaart wijst de kerk aan. Volg vanaf Skagensvej het kerkhofpad naar het noordportaal. Kom je met de auto, volg dan de plaatselijke borden.",
+    "photoTip": "Breng vanaf het kerkhofpad de lage stenen muur en het graniet van de kerk samen in beeld. Strijklicht laat het reliëf op de zuidmuur beter uitkomen.",
+    "faq": [
+      {
+        "q": "Kan ik de doopschalen tijdens mijn bezoek zien?",
+        "a": "De schalen staan binnen. Vraag bij de parochies Tversted en Uggerby of je op de gewenste dag naar binnen kunt."
+      }
+    ]
+  },
+  "baalhoeje": {
+    "history": "De vier grafheuvels van Bålhøje ten zuiden van Dvergetvedvej stammen uit de bronstijd. De grootste kreeg veel later een nieuwe functie als seinheuvel. Volgens Naturpark Tolne werd hier tijdens de oorlogen tegen Groot-Brittannië van 1807 tot 1814 uitgekeken naar vijandelijke schepen.",
+    "visit": "Vanaf het pad bij de heuvels kijk je naar het oosten over het landschap rond Tolne. Let op de lage ronde heuvelprofielen en de overgang van open terrein met jeneverbesstruiken naar bos. Het uitzichtpunt leent zich voor een korte wandeling.",
+    "access": "Rijd naar de parkeerplaats op Dvergetvedvej, direct ten oosten van de T-splitsing met Tolnevej. De kaart markeert die parkeerplaats. Loop zuidwaarts over het voetpad naar de heuvels. Tolne Skovpavillon heeft een eigen toegang via Bakkevej.",
+    "photoTip": "Fotografeer de heuvelprofielen vanaf het pad met de oostelijke horizon erachter. Blijf op het bestaande pad om de grafheuvels te beschermen.",
+    "faq": [
+      {
+        "q": "Waar begint de korte wandeling naar de grafheuvels?",
+        "a": "Begin op Dvergetvedvej. Je kunt vanaf daar naar het uitzichtpunt lopen en langs hetzelfde pad terugkeren."
+      }
+    ]
   }
 }

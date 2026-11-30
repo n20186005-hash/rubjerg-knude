@@ -654,5 +654,29 @@
         "a": "Ja. Teiche, Wege und Gedenksteine lassen sich bei einem Spaziergang anschauen. Für eine bestimmte Veranstaltung gelten die Angaben des Veranstalters."
       }
     ]
+  },
+  "tversted-kirke": {
+    "history": "Tversted Kirke entstand als romanische Steinkirche mit Chor und Schiff aus behauenen Granitquadern. Später wurde die Kirche nach Westen verlängert. Die heutige Nordvorhalle stammt von 1890 und steht auf einem Granitsockel.",
+    "visit": "Suchen Sie unter dem westlichsten Fenster an der Südseite nach dem kopfstehenden Tierrelief im Granit. Ist die Kirche geöffnet, sind das Granittaufbecken, die beiden Messingschalen und der viermastige Modellschoner Skjold im Kirchenraum zu sehen.",
+    "access": "Nutzen Sie die Besucheradresse der Gemeinde, Skagensvej 61, 9881 Bindslev, in Tversted. Der Kartenpunkt führt zur Kirche. Gehen Sie von der Skagensvej über den Friedhofsweg zur Nordvorhalle. Beachten Sie bei der Anfahrt die Beschilderung vor Ort.",
+    "photoTip": "Vom Friedhofsweg aus lassen sich die Steinmauer und das Granitmauerwerk gemeinsam aufnehmen. Seitliches Licht hebt das Relief an der Südwand hervor.",
+    "faq": [
+      {
+        "q": "Kann ich die Taufschalen jederzeit sehen?",
+        "a": "Die Schalen befinden sich in der Kirche. Fragen Sie bei den Kirchengemeinden Tversted und Uggerby nach dem Zugang am gewünschten Tag."
+      }
+    ]
+  },
+  "baalhoeje": {
+    "history": "Die vier Grabhügel von Bålhøje südlich der Dvergetvedvej stammen aus der Bronzezeit. Der größte bekam viel später eine neue Aufgabe als Signalhügel. Der Naturpark Tolne berichtet, dass man dort während der Kriege gegen England von 1807 bis 1814 nach feindlichen Schiffen Ausschau hielt.",
+    "visit": "Vom Weg bei den Hügeln reicht der Blick nach Osten über die Landschaft von Tolne. Achten Sie auf die niedrigen, runden Hügelprofile und den Übergang von offenen Wacholderflächen zum Wald. Der Aussichtspunkt eignet sich für einen kurzen Abstecher.",
+    "access": "Fahren Sie zum Parkplatz an der Dvergetvedvej, unmittelbar östlich der Einmündung in die Tolnevej. Der Kartenpunkt zeigt den Parkplatz. Folgen Sie dem Fußweg zu den Hügeln südlich der Straße. Der Tolne Skovpavillon hat eine eigene Zufahrt über die Bakkevej.",
+    "photoTip": "Fotografieren Sie die Hügelprofile vom Weg mit dem östlichen Horizont im Hintergrund. Bleiben Sie auf dem vorhandenen Pfad und schonen Sie die Grabhügel.",
+    "faq": [
+      {
+        "q": "Wo beginnt der kurze Weg zu den Grabhügeln?",
+        "a": "Starten Sie an der Dvergetvedvej. Von dort können Sie zum Aussichtspunkt gehen und auf demselben Weg zurückkehren."
+      }
+    ]
   }
 }

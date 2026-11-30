@@ -654,5 +654,29 @@
         "a": "Yes. The ponds, paths and memorial stones are part of an ordinary park visit. Check the organiser’s information if you are coming for a specific event."
       }
     ]
+  },
+  "tversted-kirke": {
+    "history": "Tversted Kirke began as a Romanesque stone church with a chancel and nave built of dressed granite blocks. It was later extended westwards. The present north porch dates to 1890 and stands on a granite base.",
+    "visit": "Look for the upside-down animal head carved below the westernmost window on the south side of the nave. If the church is open, look for the granite font, two brass baptismal dishes and the four-masted model schooner Skjold.",
+    "access": "Use the parish’s visitor address at Skagensvej 61, 9881 Bindslev, in Tversted. The map marks the church. From Skagensvej, take the churchyard path to the porch on the north side. Follow local signs if arriving by car.",
+    "photoTip": "From the churchyard path, frame the low stone wall and the granite church together. Side light helps bring out the carving on the south wall.",
+    "faq": [
+      {
+        "q": "Can I count on seeing the baptismal dishes?",
+        "a": "The dishes are inside. Contact the Tversted and Uggerby parishes if you want to visit the interior on a particular day."
+      }
+    ]
+  },
+  "baalhoeje": {
+    "history": "The four burial mounds at Bålhøje, south of Dvergetvedvej, date from the Bronze Age. The largest later served as a beacon hill. Naturpark Tolne records its use as a lookout for hostile ships during the wars against Britain from 1807 to 1814.",
+    "visit": "From the path by the mounds, look east over the countryside around Tolne. Notice the low, rounded outlines of the mounds and where open, juniper-covered ground gives way to woodland. It makes a short visit focused on the viewpoint.",
+    "access": "Drive to the car park on Dvergetvedvej immediately east of the T-junction with Tolnevej. The map pin marks the car park. Continue on foot towards the mounds south of the road. Tolne Skovpavillon has its own approach from Bakkevej.",
+    "photoTip": "Frame the mound profiles from the path with the eastern skyline behind them. Keep to the established path to protect the mounds.",
+    "faq": [
+      {
+        "q": "Where does the short walk to the mounds start?",
+        "a": "Start on Dvergetvedvej. You can walk to the viewpoint from there and return on the same path."
+      }
+    ]
   }
 }
