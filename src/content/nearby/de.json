@@ -414,5 +414,29 @@
         "a": "Die Ausstellung erreichen Sie über die Søndergade, die Werkstatt über den Egevej. Prüfen Sie die Öffnungszeiten des jeweiligen Standorts beim Verein."
       }
     ]
+  },
+  "sct-olai-kirke": {
+    "history": "Die romanische Sct. Olai Kirke stammt aus der Mitte des 12. Jahrhunderts und ist dem norwegischen heiligen König Olav geweiht. Bei der Restaurierung 1966 wurden unter dem Kirchenboden Spuren eines älteren Holzbaus entdeckt.",
+    "visit": "Gehen Sie um die Kirche und vergleichen Sie die spätmittelalterliche Vorhalle mit dem romanischen Bau. Danach bietet sich ein Spaziergang zur Sct. Catharinæ Kirke im alten Stadtkern an.",
+    "access": "Gehen Sie zum Kircheneingang am Nørrebro 3, 9800 Hjørring. Verwenden Sie den vollständigen Kirchennamen, da der Friedhof ein eigenes Kartenziel hat.",
+    "photoTip": "Von der Straße aus lassen sich Vorhalle und Kirchenschiff schräg zusammen aufnehmen. Nehmen Sie bei Gottesdiensten Rücksicht.",
+    "faq": [
+      {
+        "q": "Wie erfahre ich, ob der Innenraum zugänglich ist?",
+        "a": "Den Gottesdienstplan und die Kontakte finden Sie bei Hjørring Bykirker. Fragen Sie beim Kirchenbüro nach, wenn Sie den Innenraum besichtigen möchten."
+      }
+    ]
+  },
+  "kaersgaard-strand": {
+    "history": "Kærsgård Strand liegt auf ehemaligem, heute höher gelegenem Meeresboden unter einer alten Küstenböschung. Laut Udinaturen tritt an deren Fuß Wasser aus. Dadurch entstehen dauerhaft feuchte Lebensräume neben den kalkreichen Dünen.",
+    "visit": "Auf dem Weg über die Dünen sehen Sie den Übergang vom Sand zum Röhricht am abgetrennten Abschnitt der Liver Å. Bleiben Sie in bewachsenen Bereichen auf den Wegen und halten Sie Abstand zu den Flussmündungen.",
+    "access": "Fahren Sie zum öffentlichen Parkplatz am Kjærsgaard Strandvej 19, 9850 Hirtshals. Von dort sind es laut VisitNordvestkysten 200 bis 300 Meter zum autofreien Strand. Die Karte markiert den Parkplatz.",
+    "photoTip": "Vom Strandzugang aus lassen sich die Dünen vor dem Skagerrak fotografieren. Bleiben Sie auf dem Weg und schonen Sie die Pflanzen.",
+    "faq": [
+      {
+        "q": "Kann ich bis auf den Strand fahren?",
+        "a": "Nein. Parken Sie bei den Dünen und gehen Sie zu Fuß weiter. Beachten Sie die Schilder und kehren Sie um, wenn Wind oder Wasser den Weg erschweren."
+      }
+    ]
   }
 }

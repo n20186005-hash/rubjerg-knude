@@ -414,5 +414,29 @@
         "a": "The outdoor display is reached from Søndergade and the workshop is on Egevej. Check the association’s opening information for the venue you intend to visit."
       }
     ]
+  },
+  "sct-olai-kirke": {
+    "history": "Sct. Olai Kirke is a Romanesque church from the mid-12th century, dedicated to the Norwegian saint and king Olaf. During the 1966 restoration, traces of an earlier timber church were found under the floor.",
+    "visit": "Walk around the exterior to see how the late medieval porch sits against the Romanesque building. Pair the visit with a walk to St Catherine’s Church in Hjørring’s old centre to compare the two buildings.",
+    "access": "Walk to the church entrance at Nørrebro 3, 9800 Hjørring. Use the full church name in your map, as the cemetery has a separate listing.",
+    "photoTip": "Frame the porch and nave together from an angle on the street. Leave space for people arriving for services.",
+    "faq": [
+      {
+        "q": "How can I check access to the interior?",
+        "a": "See Hjørring Bykirker for service times and contact information. Ask the church office before making a trip specifically to go inside."
+      }
+    ]
+  },
+  "kaersgaard-strand": {
+    "history": "Kærsgård Strand lies on a raised former seabed below an old coastal bluff. The Danish outdoor guide Udinaturen explains that water seeps out at the foot of the bluff, creating wet habitats beside the lime-rich dunes.",
+    "visit": "On the walk through the dunes, look for the transition from sand to reed beds near the cut-off section of the Liver Å. Stay on established paths through vegetation and keep clear of river outlets.",
+    "access": "Start at the public car park at Kjærsgaard Strandvej 19, 9850 Hirtshals. VisitNordvestkysten puts the walk to the car-free beach at about 200–300 metres. The map pin marks the car park.",
+    "photoTip": "Use the beach approach to frame the dunes against the Skagerrak. Keep to the path to avoid treading on dune plants.",
+    "faq": [
+      {
+        "q": "Can I drive onto the beach?",
+        "a": "No. Park by the dunes and finish on foot. Follow local signs and turn back if wind or water makes the passage difficult."
+      }
+    ]
   }
 }

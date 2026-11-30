@@ -414,5 +414,29 @@
         "a": "De buitenopstelling is bereikbaar via de Søndergade en de werkplaats ligt aan de Egevej. Controleer de openingstijden bij de vereniging voor de locatie die je wilt bezoeken."
       }
     ]
+  },
+  "sct-olai-kirke": {
+    "history": "Sct. Olai Kirke is een romaanse kerk uit het midden van de twaalfde eeuw, gewijd aan de Noorse heilige koning Olav. Bij de restauratie in 1966 werden onder de kerkvloer sporen van een oudere houten kerk ontdekt.",
+    "visit": "Loop rond de kerk en vergelijk het laatmiddeleeuwse portaal met de romaanse bouw. Wandel daarna naar de Sct. Catharinæ Kirke in het oude centrum om beide kerken te vergelijken.",
+    "access": "Loop naar de ingang van de kerk aan Nørrebro 3, 9800 Hjørring. Gebruik de volledige kerknaam op de kaart, want de begraafplaats heeft een eigen bestemming.",
+    "photoTip": "Zet het portaal en het kerkschip schuin vanaf de straat samen op de foto. Geef bezoekers van diensten de ruimte.",
+    "faq": [
+      {
+        "q": "Hoe weet ik of ik naar binnen kan?",
+        "a": "Kijk bij Hjørring Bykirker voor diensten en contactgegevens. Vraag het kerkbestuur vooraf naar toegang als je speciaal voor het interieur komt."
+      }
+    ]
+  },
+  "kaersgaard-strand": {
+    "history": "Kærsgård Strand ligt op een omhooggekomen oude zeebodem onder een voormalige kusthelling. Volgens Udinaturen komt onderaan de helling water naar buiten. Daardoor blijven delen naast de kalkrijke duinen nat.",
+    "visit": "Let tijdens de wandeling over de duinen op de overgang van zand naar riet langs het afgesneden deel van de Liver Å. Blijf in begroeid gebied op de paden en houd afstand van de riviermondingen.",
+    "access": "Vertrek vanaf de openbare parkeerplaats aan Kjærsgaard Strandvej 19, 9850 Hirtshals. Volgens VisitNordvestkysten is het 200 tot 300 meter lopen naar het autovrije strand. De kaart markeert de parkeerplaats.",
+    "photoTip": "Fotografeer vanaf het toegangspad de duinen met het Skagerrak op de achtergrond. Blijf op het pad om de duinplanten te sparen.",
+    "faq": [
+      {
+        "q": "Mag ik met de auto het strand op?",
+        "a": "Nee. Parkeer bij de duinen en loop verder. Volg de borden en keer om als wind of water de doorgang bemoeilijkt."
+      }
+    ]
   }
 }

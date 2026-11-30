@@ -454,5 +454,32 @@
       "https://www.loekkenminiby.dk/",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/loekken-miniby-gdk738133"
     ]
+  },
+  {
+    "slug": "sct-olai-kirke",
+    "group": "hjoerring",
+    "name": "Sct. Olai Kirke",
+    "locality": "Hjørring",
+    "kind": "heritage",
+    "manager": "sct-olai-parish",
+    "mapQuery": "Sct. Olai Kirke, Nørrebro 3, 9800 Hjørring, Denmark",
+    "sources": [
+      "https://www.hjorringbykirker.dk/sct-olai-kirke/om-sct-olai-kirke",
+      "https://www.hjorringbykirker.dk/sct-olai-kirke"
+    ]
+  },
+  {
+    "slug": "kaersgaard-strand",
+    "group": "hirtshals",
+    "name": "Kærsgård Strand",
+    "locality": "Hirtshals",
+    "kind": "beach",
+    "manager": "hjoerring-kommune",
+    "mapQuery": "57.524096210689812,9.881045013297365",
+    "sources": [
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/kaersgaard-strand-gdk1091611",
+      "https://udinaturen.dk/facilitet/p-plads/?id=646b9786-4d21-11e8-99ff-0242ac120015",
+      "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD"
+    ]
   }
 ]

@@ -414,5 +414,29 @@
         "a": "Udstillingen ligger ved Søndergade. Værkstedet har sin egen adresse på Egevej, så tjek foreningens åbningstider for det sted, du vil besøge."
       }
     ]
+  },
+  "sct-olai-kirke": {
+    "history": "Sct. Olai Kirke er en romansk kirke fra midten af 1100-tallet. Den er viet til den norske helgenkonge Olai. Ved restaureringen i 1966 fandt man spor efter en ældre trækirke under gulvet.",
+    "visit": "Gå rundt om kirken og læg mærke til, hvordan det senmiddelalderlige våbenhus føjer sig til den romanske bygning. Besøget kan kombineres med en gåtur til Sct. Catharinæ i den gamle bykerne.",
+    "access": "Gå til kirkens indgang på Nørrebro 3, 9800 Hjørring. Brug kirkens fulde navn i kortet, da kirkegården også har sin egen destination.",
+    "photoTip": "Tag et skråt billede fra gaden, så du får både våbenhuset og skibet med. Vis hensyn, hvis der er gudstjeneste.",
+    "faq": [
+      {
+        "q": "Hvordan tjekker jeg adgang til kirkerummet?",
+        "a": "Se gudstjenester og kontaktoplysninger hos Hjørring Bykirker. Spørg kirkekontoret, hvis adgang til det indre er vigtig for besøget."
+      }
+    ]
+  },
+  "kaersgaard-strand": {
+    "history": "Kærsgård Strand ligger på den hævede havbund neden for en gammel kystskrænt. Udinaturen beskriver, hvordan vand siver frem ved skræntens fod og skaber vedvarende fugtige levesteder nær de kalkrige klitter.",
+    "visit": "Brug turen over klitterne til at se overgangen fra sand til rørskov ved den afsnørede del af Liver Å. Bliv på de eksisterende stier i vegetationen, og hold afstand til åudløbene.",
+    "access": "Kør til den offentlige p-plads ved Kjærsgaard Strandvej 19, 9850 Hirtshals. Herfra er der ifølge VisitNordvestkysten 200–300 meter til den bilfri strand. Kortnålen viser p-pladsen.",
+    "photoTip": "Fra strandens adgangssti kan du indramme klitterne mod Skagerrak. Bliv på stien, så du ikke træder i den følsomme klitvegetation.",
+    "faq": [
+      {
+        "q": "Kan bilen komme helt ned på stranden?",
+        "a": "Nej. Parkér ved klitterne og gå resten af vejen. Følg de lokale skilte, og vend om, hvis vand eller vind gør passagen vanskelig."
+      }
+    ]
   }
 }
