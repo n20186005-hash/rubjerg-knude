@@ -486,5 +486,29 @@
         "a": "Outdoor access and machine-house access are separate. Check the operator’s information before making a trip to see the machinery."
       }
     ]
+  },
+  "slotved-skov": {
+    "history": "Slotved Skov lies just west of Sindal at the northern end of the Jyske Ås ridge. The woodland once belonged to the Baggesvogn estate. The deer park was established in 1972, and the state acquired the forest in 1988 to keep a public woodland close to town.",
+    "visit": "The roughly 2.5 km green loop passes through old deciduous woodland, alongside streams and hollow ways, and across a wetland boardwalk. The 6 km yellow loop covers more of the deer park and reaches more open viewpoints. Deer roam within the enclosure and may stay out of sight.",
+    "access": "Drive to the main car park at Astrupvej 183, 9870 Sindal. The pin marks the car park with an information board and toilets. Continue on foot from there to the start of the green and yellow routes.",
+    "photoTip": "At the woodland edge, frame the change from trees to open ground. If you see deer, stay on the path and use distance or a zoom lens.",
+    "faq": [
+      {
+        "q": "Is the green loop smooth throughout?",
+        "a": "No. It includes forest floor, tree roots and footbridges as well as gravel. Check the linked route description if the surface affects your visit."
+      }
+    ]
+  },
+  "kjul-strand": {
+    "history": "Kjul Strand is about six kilometres from Hirtshals, by the Kjul holiday-home area. The wide sandy beach sits between the Lilleheden and Uggerby coastal plantations, with dunes marking the transition from woodland to shore.",
+    "visit": "Walk the open shore and look towards Hirtshals harbour for ferries and fishing boats. There are toilets at the public beach access. Before going in the water, read the beach signs and check the municipality’s current bathing-water information.",
+    "access": "Take Kjulvej towards Kjul and use the public beach approach by Peter Hermansensvej 40, 9850 Hirtshals. The pin marks the access by the facilities. Follow the parking signs on arrival, then walk the remaining stretch onto the sand.",
+    "photoTip": "Point the camera towards Hirtshals to include the harbour entrance in a coastal shot. Use the open sand as foreground and keep clear of moving vehicles.",
+    "faq": [
+      {
+        "q": "What does Peter Hermansensvej 40 mark?",
+        "a": "It is the municipality’s address for the accessible toilet and a landmark at the beach approach. Follow the parking signs once you arrive."
+      }
+    ]
   }
 }

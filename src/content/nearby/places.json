@@ -535,5 +535,34 @@
       "https://visitvendsyssel.dk/gl-elvaerk/",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/fisketrappen-i-bindslev-gdk599013"
     ]
+  },
+  {
+    "slug": "slotved-skov",
+    "group": "hjoerring",
+    "name": "Slotved Skov",
+    "locality": "Sindal",
+    "kind": "nature",
+    "manager": "agency",
+    "mapQuery": "57.480230210789728,10.17631471795881",
+    "sources": [
+      "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/slotved-skov",
+      "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=9CA6A896-9FF2-4D92-80DB-725107CA9C3D",
+      "https://udinaturen.dk/facilitet/p-plads/?id=f742ee55-c8df-46cd-819e-0160c48c4010",
+      "https://udinaturen.dk/rute/vandrerute/?routeid=e5f14e60-63d8-4267-92d6-a9fa5168450a"
+    ]
+  },
+  {
+    "slug": "kjul-strand",
+    "group": "hirtshals",
+    "name": "Kjul Strand",
+    "locality": "Kjul",
+    "kind": "beach",
+    "manager": "kjul-municipality",
+    "mapQuery": "57.589343922,10.026879812",
+    "sources": [
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/kjul-strand-gdk640662",
+      "https://hjoerring.dk/borger/miljoe-og-natur/vand/badevand",
+      "https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015"
+    ]
   }
 ]

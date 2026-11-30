@@ -486,5 +486,29 @@
         "a": "De buitenlocatie en de machinehal hebben aparte toegang. Kijk vóór vertrek op de site van de centrale als je speciaal voor de machines komt."
       }
     ]
+  },
+  "slotved-skov": {
+    "history": "Slotved Skov ligt vlak ten westen van Sindal, aan de noordkant van de heuvelrug Jyske Ås. Het bos hoorde vroeger bij het landgoed Baggesvogn. Het hertenkamp werd in 1972 aangelegd. In 1988 kocht de staat het bos om een openbaar wandelgebied dicht bij het dorp te behouden.",
+    "visit": "De groene lus van ongeveer 2,5 km gaat door oud loofbos, langs beken en holle wegen en over een vlonder door moerassig terrein. De gele lus van 6 km bestrijkt een groter deel van het hertenkamp en biedt ruimere uitzichten. De herten lopen vrij rond binnen de omheining en laten zich niet altijd zien.",
+    "access": "Rijd naar de hoofdparkeerplaats bij Astrupvej 183, 9870 Sindal. De kaart markeert de parkeerplaats met informatiebord en toilet. Vanaf daar loop je naar het begin van de groene en gele routes.",
+    "photoTip": "Zoek aan de bosrand een plek waar bomen overgaan in open terrein. Zie je herten, fotografeer dan vanaf het pad en houd afstand.",
+    "faq": [
+      {
+        "q": "Is de groene lus overal vlak?",
+        "a": "Nee. Je komt behalve grind ook bosgrond, boomwortels en plankieren tegen. Bekijk de routebeschrijving als de ondergrond voor je bezoek van belang is."
+      }
+    ]
+  },
+  "kjul-strand": {
+    "history": "Kjul Strand ligt op ongeveer zes kilometer van Hirtshals, bij de vakantiehuizen van Kjul. Het brede zandstrand ligt tussen de kustbossen Lilleheden en Uggerby. Duinen vormen de overgang van het bos naar zee.",
+    "visit": "Wandel langs de open kust en kijk richting de haven van Hirtshals uit naar veerboten en vissersschepen. Bij de openbare strandtoegang zijn toiletten. Lees vóór het zwemmen de borden op het strand en bekijk de actuele zwemwaterinformatie van de gemeente.",
+    "access": "Volg de Kjulvej richting Kjul en gebruik de openbare strandtoegang bij Peter Hermansensvej 40, 9850 Hirtshals. De kaart markeert de toegang bij de voorzieningen. Volg de parkeerborden en loop het laatste stuk naar het zand.",
+    "photoTip": "Richt je camera op Hirtshals om de haveningang in beeld te krijgen. Gebruik het open zand als voorgrond en blijf uit de buurt van rijdende auto’s.",
+    "faq": [
+      {
+        "q": "Wat geeft Peter Hermansensvej 40 aan?",
+        "a": "De gemeente vermeldt dit adres voor het toegankelijke toilet bij de strandtoegang. Volg ter plaatse de aanwijzingen voor parkeren."
+      }
+    ]
   }
 }

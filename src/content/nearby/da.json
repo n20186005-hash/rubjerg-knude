@@ -486,5 +486,29 @@
         "a": "Udendørsområdet og adgangen til maskinbygningen er to forskellige dele af besøget. Tjek elværkets egen hjemmeside, før du tager af sted for at se maskinerne."
       }
     ]
+  },
+  "slotved-skov": {
+    "history": "Slotved Skov ligger umiddelbart vest for Sindal i den nordlige del af Jyske Ås. Skoven hørte tidligere til herregården Baggesvogn. Dyrehaven blev anlagt i 1972, og staten købte skoven i 1988 for at bevare et offentligt skovområde nær byen.",
+    "visit": "Den grønne rundtur på cirka 2,5 km går gennem gammel løvskov og forbi vandløb, hulveje og en træsti over sumpen. Den gule rundtur på 6 km følger en større del af dyrehaven og byder på længere udsyn. Hjortene går frit i indhegningen og kan være svære at få øje på.",
+    "access": "Kør til hovedparkeringen ved Astrupvej 183, 9870 Sindal. Kortet viser parkeringspladsen med informationstavle og toilet. Herfra går du til fods til starten af den grønne og den gule rute.",
+    "photoTip": "Brug skovbrynet til at indramme overgangen mellem træer og åbent land. Ser du hjorte, så fotografér fra stien og hold afstand.",
+    "faq": [
+      {
+        "q": "Er den grønne rute jævn hele vejen?",
+        "a": "Nej. Der er grus på dele af ruten, men også skovbund, rødder og gangbroer. Se Naturstyrelsens rutebeskrivelse, hvis underlaget er afgørende for dit besøg."
+      }
+    ]
+  },
+  "kjul-strand": {
+    "history": "Kjul Strand ligger omkring seks kilometer fra Hirtshals ved sommerhusområdet Kjul. Den brede sandstrand ligger mellem kystskovene Lilleheden og Uggerby, hvor klitterne danner overgangen fra skov til kyst.",
+    "visit": "Gå langs den åbne sandkyst, og kig mod Hirtshals Havn efter færger og fiskerbåde. Ved den offentlige strandadgang findes toiletter. Hvis du vil i vandet, så læs dagens information ved stranden og tjek kommunens badevandsoplysninger.",
+    "access": "Brug Kjulvej mod Kjul, og sigt efter den offentlige nedkørsel ved Peter Hermansensvej 40, 9850 Hirtshals. Kortet viser strandadgangen ved serviceområdet. Følg skiltene på stedet for parkering, og gå det sidste stykke ned til sandet.",
+    "photoTip": "Vend kameraet mod Hirtshals for at få havneindløbet med i et kystbillede. Brug den åbne strand som forgrund, og hold afstand til kørende biler.",
+    "faq": [
+      {
+        "q": "Hvad viser adressen Peter Hermansensvej 40?",
+        "a": "Det er kommunens adresse for strandens handicaptoilet og et pejlemærke ved adgangen. Følg de lokale parkeringsskilte."
+      }
+    ]
   }
 }

@@ -486,5 +486,29 @@
         "a": "Der Außenbereich und das Maschinenhaus sind getrennte Besuchsteile. Prüfen Sie die Hinweise des Kraftwerks vor der Fahrt, wenn Sie die Maschinen sehen möchten."
       }
     ]
+  },
+  "slotved-skov": {
+    "history": "Slotved Skov liegt westlich von Sindal im Norden des Höhenzugs Jyske Ås. Der Wald gehörte einst zum Gut Baggesvogn. Das Wildgehege entstand 1972. 1988 erwarb der Staat den Wald, um ein öffentlich zugängliches Waldgebiet in Stadtnähe zu erhalten.",
+    "visit": "Die etwa 2,5 km lange grüne Runde führt durch alten Laubwald, an Bächen und Hohlwegen vorbei und über einen Holzsteg durch das Feuchtgebiet. Die 6 km lange gelbe Runde erschließt einen größeren Teil des Wildgeheges und bietet weitere Ausblicke. Die Hirsche bewegen sich frei im Gehege und sind nicht immer zu sehen.",
+    "access": "Fahren Sie zum Hauptparkplatz an der Astrupvej 183, 9870 Sindal. Der Kartenpunkt zeigt den Parkplatz mit Informationstafel und Toilette. Von hier gehen Sie zu Fuß zum Start der grünen und der gelben Runde.",
+    "photoTip": "Fotografieren Sie am Waldrand den Übergang zwischen Bäumen und offenem Gelände. Bleiben Sie auf dem Weg und halten Sie Abstand, wenn Sie Hirsche sehen.",
+    "faq": [
+      {
+        "q": "Ist die grüne Runde durchgehend eben?",
+        "a": "Nein. Neben Schotter gibt es Waldboden, Baumwurzeln und Holzstege. Hinweise zur Wegbeschaffenheit finden Sie in der verlinkten Routenbeschreibung."
+      }
+    ]
+  },
+  "kjul-strand": {
+    "history": "Kjul Strand liegt rund sechs Kilometer von Hirtshals entfernt am Ferienhausgebiet Kjul. Der breite Sandstrand liegt zwischen den Küstenwäldern Lilleheden und Uggerby. Die Dünen bilden den Übergang vom Wald zum Meer.",
+    "visit": "Spazieren Sie am offenen Sandstrand entlang und halten Sie in Richtung Hirtshals nach Fähren und Fischerbooten Ausschau. Am öffentlichen Strandzugang gibt es Toiletten. Vor dem Baden helfen die Hinweise vor Ort und die Badeinformationen der Gemeinde bei der Entscheidung.",
+    "access": "Fahren Sie auf der Kjulvej nach Kjul und orientieren Sie sich an der öffentlichen Zufahrt bei Peter Hermansensvej 40, 9850 Hirtshals. Der Kartenpunkt zeigt den Strandzugang bei den Sanitäranlagen. Beachten Sie die örtliche Parkbeschilderung und gehen Sie das letzte Stück zum Sand zu Fuß.",
+    "photoTip": "Richten Sie die Kamera nach Hirtshals, um die Hafeneinfahrt in die Küstenaufnahme einzubeziehen. Nutzen Sie den Sand als Vordergrund und halten Sie Abstand zu fahrenden Autos.",
+    "faq": [
+      {
+        "q": "Wofür steht die Adresse Peter Hermansensvej 40?",
+        "a": "Die Gemeinde gibt dort die barrierefreie Toilette am Strandzugang an. Achten Sie beim Parken auf die örtlichen Schilder."
+      }
+    ]
   }
 }
