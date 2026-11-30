@@ -606,5 +606,29 @@
         "a": "Kontakt Horne og Asdal Pastorat, hvis du vil se kirkerummet på en bestemt dag. Granitmurene, korets østvindue og tårnet kan ses udefra."
       }
     ]
+  },
+  "katsig-bakker": {
+    "history": "Katsig Bakker ligger på grænsen mellem Frederikshavn og Hjørring kommuner. Den vestlige del blev fredet i 1935 for at bevare kombinationen af bøgeskov og hede. Bakkerne hører til det kuperede morænelandskab, der også omfatter Tolne Bakker.",
+    "visit": "Den afmærkede blå rute er 1,8 km lang og går over et højdedrag med udsigt over Vendsyssel. Undervejs veksler trampesti og små gangbroer. En kort tur fra parkeringspladsen fører til Sankt Jørgens Kilde, en tidligere helligkilde med en mindesten ved stedet.",
+    "access": "Kør ad Katsigvej til den markerede parkeringsplads ved starten af den blå rute. Fortsæt til fods fra parkeringspladsens ruteskilt og følg de blå markeringer. Kig på skiltningen, hvor vandrestier og mountainbikespor mødes.",
+    "photoTip": "Fotografér fra stien, hvor enebær og lyng åbner udsigten mod bakkerne. Find fast fodfæste på stien, inden du tager billedet, da der er rødder og ujævnheder.",
+    "faq": [
+      {
+        "q": "Er den blå tur en jævn spadseretur?",
+        "a": "Ruten er kort, men har stejle passager, rødder og gangbroer. Vælg sko efter vejret, og se rutebeskrivelsen, hvis underlaget er afgørende."
+      }
+    ]
+  },
+  "asdal-kirke": {
+    "history": "Asdal Kirke nævnes første gang i skriftlige kilder i 1472. Sognet daterer den til omkring midten af 1400-tallet og beskriver den som et muligt kapel for Asdal Hovedgård. Den rektangulære bygning rummer kor og skib i samme rum.",
+    "visit": "Se det særprægede våbenhus i bindingsværk og den fritstående klokkestabel, som kirken har i stedet for et tårn. Hvis kirken er åben, kan du inde se, hvordan kor og skib hænger sammen uden en korbue.",
+    "access": "Kør eller gå til Asdal Kirke på Allingdamvej 75, 9850 Hirtshals. Kortet viser kirken. Følg lokal skiltning, og gå fra vejen ad kirkegårdens sti til våbenhuset. Den offentlige sti til Asdal Voldanlæg begynder et andet sted ved Allingdamvej 22.",
+    "photoTip": "Fra kirkegårdens sti kan du få bindingsværket og klokkestablen med i samme serie. Tag hensyn til andre besøgende på kirkegården.",
+    "faq": [
+      {
+        "q": "Kan jeg planlægge at se kirken indvendigt?",
+        "a": "Spørg Horne og Asdal Pastorat om adgang på den valgte dag. Våbenhusets bindingsværk og klokkestablen kan ses udefra."
+      }
+    ]
   }
 }

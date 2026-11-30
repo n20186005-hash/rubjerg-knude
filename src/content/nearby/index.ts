@@ -42,6 +42,8 @@ export const managers = {
   'noerlev-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B9034-BF2E-11E7-BABC-0242AC120015' },
   'christiansgave-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26994F86-A392-11EC-9E60-062AD32497BD' },
   'horne-parish': { name: 'Horne og Asdal Pastorat', url: 'https://www.asdalkirke.dk/om-kirkerne/horne-kirke' },
+  'frederikshavn-nature': { name: 'Frederikshavn Kommune', url: 'https://natur.frederikshavn.dk/besoeg-naturen/skove/skovene/katsig-bakker' },
+  'asdal-parish': { name: 'Horne og Asdal Pastorat', url: 'https://www.asdalkirke.dk/om-kirkerne/asdal-kirke' },
   'kjul-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015' },
   'hjoerring-kommune': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD' },
   'hjoerring-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-catharina-kirke' },

@@ -606,5 +606,29 @@
         "a": "Fragen Sie beim Pastorat Horne und Asdal nach, wenn Sie das Innere an einem bestimmten Tag sehen möchten. Granitmauern, Chorfenster und Turm sind von außen sichtbar."
       }
     ]
+  },
+  "katsig-bakker": {
+    "history": "Katsig Bakker liegt an der Grenze der Gemeinden Frederikshavn und Hjørring. Der westliche Teil steht seit 1935 unter Schutz, um die Verbindung aus Buchenwald und Heide zu erhalten. Die Hügel gehören zur eiszeitlichen Moränenlandschaft rund um Tolne.",
+    "visit": "Der markierte blaue Wanderweg ist 1,8 km lang und führt über einen Höhenzug mit Blick über Vendsyssel. Schmale Pfade wechseln sich mit kleinen Holzstegen ab. Vom Parkplatz führt ein kurzer Weg zur ehemaligen Heilquelle Sankt Jørgens Kilde mit einem Gedenkstein.",
+    "access": "Fahren Sie über die Katsigvej zum markierten Parkplatz am Start des blauen Wegs. Gehen Sie ab dem Routenschild den blauen Markierungen nach. Achten Sie an Kreuzungen mit dem Mountainbike-Trail auf die Beschilderung.",
+    "photoTip": "Fotografieren Sie vom Weg aus dort, wo Wacholder und Heide den Blick auf die Hügel freigeben. Suchen Sie wegen der Wurzeln und Bodenunebenheiten festen Stand auf dem Weg.",
+    "faq": [
+      {
+        "q": "Ist der blaue Weg eben?",
+        "a": "Er ist kurz, enthält aber steile Abschnitte, Wurzeln und Holzstege. Wählen Sie Schuhe passend zum Wetter und prüfen Sie bei Bedarf die genaue Wegbeschreibung."
+      }
+    ]
+  },
+  "asdal-kirke": {
+    "history": "Asdal Kirke ist 1472 erstmals schriftlich belegt. Die Kirchengemeinde datiert den Bau etwa auf die Mitte des 15. Jahrhunderts und nennt eine mögliche Nutzung als Kapelle des Gutshofs Asdal. Chor und Schiff liegen in einem gemeinsamen rechteckigen Raum.",
+    "visit": "Sehen Sie sich die Vorhalle aus Fachwerk und den freistehenden Glockenstuhl an. Einen Kirchturm gibt es hier nicht. Falls die Kirche geöffnet ist, können Sie innen sehen, wie Chor und Schiff ohne Chorbogen ineinander übergehen.",
+    "access": "Fahren oder gehen Sie zur Asdal Kirke an der Allingdamvej 75, 9850 Hirtshals. Der Kartenpunkt zeigt die Kirche. Beachten Sie die Schilder vor Ort und folgen Sie vom Straßenrand dem Friedhofsweg zur Vorhalle. Der öffentliche Weg zur mittelalterlichen Wallanlage beginnt bei Allingdamvej 22.",
+    "photoTip": "Fotografieren Sie vom Friedhofsweg aus das Fachwerk und den Glockenstuhl als zwei Ansichten derselben Kirche. Nehmen Sie dabei Rücksicht auf andere Besucher.",
+    "faq": [
+      {
+        "q": "Kann ich eine Innenbesichtigung einplanen?",
+        "a": "Erkundigen Sie sich beim Pastorat Horne und Asdal nach dem Zugang am gewünschten Tag. Fachwerkvorhalle und Glockenstuhl sind von außen sichtbar."
+      }
+    ]
   }
 }

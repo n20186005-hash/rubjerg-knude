@@ -606,5 +606,29 @@
         "a": "Ask the Horne and Asdal parish if you want to see the interior on a specific day. The granite walls, east window and tower can be viewed from outside."
       }
     ]
+  },
+  "katsig-bakker": {
+    "history": "Katsig Bakker lies on the boundary between Frederikshavn and Hjørring municipalities. Its western section was protected in 1935 for the mix of beech woodland and heath. The hills are part of the glacial moraine landscape around Tolne.",
+    "visit": "The marked blue walking route is 1.8 km long and crosses a ridge with views across Vendsyssel. Narrow paths alternate with small footbridges. A short walk from the car park leads to Sankt Jørgens Kilde, a former holy spring with a memorial stone nearby.",
+    "access": "Follow Katsigvej to the mapped car park at the blue trailhead. Walk from the route sign at the car park and follow the blue markings. Check the signs where the walking paths meet the mountain-bike trail.",
+    "photoTip": "Frame the hills where the juniper and heather open up the view. Find steady footing on the path before taking a photo, as there are roots and uneven ground.",
+    "faq": [
+      {
+        "q": "Is the blue route an easy, level walk?",
+        "a": "It is short but has steep sections, roots and footbridges. Wear shoes suited to the weather and check the route description if the surface affects your visit."
+      }
+    ]
+  },
+  "asdal-kirke": {
+    "history": "Asdal Kirke first appears in written records in 1472. The parish places its construction around the middle of the 15th century and describes it as a possible chapel for Asdal Hovedgård. The chancel and nave share one rectangular room.",
+    "visit": "Look for the half-timbered porch and the freestanding bell frame, which serves in place of a church tower. If the church is open, notice how the chancel and nave form one space without a chancel arch.",
+    "access": "Drive or walk to Asdal Kirke at Allingdamvej 75, 9850 Hirtshals. The pin marks the church. Follow local signs and walk from the road along the churchyard path to the porch. The public trail to the Asdal earthworks begins separately by Allingdamvej 22.",
+    "photoTip": "Photograph the timber framing and the bell frame from the churchyard path. Be considerate of people visiting the churchyard.",
+    "faq": [
+      {
+        "q": "Can I plan to see the interior?",
+        "a": "Ask the Horne and Asdal parish about access on the day you intend to visit. The half-timbered porch and bell frame can be viewed from outside."
+      }
+    ]
   }
 }

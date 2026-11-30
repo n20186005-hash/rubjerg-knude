@@ -606,5 +606,29 @@
         "a": "Vraag bij de parochie Horne en Asdal na of je op de gewenste dag naar binnen kunt. De granieten muren, het koorraam en de toren zijn van buiten te bekijken."
       }
     ]
+  },
+  "katsig-bakker": {
+    "history": "Katsig Bakker ligt op de grens van de gemeenten Frederikshavn en Hjørring. Het westelijke deel werd in 1935 beschermd vanwege de combinatie van beukenbos en heide. De heuvels maken deel uit van het morenelandschap rond Tolne.",
+    "visit": "De gemarkeerde blauwe wandelroute is 1,8 km lang en loopt over een heuvelrug met uitzicht over Vendsyssel. Smalle paden worden afgewisseld met kleine voetbruggen. Vanaf de parkeerplaats kun je kort wandelen naar de voormalige heilige bron Sankt Jørgens Kilde, met een gedenksteen bij de bron.",
+    "access": "Rijd via Katsigvej naar de gemarkeerde parkeerplaats bij het begin van de blauwe route. Loop vanaf het routebord en volg de blauwe markeringen. Let op de borden waar wandelpaden en het mountainbikepad elkaar kruisen.",
+    "photoTip": "Fotografeer vanaf het pad op een plek waar jeneverbesstruiken en heide zicht bieden op de heuvels. Zoek op het pad een stevige plek om te staan tussen wortels en oneffenheden.",
+    "faq": [
+      {
+        "q": "Is de blauwe route vlak?",
+        "a": "De route is kort, maar heeft steile stukken, boomwortels en voetbruggen. Kies schoenen die bij het weer passen en bekijk zo nodig de routebeschrijving."
+      }
+    ]
+  },
+  "asdal-kirke": {
+    "history": "Asdal Kirke wordt in 1472 voor het eerst schriftelijk genoemd. De parochie dateert de bouw rond het midden van de vijftiende eeuw en noemt een mogelijke functie als kapel van landgoed Asdal. Het koor en het schip delen één rechthoekige ruimte.",
+    "visit": "Bekijk het vakwerkportaal en de vrijstaande klokkenstoel die hier de plaats van een toren inneemt. Als de kerk open is, valt binnen op dat het koor en het schip zonder koorboog één geheel vormen.",
+    "access": "Rijd of loop naar Asdal Kirke aan Allingdamvej 75, 9850 Hirtshals. De kaart wijst de kerk aan. Volg de borden ter plaatse en loop vanaf de weg via het kerkhofpad naar het portaal. Het openbare pad naar de historische wallen van Asdal begint apart bij Allingdamvej 22.",
+    "photoTip": "Fotografeer het vakwerk en de klokkenstoel vanaf het kerkhofpad. Houd rekening met andere bezoekers van het kerkhof.",
+    "faq": [
+      {
+        "q": "Kan ik de kerk van binnen bekijken?",
+        "a": "Vraag bij de parochie Horne en Asdal naar de toegang op de dag waarop je wilt komen. Het vakwerkportaal en de klokkenstoel zijn van buiten te zien."
+      }
+    ]
   }
 }

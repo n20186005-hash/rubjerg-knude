@@ -681,5 +681,34 @@
       "https://sogn.dk/horne-hjoerring",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/horne-kirke-gdk595035"
     ]
+  },
+  {
+    "slug": "katsig-bakker",
+    "group": "tversted",
+    "name": "Katsig Bakker",
+    "locality": "Frederikshavn · Hjørring",
+    "kind": "nature",
+    "manager": "frederikshavn-nature",
+    "mapQuery": "57.449774842424752,10.342573745026106",
+    "sources": [
+      "https://natur.frederikshavn.dk/besoeg-naturen/skove/skovene/katsig-bakker",
+      "https://naturparktolne.dk/24-historier/24-katsig-bakker",
+      "https://udinaturen.dk/rute/vandrerute/?routeid=804cec42-be48-11e7-93aa-0242ac120015",
+      "https://udinaturen.dk/facilitet/p-plads/?id=4ce47376-e56a-4e4d-a811-76432cf340c6"
+    ]
+  },
+  {
+    "slug": "asdal-kirke",
+    "group": "hirtshals",
+    "name": "Asdal Kirke",
+    "locality": "Asdal",
+    "kind": "heritage",
+    "manager": "asdal-parish",
+    "mapQuery": "57.553760292,10.030338135",
+    "sources": [
+      "https://www.asdalkirke.dk/om-kirkerne/asdal-kirke",
+      "https://sogn.dk/asdal",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/asdal-kirke-gdk594755"
+    ]
   }
 ]
