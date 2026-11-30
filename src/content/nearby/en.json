@@ -390,5 +390,29 @@
         "a": "Use the Tverstedsøerne car park and continue on foot. Cars are not allowed on the access to Østerklit."
       }
     ]
+  },
+  "loenstrup-kirke": {
+    "history": "Lønstrup Church was built from 1926 to 1928 to designs by Valdemar Schmidt and Charles Jensen. It was consecrated in 1928, and the tower reached its full height in 1939.",
+    "visit": "Start with the tower outside. If the church is open, look for the model ship Haabet and the sailors’ memorial plaque brought from Mårup Church. The churchyard referred to on the plaque is at Mårup.",
+    "access": "Walk from central Lønstrup to the churchyard entrance at Lønstrup Kirkevej 8, 9800 Hjørring. Use the full church name and address for directions.",
+    "photoTip": "Frame the tower and nave together from near the entrance. Leave room for people visiting graves and attending services.",
+    "faq": [
+      {
+        "q": "When can I visit the interior?",
+        "a": "The parish says the church opens while staff are at work in the churchyard. Contact the parish first if seeing the interior is important to your visit."
+      }
+    ]
+  },
+  "loekken-miniby": {
+    "history": "The Løkken Miniby Association is recreating the coastal town as it looked around 1900 at a scale of 1:10. The models follow the original street layout so you can see how the buildings related to one another.",
+    "visit": "Walk around the outdoor display in Vendsyssels Plantage. Compare roof shapes and look closely at how small bricks and tiles reproduce details of the local buildings.",
+    "access": "Use the outdoor exhibition entrance at Søndergade 46, 9480 Løkken. The model-building workshop is at Egevej 49 and keeps separate opening hours.",
+    "photoTip": "Photograph at model-house level to frame an entire street. Stay on the visitor path to protect the small buildings.",
+    "faq": [
+      {
+        "q": "Are the exhibition and workshop at the same address?",
+        "a": "The outdoor display is reached from Søndergade and the workshop is on Egevej. Check the association’s opening information for the venue you intend to visit."
+      }
+    ]
   }
 }

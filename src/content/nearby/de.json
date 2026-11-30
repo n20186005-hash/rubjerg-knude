@@ -390,5 +390,29 @@
         "a": "Parken Sie bei den Tverstedsøerne und gehen Sie zu Fuß weiter. Die Zufahrt nach Østerklit mit dem Auto ist gesperrt."
       }
     ]
+  },
+  "loenstrup-kirke": {
+    "history": "Die Kirche in Lønstrup entstand von 1926 bis 1928 nach Plänen von Valdemar Schmidt und Charles Jensen. Sie wurde 1928 eingeweiht. Der Turm erreichte 1939 seine volle Höhe.",
+    "visit": "Sehen Sie sich zuerst den Turm von außen an. Ist die Kirche geöffnet, achten Sie auf das Schiffsmodell Haabet und die aus Mårup übernommene Gedenktafel für Seeleute. Der auf der Tafel erwähnte Friedhof liegt in Mårup.",
+    "access": "Gehen Sie vom Ortskern zum Friedhofseingang am Lønstrup Kirkevej 8, 9800 Hjørring. Nutzen Sie den vollständigen Kirchennamen und die Adresse zur Navigation.",
+    "photoTip": "Vom Eingang können Sie den Turm und das Kirchenschiff im selben Bild festhalten. Nehmen Sie Rücksicht auf Gottesdienste und Friedhofsbesucher.",
+    "faq": [
+      {
+        "q": "Wann kann ich die Kirche betreten?",
+        "a": "Nach Angaben des Pastorats öffnet die Kirche, wenn Personal auf dem Friedhof arbeitet. Erkundigen Sie sich vorher, falls Ihnen der Innenbesuch wichtig ist."
+      }
+    ]
+  },
+  "loekken-miniby": {
+    "history": "Der Verein Løkken Miniby rekonstruiert den Küstenort um 1900 im Maßstab 1:10. Die Gebäude stehen entsprechend dem historischen Straßenverlauf zueinander.",
+    "visit": "Spazieren Sie durch die Freiluftausstellung in der Vendsyssels Plantage. Vergleichen Sie Dachformen und achten Sie darauf, wie die kleinen Ziegel die Bauweise der Häuser nachbilden.",
+    "access": "Der Zugang zur Ausstellung liegt an der Søndergade 46, 9480 Løkken. Die Werkstatt für den Modellbau befindet sich am Egevej 49 und hat eigene Öffnungszeiten.",
+    "photoTip": "Fotografieren Sie auf Höhe der Modellhäuser, um eine ganze Straße einzufangen. Bleiben Sie auf dem Besucherweg.",
+    "faq": [
+      {
+        "q": "Liegen Ausstellung und Werkstatt am selben Ort?",
+        "a": "Die Ausstellung erreichen Sie über die Søndergade, die Werkstatt über den Egevej. Prüfen Sie die Öffnungszeiten des jeweiligen Standorts beim Verein."
+      }
+    ]
   }
 }

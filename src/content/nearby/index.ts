@@ -32,6 +32,7 @@ export const managers = {
   art: { name: 'Vendsyssel Kunstmuseum', url: 'https://vkm.dk/' },
   history: { name: 'Vendsyssel Historiske Museum', url: 'https://vhm.dk/museerne/' },
   'hjoerring-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-catharina-kirke' },
+  'loekken-miniby': { name: 'Foreningen Løkken Miniby', url: 'https://www.loekkenminiby.dk/' },
   'loekken-museum': { name: 'Løkken Museum', url: 'https://www.loekkenmuseum.dk/' },
   'fyr-foundation': { name: 'Hirtshals Fyr Fond', url: 'https://www.proff.dk/firma/hirtshals-fyr-fond/hirtshals/historiske-steder-og-bygninger/0IP2NDI10NY' },
   'tornby-institution': { name: 'Tornby Gamle Købmandsgård', url: 'https://tornby.info/vi-tilbyder/oplevelser-et-besoeg-vaerd/tornby-gl-koebmandsgaard-og-sognearkiv/' },
@@ -55,6 +56,7 @@ export type NearbyPlace = {
   manager: keyof typeof managers | null;
   sources: string[];
   photo?: Photo | null;
+  mapQuery?: string;
 };
 
 type PlaceCopy = {
@@ -77,7 +79,7 @@ export function getPlacePath(slug: string) {
 }
 
 export function getPlaceMap(place: NearbyPlace) {
-  const query = `${place.name}, ${place.locality}, Denmark`;
+  const query = place.mapQuery ?? `${place.name}, ${place.locality}, Denmark`;
   return {
     place: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`,
     area: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(areaMapTargets[place.group])}`,

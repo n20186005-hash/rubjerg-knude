@@ -428,5 +428,31 @@
       "https://naturstyrelsen.dk/publikationer/2008/tversted-klitplantage",
       "https://naturringtversted.dk/stokmollen/"
     ]
+  },
+  {
+    "slug": "loenstrup-kirke",
+    "group": "rubjerg",
+    "name": "Lønstrup Kirke",
+    "locality": "Lønstrup",
+    "kind": "heritage",
+    "manager": "skallerup-parish",
+    "mapQuery": "Lønstrup Kirke, Lønstrup Kirkevej 8, 9800 Hjørring, Denmark",
+    "sources": [
+      "https://www.svmpastorat.dk/kirkerne/loenstrup-kirke",
+      "https://www.svmpastorat.dk/kirkerne"
+    ]
+  },
+  {
+    "slug": "loekken-miniby",
+    "group": "loekken",
+    "name": "Løkken Miniby",
+    "locality": "Løkken",
+    "kind": "heritage",
+    "manager": "loekken-miniby",
+    "mapQuery": "57.3659051,9.70951892",
+    "sources": [
+      "https://www.loekkenminiby.dk/",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/loekken-miniby-gdk738133"
+    ]
   }
 ]

@@ -390,5 +390,29 @@
         "a": "Parkeer bij de Tverstedsøerne en loop verder. De toegangsweg naar Østerklit is afgesloten voor bezoekersauto’s."
       }
     ]
+  },
+  "loenstrup-kirke": {
+    "history": "De kerk van Lønstrup werd van 1926 tot 1928 gebouwd naar ontwerpen van Valdemar Schmidt en Charles Jensen. De inwijding was in 1928. De toren bereikte in 1939 zijn volle hoogte.",
+    "visit": "Bekijk eerst de toren van buiten. Als de kerk open is, zoek dan het scheepsmodel Haabet en de gedenkplaat voor zeelieden die uit de kerk van Mårup komt. Het kerkhof op de gedenkplaat ligt in Mårup.",
+    "access": "Loop vanuit het centrum van Lønstrup naar de ingang van het kerkhof op Lønstrup Kirkevej 8, 9800 Hjørring. Gebruik de volledige kerknaam en het adres in je routeplanner.",
+    "photoTip": "Neem de toren en het kerkschip samen in beeld vanaf de ingang. Geef kerkgangers en bezoekers van graven de ruimte.",
+    "faq": [
+      {
+        "q": "Wanneer kan ik de kerk in?",
+        "a": "Volgens het pastoraat opent de kerk als er personeel op het kerkhof werkt. Vraag vooraf na of je naar binnen kunt als dat voor je bezoek belangrijk is."
+      }
+    ]
+  },
+  "loekken-miniby": {
+    "history": "De vereniging Løkken Miniby bouwt de kustplaats van rond 1900 na op schaal 1:10. De gebouwen volgen de oude straten zodat hun onderlinge ligging zichtbaar blijft.",
+    "visit": "Loop langs de buitenopstelling in Vendsyssels Plantage. Vergelijk de dakvormen en kijk hoe de kleine bakstenen en dakpannen de plaatselijke bouwdetails weergeven.",
+    "access": "Gebruik de ingang van de buitenopstelling aan Søndergade 46, 9480 Løkken. De werkplaats waar de modellen worden gebouwd ligt aan Egevej 49 en heeft eigen openingstijden.",
+    "photoTip": "Fotografeer op hoogte van de modelhuisjes om een hele straat in beeld te brengen. Blijf op het bezoekerspad om de huisjes te beschermen.",
+    "faq": [
+      {
+        "q": "Liggen de tentoonstelling en werkplaats bij elkaar?",
+        "a": "De buitenopstelling is bereikbaar via de Søndergade en de werkplaats ligt aan de Egevej. Controleer de openingstijden bij de vereniging voor de locatie die je wilt bezoeken."
+      }
+    ]
   }
 }

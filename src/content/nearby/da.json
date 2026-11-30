@@ -390,5 +390,29 @@
         "a": "Drej mod Tverstedsøernes parkering, og fortsæt til fods. Biladgang ind til Østerklit er ikke tilladt."
       }
     ]
+  },
+  "loenstrup-kirke": {
+    "history": "Lønstrup Kirke blev bygget i 1926–1928 efter tegninger af Valdemar Schmidt og Charles Jensen. Kirken blev indviet i 1928, og tårnet nåede sin fulde højde i 1939.",
+    "visit": "Se tårnet udefra. Hvis kirken er åben, så kig efter kirkeskibet Haabet og mindetavlen, som tidligere sad i Mårup Kirke. Tavlen mindes søfolk, og dens omtale af en kirkegård gælder Mårup.",
+    "access": "Gå fra Lønstrup centrum til kirkegårdens indgang ved Lønstrup Kirkevej 8, 9800 Hjørring. Brug kirkens fulde navn og adresse i navigationen.",
+    "photoTip": "Fotografér tårn og kirkeskibets ydre fra indgangen. Giv plads til folk på kirkegården, især under kirkelige handlinger.",
+    "faq": [
+      {
+        "q": "Hvornår kan jeg komme ind?",
+        "a": "Ifølge pastoratet er kirken åben, når der er medarbejdere på kirkegården. Kontakt pastoratet på forhånd, hvis besøget afhænger af adgang."
+      }
+    ]
+  },
+  "loekken-miniby": {
+    "history": "Foreningen Løkken Miniby genskaber kystbyen, som den så ud omkring 1900. Modellerne er bygget i målestok 1:10, og husene er placeret i forhold til de gamle gader.",
+    "visit": "Gå rundt i den udendørs udstilling i Vendsyssels Plantage. Sammenlign husenes tagformer og se, hvordan de små mursten og teglsten gengiver lokale byggedetaljer.",
+    "access": "Brug udstillingens indgang på Søndergade 46, 9480 Løkken. Værkstedet, hvor modellerne bygges, ligger på Egevej 49 og har særskilt åbningstid.",
+    "photoTip": "Gå ned i højde med husene for at fotografere en modelgade. Bliv på besøgsstien, så de små bygninger ikke bliver beskadiget.",
+    "faq": [
+      {
+        "q": "Er udstilling og værksted samme sted?",
+        "a": "Udstillingen ligger ved Søndergade. Værkstedet har sin egen adresse på Egevej, så tjek foreningens åbningstider for det sted, du vil besøge."
+      }
+    ]
   }
 }
