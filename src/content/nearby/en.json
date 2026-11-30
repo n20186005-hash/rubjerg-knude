@@ -774,5 +774,17 @@
         "a": "Ask the tourist information desk at Sindal Library about current openings and exhibitions. You can plan to see the exterior while checking whether the interior will be open."
       }
     ]
+  },
+  "aasted-aadal": {
+    "history": "Åsted Ådal is a protected valley west of Frederikshavn. The municipality and private landowners established a public walking trail through its woods, heath and grazing land. The municipality records that a hermit, Jens Peter Jensen, once cultivated a terraced garden here, where remnants of a stone wall can still be seen.",
+    "visit": "Follow the blue-marked route past old alders, open slopes and beech woods. The circuit is about 7–8 km, plus the approach from the car park. Shortcuts let you choose a shorter walk, and sections can be wet.",
+    "access": "Use the official Åsted car park marked on the map. Follow signs from the car park to the blue route. The municipality lists pedestrian access on paths and tracks from 6 a.m. to sunset.",
+    "photoTip": "Photograph the alders from the path or use an open slope for a wider view of the valley. Keep to the path near soft banks and grazing animals.",
+    "faq": [
+      {
+        "q": "Can I bring a dog or a bike?",
+        "a": "The municipality’s visitor guidance prohibits dogs, cycling and horse riding in the protected area."
+      }
+    ]
   }
 }

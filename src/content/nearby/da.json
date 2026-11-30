@@ -774,5 +774,17 @@
         "a": "Turistinformationen på Sindal Bibliotek kan oplyse om aktuelle åbninger og udstillinger. Planlæg et kig på bygningen udefra, hvis du ikke har fået adgang bekræftet."
       }
     ]
+  },
+  "aasted-aadal": {
+    "history": "Åsted Ådal er en fredet dal vest for Frederikshavn. Kommunen og de private lodsejere har åbnet et vandrespor gennem skov, hede og græsningsland. Ifølge kommunen dyrkede eneboeren Jens Peter Jensen engang en have i terrasser i dalen, hvor der stadig kan ses rester af et stendige.",
+    "visit": "Følg den afmærkede blå rute. Undervejs skifter landskabet mellem gamle elletræer ved åen, åbne skråninger og bøgeskov. Rundturen er omkring 7–8 km plus tilgangen fra parkeringen. Genveje kan forkorte turen, og afsnit kan være våde.",
+    "access": "Brug den officielle Åsted P-plads, som er markeret på kortet. Fra p-pladsen følger du skiltningen til den blå rute. Kommunen angiver adgang til fods på veje og stier fra klokken 6 til solnedgang.",
+    "photoTip": "Fotografér elletræerne fra stien, eller brug en åben skråning til et bredere billede af dalen. Bliv på stien ved bløde bredder og græssende dyr.",
+    "faq": [
+      {
+        "q": "Må jeg tage hund eller cykel med?",
+        "a": "Kommunens besøgsvejledning angiver, at hunde, cykler og ridning ikke er tilladt i det fredede område."
+      }
+    ]
   }
 }

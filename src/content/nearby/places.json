@@ -881,5 +881,19 @@
       "https://realdania.dk/nyhedsoverblik/nyheder/2012/sindal-moelle",
       "https://lex.dk/Sindal_M%C3%B8lle"
     ]
+  },
+  {
+    "slug": "aasted-aadal",
+    "group": "tversted",
+    "name": "Åsted Ådal",
+    "locality": "Åsted",
+    "kind": "nature",
+    "manager": "aasted-frederikshavn",
+    "mapQuery": "57.436808239610016,10.418651697856442",
+    "sources": [
+      "https://natur.frederikshavn.dk/besoeg-naturen/udvalgte-naturperler/aasted-aadal",
+      "https://udinaturen.dk/facilitet/p-plads/?id=F7A06F86-FECE-11E8-ABE7-0242AC120015",
+      "https://udinaturen.dk/rute/vandrerute/?routeid=0e58c154-128f-11ea-8146-0242ac120015"
+    ]
   }
 ]

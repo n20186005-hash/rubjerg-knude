@@ -42,6 +42,7 @@ export const managers = {
   'noerlev-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B9034-BF2E-11E7-BABC-0242AC120015' },
   'christiansgave-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26994F86-A392-11EC-9E60-062AD32497BD' },
   'horne-parish': { name: 'Horne og Asdal Pastorat', url: 'https://www.asdalkirke.dk/om-kirkerne/horne-kirke' },
+  'aasted-frederikshavn': { name: 'Frederikshavn Kommune', url: 'https://natur.frederikshavn.dk/besoeg-naturen/udvalgte-naturperler/aasted-aadal' },
   'frederikshavn-nature': { name: 'Frederikshavn Kommune', url: 'https://natur.frederikshavn.dk/besoeg-naturen/skove/skovene/katsig-bakker' },
   'asdal-parish': { name: 'Horne og Asdal Pastorat', url: 'https://www.asdalkirke.dk/om-kirkerne/asdal-kirke' },
   'tornby-parish': { name: 'Tornby og Vidstrup Sogne', url: 'https://www.tornby-vidstrup-sogne.dk/kirker-og-garde/tornby-kirkes-historie' },

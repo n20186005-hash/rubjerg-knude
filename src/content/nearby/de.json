@@ -774,5 +774,17 @@
         "a": "Fragen Sie die Touristeninformation in der Bibliothek nach aktuellen Öffnungen und Ausstellungen. Ein Blick auf das Gebäude von außen lässt sich auch ohne bestätigten Innenbesuch einplanen."
       }
     ]
+  },
+  "aasted-aadal": {
+    "history": "Åsted Ådal ist ein geschütztes Tal westlich von Frederikshavn. Die Gemeinde und private Grundeigentümer haben einen Wanderweg durch Wald, Heide und Weideland eingerichtet. Nach Angaben der Gemeinde legte der Einsiedler Jens Peter Jensen hier einst einen Terrassengarten an. Im Tal sind noch Reste einer Steinmauer zu sehen.",
+    "visit": "Folgen Sie dem blau markierten Weg an alten Erlen, offenen Hängen und Buchenwald vorbei. Die Runde ist rund 7 bis 8 km lang, zuzüglich des Weges ab dem Parkplatz. Abkürzungen verkürzen die Strecke. Einzelne Abschnitte können nass sein.",
+    "access": "Nutzen Sie den auf der Karte markierten offiziellen Parkplatz Åsted. Folgen Sie von dort den Schildern zum blauen Weg. Laut Gemeinde ist die Benutzung der Wege zu Fuß von 6 Uhr bis Sonnenuntergang erlaubt.",
+    "photoTip": "Fotografieren Sie die Erlen vom Weg aus oder nutzen Sie einen offenen Hang für einen weiteren Blick ins Tal. Bleiben Sie an weichen Ufern und bei Weidetieren auf dem Weg.",
+    "faq": [
+      {
+        "q": "Darf ich einen Hund oder ein Fahrrad mitbringen?",
+        "a": "Laut den Besucherhinweisen der Gemeinde sind Hunde, Radfahren und Reiten im Schutzgebiet untersagt."
+      }
+    ]
   }
 }
