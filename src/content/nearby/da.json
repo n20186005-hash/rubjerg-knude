@@ -678,5 +678,29 @@
         "a": "Begynd ved Dvergetvedvej. Herfra kan du gå til udsigtspunktet og tilbage ad samme sti."
       }
     ]
+  },
+  "uggerby-kirke": {
+    "history": "Uggerby Kirke stammer fra 1100-tallet. Det romanske kor og skib blev bygget af granitkvadre. En større ombygning fra 1923 til 1925 tilføjede vesttårnet og et søndre sideskib, hvis tre gavle stadig er tydelige udefra.",
+    "visit": "Se de tre spidsgavle og det tilmurede rundbuevindue i korets sydmur. Hvis kirken er åben, kan du se den oprindelige korbue og den romanske granitdøbefont. De ældre stendele gør det lettere at læse bygningens forskellige perioder.",
+    "access": "Kør eller gå til kirkens besøgsadresse Uggerhøjvej 24, Uggerby, 9800 Hjørring. Kortet viser kirken i landsbyens udkant. Fra vejen går du til fods ad kirkegårdens adgangssti. Følg lokal skiltning ved ankomst i bil.",
+    "photoTip": "Find en vinkel fra stien med de tre sydgavle på række og tårnet i baggrunden. Vis hensyn til besøgende på kirkegården.",
+    "faq": [
+      {
+        "q": "Kan jeg se det romanske kor indefra på en bestemt dag?",
+        "a": "Spørg Tversted og Uggerby Sogne om adgang den dag. De tre gavle og det tilmurede vindue kan ses udefra."
+      }
+    ]
+  },
+  "tornby-bjerg": {
+    "history": "Tornby Bjerg er et højt punkt i det bakkede landskab øst for Tornby. Terrænets skarpe former blev dannet af istidens gletsjere. Fra højderyggen kan man se, hvordan det dyrkede land går over i kystens klitter og plantager.",
+    "visit": "Se mod nordvest efter havet og klitplantagerne. I klart vejr kan du blandt andet få øje på Rubjerg Knude Fyr og Børglum Kloster. Fra Tornby by kan du gå den afmærkede Bjergsti på 7,5 km, som har stigninger og lerede passager.",
+    "access": "Kør ad Bjergvej til den markerede holdeplads ved Tornby Bjerg. Kortet viser holdepladsen. Fortsæt til fods mod udsigten. Vil du gå hele Bjergstien, starter den ved brugsen i Tornby og følger Gl. Landevej og N A Jensensvej, før de blå pile leder ud langs markerne.",
+    "photoTip": "Prøv et bredt billede, hvor markskellene i forgrunden leder blikket mod kysten. Bliv på stien, især hvor den går langs dyrkede marker.",
+    "faq": [
+      {
+        "q": "Hvor begynder den længere vandretur?",
+        "a": "Den afmærkede Bjergsti starter ved brugsen i Tornby. Kortpunktet ved Bjergvej viser holdepladsen for et særskilt besøg ved udsigten."
+      }
+    ]
   }
 }

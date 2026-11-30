@@ -767,6 +767,35 @@
       "https://www.fredninger.dk/fredning/baalhoeje/",
       "https://www.fredninger.dk/fredning/tolne-skov/",
       "https://udinaturen.dk/rute/vandrerute/?routeid=CF98D5E8-9EEC-11EC-8329-062AD32497BD"
+    ],
+    "hideManagerPlaceholder": true
+  },
+  {
+    "slug": "uggerby-kirke",
+    "group": "tversted",
+    "name": "Uggerby Kirke",
+    "locality": "Uggerby",
+    "kind": "heritage",
+    "manager": "uggerby-parish",
+    "mapQuery": "Uggerby Kirke, Uggerhøjvej 24, 9800 Hjørring, Denmark",
+    "sources": [
+      "https://www.tversted-uggerby.dk/kirker-og-kirkegarde/uggerby-kirke",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/uggerby-kirke-gdk955679"
+    ]
+  },
+  {
+    "slug": "tornby-bjerg",
+    "group": "hirtshals",
+    "name": "Tornby Bjerg",
+    "locality": "Tornby",
+    "kind": "nature",
+    "manager": "tornby-bjerg-municipality",
+    "mapQuery": "57.534780797730981,9.976339648296358",
+    "sources": [
+      "https://udinaturen.dk/facilitet/udsigtspunkt/?id=631B8502-B046-11E8-85B9-0242AC120015",
+      "https://udinaturen.dk/facilitet/p-plads/?id=01f5333e-5c5b-11ed-9058-0672519e6b99",
+      "https://udinaturen.dk/rute/vandrerute/?routeid=f2b78bfa-5c33-11ed-a6c3-0672519e6b99",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tornby-bjerg-gdk642353"
     ]
   }
 ]

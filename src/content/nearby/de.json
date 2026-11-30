@@ -678,5 +678,29 @@
         "a": "Starten Sie an der Dvergetvedvej. Von dort können Sie zum Aussichtspunkt gehen und auf demselben Weg zurückkehren."
       }
     ]
+  },
+  "uggerby-kirke": {
+    "history": "Uggerby Kirke stammt aus dem 12. Jahrhundert. Romanischer Chor und Langhaus bestehen aus Granitquadern. Beim großen Umbau von 1923 bis 1925 kamen der Westturm und das südliche Seitenschiff hinzu, dessen drei Giebel von außen gut erkennbar sind.",
+    "visit": "Achten Sie auf die drei Spitzgiebel und das zugemauerte Rundbogenfenster in der südlichen Chorwand. Ist die Kirche geöffnet, können Sie den ursprünglichen Chorbogen und das romanische Granittaufbecken besichtigen. An den älteren Steinpartien lassen sich die Bauphasen ablesen.",
+    "access": "Die Besucheradresse lautet Uggerhøjvej 24, Uggerby, 9800 Hjørring. Der Kartenpunkt zeigt die Kirche am Dorfrand. Gehen Sie von der Straße über den Zugang zum Friedhof. Beachten Sie bei der Anfahrt die Beschilderung vor Ort.",
+    "photoTip": "Suchen Sie vom Weg aus eine Perspektive mit den drei Südgiebeln in einer Reihe und dem Turm dahinter. Nehmen Sie Rücksicht auf Friedhofsbesucher.",
+    "faq": [
+      {
+        "q": "Kann ich den romanischen Chor an einem bestimmten Tag von innen sehen?",
+        "a": "Fragen Sie bei den Gemeinden Tversted und Uggerby nach dem Zugang. Die drei Giebel und das zugemauerte Fenster lassen sich von außen betrachten."
+      }
+    ]
+  },
+  "tornby-bjerg": {
+    "history": "Tornby Bjerg ist eine Anhöhe im Hügelland östlich von Tornby. Eiszeitliche Gletscher formten das ausgeprägte Relief. Vom Höhenzug lässt sich erkennen, wie das Ackerland in die Dünen und Küstenwälder übergeht.",
+    "visit": "Schauen Sie nach Nordwesten zum Meer und zu den Dünenwäldern. Bei klarer Sicht lassen sich unter anderem der Leuchtturm Rubjerg Knude und das Kloster Børglum erkennen. Vom Ort Tornby führt der 7,5 km lange markierte Bjergstien über Anstiege und lehmige Passagen.",
+    "access": "Fahren Sie auf der Bjergvej zum markierten Parkplatz am Tornby Bjerg und gehen Sie von dort zum Aussichtspunkt. Für die ganze Wanderung beginnt der Bjergstien am Laden in Tornby. Folgen Sie der Gl. Landevej und der N A Jensensvej bis zu den blauen Pfeilen an den Feldern.",
+    "photoTip": "Nehmen Sie die Feldränder als Vordergrund für einen Blick zur Küste. Bleiben Sie auf dem Weg, besonders neben bewirtschafteten Feldern.",
+    "faq": [
+      {
+        "q": "Wo beginnt die längere Wanderung?",
+        "a": "Der markierte Bjergstien startet am Laden in Tornby. Der Kartenpunkt an der Bjergvej zeigt den Parkplatz für einen eigenen Abstecher zum Aussichtspunkt."
+      }
+    ]
   }
 }

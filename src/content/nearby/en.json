@@ -678,5 +678,29 @@
         "a": "Start on Dvergetvedvej. You can walk to the viewpoint from there and return on the same path."
       }
     ]
+  },
+  "uggerby-kirke": {
+    "history": "Uggerby Kirke dates to the 12th century. Its Romanesque chancel and nave were built of granite blocks. A major rebuilding from 1923 to 1925 added the west tower and a south aisle, whose three gables are visible from outside.",
+    "visit": "Look for the three pointed gables and a blocked round-arched window in the south wall of the chancel. If the church is open, look for the original chancel arch and Romanesque granite font. The older stonework helps show where the building was altered.",
+    "access": "Drive or walk to the visitor address at Uggerhøjvej 24, Uggerby, 9800 Hjørring. The map marks the church at the edge of the village. Walk from the road along the churchyard approach and follow local signs if arriving by car.",
+    "photoTip": "From the path, frame the three south gables in a row with the tower behind them. Be considerate of people visiting the churchyard.",
+    "faq": [
+      {
+        "q": "Can I see the Romanesque chancel from inside on a particular day?",
+        "a": "Ask the Tversted and Uggerby parishes about access for your visit. The three gables and blocked window can be viewed from outside."
+      }
+    ]
+  },
+  "tornby-bjerg": {
+    "history": "Tornby Bjerg is a high point in the hills east of Tornby. Ice Age glaciers shaped the steep contours. From the ridge you can see the change from farmland to coastal dunes and plantations.",
+    "visit": "Look northwest for the sea and the dune plantations. On a clear day landmarks include Rubjerg Knude lighthouse and Børglum Abbey. The marked 7.5 km Bjergstien from Tornby village has climbs and sections of clay path.",
+    "access": "Follow Bjergvej to the mapped parking area for Tornby Bjerg, then continue on foot to the viewpoint. The full Bjergstien starts by the village shop. It follows Gl. Landevej and N A Jensensvej before blue arrows lead out along the fields.",
+    "photoTip": "Use the field boundaries in the foreground to lead the eye towards the coast. Keep to the path beside cultivated fields.",
+    "faq": [
+      {
+        "q": "Where does the longer walk start?",
+        "a": "The marked Bjergstien starts by the village shop in Tornby. The map pin on Bjergvej is the parking area for a separate visit to the viewpoint."
+      }
+    ]
   }
 }
