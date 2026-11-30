@@ -750,5 +750,17 @@
         "a": "Fragen Sie beim Pastorat Bindslev-Sørig nach dem Zugang zum Innenraum. Die Fensterrose im Ostgiebel ist auch von außen sichtbar."
       }
     ]
+  },
+  "sindal-gl-kirke": {
+    "history": "Sindal Gl. Kirke liegt auf einer Anhöhe am östlichen Rand von Slotved Skov. Ihre ältesten Teile stammen aus dem 12. Jahrhundert. Der Chor besteht aus Granitquadern und das Langhaus überwiegend aus mittelalterlichen Ziegeln. In spätgotischer Zeit wurde das Langhaus nach Westen verlängert und erhielt einen Treppengiebel.",
+    "visit": "Achten Sie auf die Feldsteinmauer, den freistehenden Glockenstuhl und die kräftigen Strebepfeiler am Ostgiebel des Chors. Ist die Kirche geöffnet, sehen Sie sich die unbemalten Chorbalken und das romanische Granittaufbecken an. Das Altarbild malte Michael Ancher nach Velázquez’ Darstellung der Kreuzigung.",
+    "access": "Kirche und Friedhof liegen an der Astrupvej 135, 9870 Sindal. Der Kartenpunkt zeigt die alte Kirche am Waldrand. Gehen Sie von der Straße auf den Friedhofsweg. Die Stadtkirche liegt an der Nørregade 46 und der Hauptparkplatz für Slotved Skov an der Astrupvej 183.",
+    "photoTip": "Fotografieren Sie vom Friedhofsweg aus eine Ansicht, die den Granitchor und das Backsteinlanghaus zeigt. Nehmen Sie Rücksicht auf andere Besucher.",
+    "faq": [
+      {
+        "q": "Kann ich das Altarbild bei meinem Besuch sehen?",
+        "a": "Erkundigen Sie sich beim Pastorat Sindal-Astrup nach dem Zugang am gewünschten Tag. Strebepfeiler und Glockenstuhl sind von außen sichtbar."
+      }
+    ]
   }
 }

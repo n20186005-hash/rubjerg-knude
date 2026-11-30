@@ -852,5 +852,19 @@
       "https://www.bindslev-soerig-kirker.dk/kirker/sorig-kirke",
       "https://lex.dk/S%C3%B8rig_Kirke"
     ]
+  },
+  {
+    "slug": "sindal-gl-kirke",
+    "group": "hjoerring",
+    "name": "Sindal Gl. Kirke",
+    "locality": "Sindal",
+    "kind": "heritage",
+    "manager": "sindal-astrup-parish",
+    "mapQuery": "Sindal Gl. Kirke, Astrupvej 135, 9870 Sindal, Denmark",
+    "sources": [
+      "https://www.sindal-sogn.dk/kirker-og-kirkegaarde/sindal-gl-kirke",
+      "https://www.sindal-sogn.dk/kirker-og-kirkegaarde/sindal-kirkegaard",
+      "https://kirker.dk/kirke/sindal-gamle-kirke/"
+    ]
   }
 ]

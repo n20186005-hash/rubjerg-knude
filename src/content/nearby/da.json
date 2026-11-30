@@ -750,5 +750,17 @@
         "a": "Kontakt Bindslev-Sørig Pastorat for at få bekræftet adgang til kirkerummet. Østgavlens rosetvindue kan også ses udefra."
       }
     ]
+  },
+  "sindal-gl-kirke": {
+    "history": "Sindal Gl. Kirke ligger på en bakketop ved den østlige kant af Slotved Skov. Kirkens ældste dele stammer fra 1100-tallet. Koret er opført af granitkvadre, mens skibet hovedsageligt er bygget af middelalderlige tegl. I sengotisk tid blev skibet forlænget mod vest og fik sin kamtakkede gavl.",
+    "visit": "Se kampestensdiget, klokkestablen og de kraftige støttepiller ved korets østgavl. Hvis kirken er åben, kan du se de umalede bjælker i koret og den romanske granitdøbefont. Michael Ancher malede alterbilledet efter Velázquez’ fremstilling af korsfæstelsen.",
+    "access": "Brug kirkens og kirkegårdens adresse Astrupvej 135, 9870 Sindal. Kortet viser den gamle kirke ved skovkanten. Gå fra vejen ind på kirkegårdens sti. Sindal Bykirke ligger på Nørregade 46, og hovedparkeringen til Slotved Skov ligger ved Astrupvej 183.",
+    "photoTip": "Fotografér fra kirkegårdens sti, hvor du kan få granitkoret og teglskibet med i samme billede. Tag hensyn til andre besøgende.",
+    "faq": [
+      {
+        "q": "Kan jeg planlægge at se alterbilledet?",
+        "a": "Spørg Sindal-Astrup Pastorat om adgang til kirkerummet på besøgsdagen. Støttepillerne og klokkestablen kan ses udefra."
+      }
+    ]
   }
 }

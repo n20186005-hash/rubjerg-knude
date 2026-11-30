@@ -750,5 +750,17 @@
         "a": "Contact the Bindslev-Sørig parish to confirm interior access. The rose window in the east gable can also be seen from outside."
       }
     ]
+  },
+  "sindal-gl-kirke": {
+    "history": "Sindal Gl. Kirke stands on a hill at the eastern edge of Slotved Skov. Its oldest parts date to the 12th century. The chancel is built of granite blocks and the nave is mainly medieval brick. In the late Gothic period the nave was extended west and given a stepped gable.",
+    "visit": "Look for the fieldstone wall, freestanding bell frame and heavy buttresses at the east end of the chancel. If the church is open, look up at the unpainted chancel beams and see the Romanesque granite font. Michael Ancher painted the altarpiece after Velázquez’s Crucifixion.",
+    "access": "Use the church and churchyard address at Astrupvej 135, 9870 Sindal. The map marks the old church by the woods. From the road, continue along the churchyard path. Sindal’s town church is on Nørregade 46, and the main car park for Slotved Skov is at Astrupvej 183.",
+    "photoTip": "From the churchyard path, frame the granite chancel and brick nave together so their different materials show. Give other visitors space while taking photographs.",
+    "faq": [
+      {
+        "q": "Can I plan to see the altarpiece?",
+        "a": "Ask the Sindal-Astrup parish about access on your chosen day. The buttresses and bell frame can be viewed from outside."
+      }
+    ]
   }
 }
