@@ -726,5 +726,17 @@
         "a": "Die Tourismusinformation beschreibt den Zugang zu Fuß über schmale Pfade. Hunde, Radfahren und Reiten sind auf diesem Zugang untersagt."
       }
     ]
+  },
+  "bindslev-kirke": {
+    "history": "Die Kirchengemeinde datiert Bindslev Kirke auf etwa 1200 bis 1250. Chor und östlicher Teil des Langhauses bestehen aus großen mittelalterlichen Ziegeln. Der heutige Turm kam Anfang der 1940er-Jahre hinzu. 1989 gestaltete Arne Lundsteen Hansen die Farbgebung des Innenraums neu.",
+    "visit": "Betrachten Sie vom Friedhof aus den Rundbogenfries unter dem Dach und die zugemauerte Südtür. Ist die Kirche geöffnet, suchen Sie nördlich des Chorbogens nach dem Wandbild. Es zeigt Maria mit dem Kind auf einem Thron und stammt aus der ersten Hälfte des 13. Jahrhunderts.",
+    "access": "Die Besucheradresse der Gemeinde lautet Kirkevej 10A, 9881 Bindslev, etwas außerhalb des Orts. Der Kartenpunkt zeigt die Kirche. Folgen Sie von der Straße dem Friedhofsweg zum Nordeingang. Beachten Sie bei Anreise mit dem Auto die Beschilderung vor Ort.",
+    "photoTip": "Seitliches Licht hebt die Rundbögen und den Umriss der alten Südtür hervor. Fotografieren Sie vom Friedhofsweg aus und nehmen Sie Rücksicht auf andere Besucher.",
+    "faq": [
+      {
+        "q": "Kann ich das Wandbild an einem bestimmten Tag sehen?",
+        "a": "Fragen Sie beim Pastorat Bindslev-Sørig nach dem Zugang zum Innenraum. Die Ziegelfriese und die zugemauerte Tür sind von außen sichtbar."
+      }
+    ]
   }
 }

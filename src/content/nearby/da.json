@@ -726,5 +726,17 @@
         "a": "Turistinformationen beskriver adgang til fods ad trampestier. Hunde, cykling og ridning er ikke tilladt på den adgang."
       }
     ]
+  },
+  "bindslev-kirke": {
+    "history": "Bindslev Kirke blev ifølge pastoratet opført omkring 1200–1250. Koret og den østlige del af skibet er bygget af store middelalderlige mursten. Det nuværende tårn kom til i begyndelsen af 1940’erne, og i 1989 fik kirkerummet en ny farvesætning ved Arne Lundsteen Hansen.",
+    "visit": "Se rundbuefriserne under tagkanten og den tilmurede syddør fra kirkegården. Hvis kirken er åben, så se efter kalkmaleriet nord for korbuen. Det viser Maria og barnet på en trone og er dateret til første halvdel af 1200-tallet.",
+    "access": "Brug pastoratets besøgsadresse Kirkevej 10A, 9881 Bindslev, lidt uden for byen. Kortet viser kirken. Gå fra vejen gennem kirkegården til indgangen på nordsiden, og følg den lokale skiltning, hvis du kommer i bil.",
+    "photoTip": "Fotografér murværket fra kirkegårdens sti. Sidelys fremhæver buefriserne og omridset af den gamle syddør. Giv plads til andre besøgende.",
+    "faq": [
+      {
+        "q": "Kan jeg se kalkmaleriet på en bestemt dag?",
+        "a": "Kontakt Bindslev-Sørig Pastorat for at bekræfte adgangen til kirkerummet før besøget. Friserne og den tilmurede dør kan ses udefra."
+      }
+    ]
   }
 }

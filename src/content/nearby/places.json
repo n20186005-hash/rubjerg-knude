@@ -825,5 +825,19 @@
       "https://www.visitdenmark.dk/danmark/explore/den-gemte-bro-ved-nymoelle-baek-gdk1153890",
       "https://natur.frederikshavn.dk/besoeg-naturen/udvalgte-naturperler/nymoelle-baek"
     ]
+  },
+  {
+    "slug": "bindslev-kirke",
+    "group": "tversted",
+    "name": "Bindslev Kirke",
+    "locality": "Bindslev",
+    "kind": "heritage",
+    "manager": "bindslev-parish",
+    "mapQuery": "Bindslev Kirke, Kirkevej 10A, 9881 Bindslev, Denmark",
+    "sources": [
+      "https://www.bindslev-soerig-kirker.dk/kirker/bindslev-kirke",
+      "https://sogn.dk/bindslev",
+      "https://lex.dk/Bindslev_Kirke"
+    ]
   }
 ]
