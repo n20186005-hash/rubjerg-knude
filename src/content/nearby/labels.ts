@@ -1,6 +1,6 @@
 const labels = {
   da: {
-    title: '66 oplevelser nær Rubjerg Knude',
+    title: '67 oplevelser nær Rubjerg Knude',
     intro: 'Find kystvandringer, museer og kulturhistorie omkring fyret. Vælg område for at planlægge næste stop.',
     menu: 'Seværdigheder i nærheden', back: 'Alle oplevelser i nærheden', home: 'Rubjerg Knude Fyr',
     visit: 'Landskab og oplevelser', history: 'Historie', access: 'Find vej og gåturen', photo: 'Fotografering',
@@ -10,7 +10,7 @@ const labels = {
     photosBy: 'Foto', guide: 'Besøgsguide',
   },
   de: {
-    title: '66 Ausflugsziele rund um Rubjerg Knude',
+    title: '67 Ausflugsziele rund um Rubjerg Knude',
     intro: 'Küstenwege, Museen und historische Orte rund um den Leuchtturm. Wählen Sie eine Gegend für Ihren nächsten Ausflug.',
     menu: 'Ziele in der Nähe', back: 'Alle Ausflugsziele in der Nähe', home: 'Rubjerg Knude Fyr',
     visit: 'Landschaft und Sehenswertes', history: 'Geschichte', access: 'Anreise und Fußweg', photo: 'Fototipps',
@@ -20,7 +20,7 @@ const labels = {
     photosBy: 'Foto', guide: 'Besuchstipps',
   },
   en: {
-    title: '66 places to visit near Rubjerg Knude',
+    title: '67 places to visit near Rubjerg Knude',
     intro: 'Find coastal walks, museums and historic places around the lighthouse. Choose an area to plan your next stop.',
     menu: 'Places nearby', back: 'All places nearby', home: 'Rubjerg Knude Fyr',
     visit: 'Landscape and things to see', history: 'History', access: 'Getting there on foot', photo: 'Photography',
@@ -30,7 +30,7 @@ const labels = {
     photosBy: 'Photo', guide: 'Visitor guide',
   },
   nl: {
-    title: '66 plekken om te bezoeken rond Rubjerg Knude',
+    title: '67 plekken om te bezoeken rond Rubjerg Knude',
     intro: 'Ontdek kustwandelingen, musea en historische plekken rond de vuurtoren. Kies een gebied voor je volgende stop.',
     menu: 'Plekken in de buurt', back: 'Alle plekken in de buurt', home: 'Rubjerg Knude Fyr',
     visit: 'Landschap en bezienswaardigheden', history: 'Geschiedenis', access: 'Route en voetpad', photo: 'Fototips',
@@ -40,7 +40,7 @@ const labels = {
     photosBy: 'Foto', guide: 'Bezoekersgids',
   },
   zh: {
-    title: 'Rubjerg Knude 周边 66 个景点',
+    title: 'Rubjerg Knude 周边 67 个景点',
     intro: '找灯塔周边的海岸步道、博物馆和历史遗址，按地区选择下一站。',
     menu: '周边景点', back: '查看全部周边景点', home: 'Rubjerg Knude 灯塔',
     visit: '景观与看点', history: '历史', access: '交通与步行', photo: '拍照建议',

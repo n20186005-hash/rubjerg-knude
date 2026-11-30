@@ -798,5 +798,17 @@
         "a": "从 Løkkensvej 的主停车场入林，按现场标识和 VisitNordvestkysten 的步道图行走。"
       }
     ]
+  },
+  "glashuset-loenstrup": {
+    "history": "Leif Vange 从事陶艺二十年后转向玻璃创作，在原 Lindemanns Hotel 内创办了 Glashuset Lønstrup。如今这间家庭工坊制作日用玻璃器皿、独件玻璃雕塑和铸造玻璃作品。",
+    "visit": "先看成品，对比日用器皿和雕塑作品的造型。工匠在开放工坊工作时，访客可在场观看。如果主要想看玻璃吹制，可提前向工坊确认到访当天的安排。",
+    "access": "访客地址是 Strandvejen 68, Lønstrup, 9800 Hjørring。地图指向 Glashuset，从 Strandvejen 步行到工坊入口。可通过工坊网站上的联系方式安排到访。",
+    "photoTip": "可从街上拍摄建筑外观。若要在工坊内拍摄，请先询问工作人员，并保持通道畅通。",
+    "faq": [
+      {
+        "q": "一定能看到玻璃吹制吗？",
+        "a": "开放工坊有制作工作时，访客可以旁观。请先向 Glashuset 查询到访当天的安排。"
+      }
+    ]
   }
 }

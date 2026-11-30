@@ -798,5 +798,17 @@
         "a": "Gå ind fra hovedparkeringen ved Løkkensvej, og følg den lokale skiltning og rutekortet fra VisitNordvestkysten."
       }
     ]
+  },
+  "glashuset-loenstrup": {
+    "history": "Leif Vange arbejdede med keramik i 20 år, før han skiftede til glas og grundlagde Glashuset Lønstrup i det tidligere Lindemanns Hotel. I dag drives stedet som familieværksted, hvor der fremstilles både brugsglas, skulpturelle enkeltstykker og støbt glas.",
+    "visit": "Se de færdige genstande, og læg mærke til forskellen på formgivningen af brugsglas og de skulpturelle værker. I det åbne værksted kan man følge glaspusterne, når de arbejder. Spørg gerne værkstedet på forhånd, hvis det er selve glaspustningen, du kommer for.",
+    "access": "Brug besøgsadressen Strandvejen 68, Lønstrup, 9800 Hjørring. Kortet viser Glashuset. Fra Strandvejen går du til fods til værkstedets indgang. Værkstedets hjemmeside har kontaktoplysninger til besøget.",
+    "photoTip": "Udefra kan du fotografere facaden fra gaden. Spørg personalet, før du fotograferer i værkstedet, og hold adgangsvejen fri.",
+    "faq": [
+      {
+        "q": "Kan jeg regne med at se glaspustning?",
+        "a": "Besøgende kan følge arbejdet i det åbne værksted, når glaspusterne er i gang. Kontakt Glashuset for at høre om arbejdet på den dag, du vil besøge det."
+      }
+    ]
   }
 }

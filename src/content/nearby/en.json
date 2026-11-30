@@ -798,5 +798,17 @@
         "a": "Enter from the main car park on Løkkensvej and use the on-site signs and VisitNordvestkysten route map."
       }
     ]
+  },
+  "glashuset-loenstrup": {
+    "history": "Leif Vange worked in ceramics for 20 years before turning to glass and establishing Glashuset Lønstrup in the former Lindemanns Hotel. The family workshop makes functional glassware, one-off sculptures and cast glass.",
+    "visit": "Look at the finished pieces and compare the shapes of everyday glassware and sculptural work. The open workshop allows visitors to watch the glassblowers when they are working. Check with the studio ahead of time if watching glassblowing is your main reason to visit.",
+    "access": "Use the visitor address at Strandvejen 68, Lønstrup, 9800 Hjørring. The map marks Glashuset. Approach the workshop entrance on foot from Strandvejen. The studio website lists contact details for planning a visit.",
+    "photoTip": "Photograph the façade from the street. Ask staff before taking photos in the workshop and keep the visitor passage clear.",
+    "faq": [
+      {
+        "q": "Will I be able to watch glassblowing?",
+        "a": "Visitors can watch when work is underway in the open studio. Contact Glashuset to ask what is planned on the day you intend to visit."
+      }
+    ]
   }
 }

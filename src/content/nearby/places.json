@@ -909,5 +909,19 @@
       "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=20100BC6-52E4-4EE4-8D7A-4AC4540F6971",
       "https://naturstyrelsen.dk/media/ux2n55ja/nybaeks73.pdf"
     ]
+  },
+  {
+    "slug": "glashuset-loenstrup",
+    "group": "rubjerg",
+    "name": "Glashuset Lønstrup",
+    "locality": "Lønstrup",
+    "kind": "heritage",
+    "manager": "glashuset-vange",
+    "mapQuery": "57.471103098594,9.7969727444012",
+    "sources": [
+      "https://www.vangeglas.dk/",
+      "https://www.visitdenmark.dk/danmark/explore/glashuset-vange-glas-gdk595247",
+      "https://oplevloenstrup.dk/virksomheder/glashuset-vange-glas"
+    ]
   }
 ]

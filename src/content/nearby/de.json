@@ -798,5 +798,17 @@
         "a": "Betreten Sie den Wald am Hauptparkplatz an der Løkkensvej und orientieren Sie sich an den Schildern und der Karte von VisitNordvestkysten."
       }
     ]
+  },
+  "glashuset-loenstrup": {
+    "history": "Leif Vange arbeitete 20 Jahre mit Keramik, bevor er zum Glas wechselte und das Glashuset Lønstrup im früheren Lindemanns Hotel gründete. Heute ist es ein Familienatelier für Gebrauchsglas, skulpturale Einzelstücke und gegossenes Glas.",
+    "visit": "Schauen Sie sich die fertigen Stücke an und vergleichen Sie die Formen von Gebrauchsglas und Skulpturen. In der offenen Werkstatt können Sie den Glasbläsern bei der Arbeit zusehen. Fragen Sie vorher nach, wenn Sie eigens dafür anreisen.",
+    "access": "Die Besucheradresse lautet Strandvejen 68, Lønstrup, 9800 Hjørring. Der Kartenpunkt zeigt das Glashuset. Gehen Sie von der Strandvejen zu Fuß zum Werkstatteingang. Die Website der Werkstatt bietet Kontaktdaten für die Besuchsplanung.",
+    "photoTip": "Die Fassade können Sie von der Straße aus fotografieren. Fragen Sie vor Aufnahmen in der Werkstatt das Personal und halten Sie den Durchgang frei.",
+    "faq": [
+      {
+        "q": "Kann ich beim Glasblasen zusehen?",
+        "a": "Wenn in der offenen Werkstatt gearbeitet wird, können Besucher zusehen. Erkundigen Sie sich beim Glashuset, was am gewünschten Besuchstag geplant ist."
+      }
+    ]
   }
 }
