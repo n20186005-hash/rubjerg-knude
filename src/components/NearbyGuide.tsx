@@ -72,9 +72,9 @@ export default function NearbyGuide({ locale, place }: { locale: AppLocale; plac
                       {t.photosBy} · <a className="underline" href={photo.source}>{photo.author}</a> · <a className="underline" href={photo.licenseUrl}>{photo.license}</a>
                     </figcaption>
                   </figure>
-                ) : (
+                ) : photo === null ? (
                   <p className="rounded-xl border px-4 py-8 text-center text-sm" style={{ background: 'var(--bg-secondary)', borderColor: 'var(--border-color)' }}>{t.photoPending}</p>
-                )}
+                ) : null}
               </Section>
               <Section title={t.faq}>
                 <dl className="space-y-4">

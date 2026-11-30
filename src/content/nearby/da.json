@@ -358,5 +358,37 @@
         "a": "Se museets aktuelle oplysninger om de enkelte bygninger og adgang."
       }
     ]
+  },
+  "vennebjerg-kirke": {
+    "history": "Vennebjerg Kirke blev ifølge pastoratet opført midt i 1100-tallet og viet til Sankt Andreas. Skib og kor er muret af romanske granitkvadre. Tårnet og de øvrige tilbygninger kom senere. Under en reparation i 1999 fandt man fragmenter af en middelalderlig runeindskrift på korets nordvæg.",
+    "visit": "Begynd udenfor med at sammenligne granitmurene med det senere tårn. Kirkens høje placering giver udsyn over markerne i Vestvendsyssel. Hvis kirken er åben, kan du se efter runefeltet i korets nordvestlige hjørne. Vis hensyn ved gudstjenester og på kirkegården.",
+    "access": "Find kirkens adresse på Klangshøjvej 23, 9800 Hjørring, og gå ind ad kirkegårdens indgang. Søg efter Vennebjerg Kirke, når du planlægger ruten. Vennebjerg Mølle har sin egen adgang.",
+    "photoTip": "Stå ved indgangen og tag et bredt billede af tårnet og granitskibet. Undgå at fotografere besøgende ved gravsteder eller under en kirkelig handling.",
+    "faq": [
+      {
+        "q": "Hvornår kan jeg komme ind i kirken?",
+        "a": "Pastoratet oplyser, at kirken er åben, når der er medarbejdere på kirkegården. Brug kontaktoplysningerne, hvis du planlægger at komme særligt for runerne."
+      },
+      {
+        "q": "Er hele runeindskriften læselig?",
+        "a": "De bevarede tegn er beskadigede. Ifølge pastoratet kan kun dele af indskriften læses sikkert."
+      }
+    ]
+  },
+  "oesterklit-stokmoelle": {
+    "history": "Stokmøllen står i laden ved den tidligere gård Østerklit. Naturring Tversted daterer laden til 1872 og beskriver, hvordan møllen i 1912 blev flyttet hertil fra Bakholt. Den drev blandt andet tærskeværket, før motorer og el overtog arbejdet.",
+    "visit": "Se efter stokken, der stikker op gennem ladens tag og bærer møllevingerne. Indenfor forklarer lys- og lydformidling på dansk, engelsk og tysk, hvordan vindkraften blev brugt på gården. Naturstyrelsens guide beskriver den åbne slette som et spor af landskabet før tilplantningen.",
+    "access": "Start ved parkeringspladsen ved Tverstedsøerne. Udinaturen angiver cirka én kilometer til fods. Brug skovens afmærkning mod Østerklit. Der er ingen adgang i bil til selve møllen.",
+    "photoTip": "Gå lidt tilbage på den åbne side af laden, så vingerne ses mod himlen. Tag også et sidebillede, hvor akslens vej gennem taget kan ses.",
+    "faq": [
+      {
+        "q": "Kan jeg se møllen køre?",
+        "a": "Møllen er bevaret i fungerende stand, men Udinaturen oplyser, at den ikke længere sættes i gang hver uge. Planlæg besøget omkring bygningen og formidlingen."
+      },
+      {
+        "q": "Kan jeg køre helt frem?",
+        "a": "Drej mod Tverstedsøernes parkering, og fortsæt til fods. Biladgang ind til Østerklit er ikke tilladt."
+      }
+    ]
   }
 }

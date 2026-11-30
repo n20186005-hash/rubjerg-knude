@@ -358,5 +358,37 @@
         "a": "Prüfen Sie beim Museum die aktuellen Angaben zu den einzelnen Gebäuden."
       }
     ]
+  },
+  "vennebjerg-kirke": {
+    "history": "Die Pfarrgemeinde datiert Vennebjerg Kirke in die Mitte des 12. Jahrhunderts. Die dem heiligen Andreas geweihte Kirche hat ein romanisches Schiff und einen Chor aus Granitquadern. Der Turm kam später hinzu. Bei einer Reparatur im Jahr 1999 kamen Fragmente mittelalterlicher Runen an der Nordwand des Chors zum Vorschein.",
+    "visit": "Vergleichen Sie von außen das Granitmauerwerk mit dem später errichteten Turm. Die erhöhte Lage bietet einen Blick über die Felder im Westen von Vendsyssel. Bei geöffneter Kirche finden Sie das Runenfeld in der Nordwestecke des Chors. Nehmen Sie Rücksicht auf Gottesdienste und Friedhofsbesucher.",
+    "access": "Ziel ist der Friedhofseingang am Klangshøjvej 23 in 9800 Hjørring. Geben Sie den vollständigen Namen Vennebjerg Kirke in die Karte ein. Die Windmühle von Vennebjerg hat einen eigenen Zugang.",
+    "photoTip": "Vom Eingang lassen sich der Turm und das Granitschiff gemeinsam aufnehmen. Lassen Sie Grabbesucher und Gottesdienste aus dem Bild.",
+    "faq": [
+      {
+        "q": "Zu welchen Zeiten kann ich hinein?",
+        "a": "Laut Pfarrgemeinde ist die Kirche geöffnet, wenn Personal auf dem Friedhof arbeitet. Fragen Sie vorher bei der Gemeinde nach, wenn Sie wegen der Runen anreisen."
+      },
+      {
+        "q": "Ist die ganze Runeninschrift lesbar?",
+        "a": "Die Zeichen sind teilweise beschädigt. Nach Angaben der Pfarrgemeinde können nur Teile der Inschrift sicher gelesen werden."
+      }
+    ]
+  },
+  "oesterklit-stokmoelle": {
+    "history": "Die Windmühle steht in der Scheune des früheren Hofs Østerklit. Naturring Tversted datiert die Scheune auf 1872 und berichtet, dass die Mühle 1912 vom Hof Bakholt hierher versetzt wurde. Sie trieb unter anderem die Dreschmaschine an, bis Motoren und Strom die Arbeit übernahmen.",
+    "visit": "Achten Sie auf die Welle, die durch das Scheunendach ragt und die Flügel trägt. Im Inneren erklären Licht und Ton auf Dänisch, Englisch und Deutsch die Nutzung der Windkraft auf dem Hof. Rundum erinnert die offene Wiese an die Landschaft vor der Aufforstung.",
+    "access": "Starten Sie am Parkplatz bei den Tverstedsøerne. Udinaturen nennt etwa einen Kilometer Fußweg. Folgen Sie der Beschilderung Richtung Østerklit durch den Wald. Eine Zufahrt zur Mühle mit dem Auto ist nicht erlaubt.",
+    "photoTip": "Nehmen Sie die Flügel von der offenen Seite der Scheune gegen den Himmel auf. Von der Seite erkennt man, wie die Welle durch das Dach geführt ist.",
+    "faq": [
+      {
+        "q": "Kann ich die Mühle in Betrieb sehen?",
+        "a": "Die Mühle ist funktionsfähig. Laut Udinaturen wird sie jedoch nicht mehr wöchentlich betrieben. Planen Sie Zeit für die Scheune und die Ausstellung ein."
+      },
+      {
+        "q": "Kann ich bis zur Scheune fahren?",
+        "a": "Parken Sie bei den Tverstedsøerne und gehen Sie zu Fuß weiter. Die Zufahrt nach Østerklit mit dem Auto ist gesperrt."
+      }
+    ]
   }
 }

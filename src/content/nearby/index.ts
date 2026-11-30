@@ -54,7 +54,7 @@ export type NearbyPlace = {
   kind: 'nature' | 'beach' | 'museum' | 'heritage';
   manager: keyof typeof managers | null;
   sources: string[];
-  photo: Photo | null;
+  photo?: Photo | null;
 };
 
 type PlaceCopy = {

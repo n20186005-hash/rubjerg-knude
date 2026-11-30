@@ -358,5 +358,37 @@
         "a": "Check the operator’s current information for individual access and open hours."
       }
     ]
+  },
+  "vennebjerg-kirke": {
+    "history": "The parish dates Vennebjerg Church to the mid-12th century and records its dedication to St Andrew. Romanesque granite blocks form the nave and chancel. The tower and other additions came later. Repairs in 1999 exposed fragments of a medieval runic inscription on the north wall of the chancel.",
+    "visit": "Begin outside to compare the granite masonry with the later tower and take in the view across the fields of western Vendsyssel. If the church is open, look for the preserved runes in the north-west corner of the chancel. Give services and cemetery visitors space.",
+    "access": "Use Klangshøjvej 23, 9800 Hjørring as the destination, then walk in through the churchyard entrance. Search for Vennebjerg Kirke by name when planning the route. Vennebjerg Windmill has its own entrance.",
+    "photoTip": "From the entrance, use a wide frame to capture the tower and granite nave together. Keep people attending services or visiting graves out of the picture.",
+    "faq": [
+      {
+        "q": "When can I go inside the church?",
+        "a": "The parish says the church opens while staff are working in the cemetery. Check with the parish first if you are coming specifically to see the runes."
+      },
+      {
+        "q": "Can I read the whole inscription?",
+        "a": "The surviving runes are damaged. The parish explains that only parts can be read with confidence."
+      }
+    ]
+  },
+  "oesterklit-stokmoelle": {
+    "history": "The shaft-driven windmill stands in the barn of the former Østerklit farm. Naturring Tversted dates the barn to 1872 and records that the mill moved here from Bakholt in 1912. It powered equipment including a threshing machine before engines and electricity took over.",
+    "visit": "Look for the shaft that rises through the barn roof and supports the sails. Inside, the sound-and-light interpretation explains how the farm used wind power in Danish, English and German. The Danish Nature Agency describes the open field as a glimpse of the landscape before the forest was planted.",
+    "access": "Start at the Tverstedsøerne car park. The public outdoor guide Udinaturen gives the walking distance as about one kilometre. Follow the forest signs to Østerklit. Visitors cannot drive to the mill itself.",
+    "photoTip": "Step back on the open side of the barn to frame the sails against the sky. A side view shows how the shaft passes through the roof.",
+    "faq": [
+      {
+        "q": "Can I see the windmill running?",
+        "a": "It has been kept in working order, but Udinaturen says it no longer runs on a weekly schedule. Plan the visit around the barn and its displays."
+      },
+      {
+        "q": "Can I drive up to the barn?",
+        "a": "Use the Tverstedsøerne car park and continue on foot. Cars are not allowed on the access to Østerklit."
+      }
+    ]
   }
 }

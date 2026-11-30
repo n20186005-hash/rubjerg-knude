@@ -402,5 +402,31 @@
       "https://vhm.dk/museerne/landskabs-og-landbrugsmuseet/"
     ],
     "photo": null
+  },
+  {
+    "slug": "vennebjerg-kirke",
+    "group": "rubjerg",
+    "name": "Vennebjerg Kirke",
+    "locality": "Vennebjerg",
+    "kind": "heritage",
+    "manager": "skallerup-parish",
+    "sources": [
+      "https://www.svmpastorat.dk/kirkerne/vennebjerg-kirke",
+      "https://www.svmpastorat.dk/kirkerne",
+      "https://www.svmpastorat.dk/kontakt"
+    ]
+  },
+  {
+    "slug": "oesterklit-stokmoelle",
+    "group": "tversted",
+    "name": "Østerklit Stokmølle",
+    "locality": "Tversted Klitplantage",
+    "kind": "heritage",
+    "manager": "agency",
+    "sources": [
+      "https://udinaturen.dk/facilitet/information/?id=4EC4F1C2-D26A-4787-A10C-A5185C662344",
+      "https://naturstyrelsen.dk/publikationer/2008/tversted-klitplantage",
+      "https://naturringtversted.dk/stokmollen/"
+    ]
   }
 ]

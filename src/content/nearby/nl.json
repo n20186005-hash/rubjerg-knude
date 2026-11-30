@@ -358,5 +358,37 @@
         "a": "Controleer de actuele toegang per gebouw bij het museum."
       }
     ]
+  },
+  "vennebjerg-kirke": {
+    "history": "De parochie dateert Vennebjerg Kirke in het midden van de twaalfde eeuw. De kerk is gewijd aan Sint-Andreas. Het romaanse schip en koor bestaan uit granietblokken. De toren is later toegevoegd. Bij herstelwerk in 1999 kwamen fragmenten van middeleeuwse runen tevoorschijn op de noordmuur van het koor.",
+    "visit": "Vergelijk buiten het graniet met de later gebouwde toren. Door de hoge ligging kijk je uit over de velden van westelijk Vendsyssel. Is de kerk open, zoek dan de runen in de noordwestelijke hoek van het koor. Geef kerkgangers en bezoekers van het kerkhof de ruimte.",
+    "access": "Navigeer naar Klangshøjvej 23, 9800 Hjørring. Loop vanaf de ingang van het kerkhof naar de kerk. Zoek op de volledige naam Vennebjerg Kirke, want de windmolen van Vennebjerg heeft een eigen toegang.",
+    "photoTip": "Neem de toren en het granieten schip vanaf de ingang samen in beeld. Fotografeer geen mensen bij graven of tijdens diensten.",
+    "faq": [
+      {
+        "q": "Wanneer kan ik de kerk bezoeken?",
+        "a": "Volgens de parochie gaat de kerk open als er personeel op het kerkhof aan het werk is. Neem vooraf contact op als je speciaal voor de runen komt."
+      },
+      {
+        "q": "Is de volledige inscriptie leesbaar?",
+        "a": "Een deel van de runen is beschadigd. De parochie kan slechts enkele delen met zekerheid lezen."
+      }
+    ]
+  },
+  "oesterklit-stokmoelle": {
+    "history": "De windmolen staat in de schuur van de vroegere boerderij Østerklit. Volgens Naturring Tversted dateert de schuur uit 1872 en kwam de molen in 1912 van boerderij Bakholt. Hij dreef onder andere de dorsmachine aan, tot motoren en elektriciteit dat werk overnamen.",
+    "visit": "Let op de as die door het dak loopt en de wieken draagt. Binnen legt een presentatie met licht en geluid in het Deens, Engels en Duits uit hoe de boerderij windkracht gebruikte. Het open veld geeft een indruk van de omgeving voordat het bos werd aangeplant.",
+    "access": "Begin op de parkeerplaats bij de Tverstedsøerne. Udinaturen geeft aan dat het ongeveer een kilometer lopen is. Volg de borden naar Østerklit door het bos. Je mag niet met de auto tot bij de molen rijden.",
+    "photoTip": "Ga op de open kant van de schuur wat achteruit om de wieken tegen de lucht te fotograferen. Van opzij zie je hoe de as door het dak loopt.",
+    "faq": [
+      {
+        "q": "Kan ik de molen zien draaien?",
+        "a": "De molen is in werkende staat bewaard gebleven. Volgens Udinaturen draait hij niet meer wekelijks. Reken voor je bezoek op de schuur en de presentatie."
+      },
+      {
+        "q": "Mag ik tot de schuur rijden?",
+        "a": "Parkeer bij de Tverstedsøerne en loop verder. De toegangsweg naar Østerklit is afgesloten voor bezoekersauto’s."
+      }
+    ]
   }
 }
