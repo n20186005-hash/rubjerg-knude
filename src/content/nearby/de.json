@@ -762,5 +762,17 @@
         "a": "Erkundigen Sie sich beim Pastorat Sindal-Astrup nach dem Zugang am gewünschten Tag. Strebepfeiler und Glockenstuhl sind von außen sichtbar."
       }
     ]
+  },
+  "sindal-moelle": {
+    "history": "Die Windmühle wurde 1872 Stein für Stein von Fjelsted auf den Møllebakken versetzt. In der gemauerten Holländerwindmühle wurde bis 1947 Getreide gemahlen. Engagierte Anwohner und der Verein Sindal Mølle haben sich seither für ihren Erhalt eingesetzt.",
+    "visit": "Achten Sie auf den weiß gekalkten quadratischen Sockel, den runden gemauerten Turm und die zwiebelförmige Haube. Von außen lässt sich die Bauform gut erkennen. Gelegentlich gibt es Ausstellungen. Auskunft zum Innenbesuch gibt die Touristeninformation in der Bibliothek von Sindal.",
+    "access": "Die Besucheradresse lautet Møllebakken 11, 9870 Sindal. Der Kartenpunkt zeigt die Windmühle. Gehen Sie das letzte Stück auf der Møllebakken zu Fuß und beachten Sie bei der Anfahrt die Beschilderung vor Ort.",
+    "photoTip": "Suchen Sie von der Straße aus einen Winkel, der Sockel, Turm und Haube gemeinsam zeigt. Seitenlicht betont die Form des Mauerwerks.",
+    "faq": [
+      {
+        "q": "Kann ich die Mühle an einem bestimmten Tag von innen besuchen?",
+        "a": "Fragen Sie die Touristeninformation in der Bibliothek nach aktuellen Öffnungen und Ausstellungen. Ein Blick auf das Gebäude von außen lässt sich auch ohne bestätigten Innenbesuch einplanen."
+      }
+    ]
   }
 }

@@ -762,5 +762,17 @@
         "a": "Spørg Sindal-Astrup Pastorat om adgang til kirkerummet på besøgsdagen. Støttepillerne og klokkestablen kan ses udefra."
       }
     ]
+  },
+  "sindal-moelle": {
+    "history": "Sindal Mølle blev flyttet sten for sten fra Fjelsted til Møllebakken i 1872. Det er en hollandsk, muret vindmølle, hvor der blev malet korn frem til 1947. Lokale frivillige og Foreningen Sindal Mølle har siden arbejdet for at bevare bygningen.",
+    "visit": "Se den hvidkalkede, firkantede base, det runde murede tårn og den løgformede møllehat. Bygningens form er let at aflæse udefra. Der holdes lejlighedsvis udstillinger i møllen. Spørg turistinformationen på Sindal Bibliotek, hvis du vil ind.",
+    "access": "Brug turistinformationens besøgsadresse Møllebakken 11, 9870 Sindal. Kortet viser selve vindmøllen. Gå det sidste stykke ad Møllebakken, og følg skiltningen på stedet ved ankomst i bil.",
+    "photoTip": "Find en vinkel fra vejen, hvor den firkantede base, det runde tårn og hatten er synlige sammen. Sidelys fremhæver formen på murværket.",
+    "faq": [
+      {
+        "q": "Kan jeg se møllen indvendigt på en bestemt dag?",
+        "a": "Turistinformationen på Sindal Bibliotek kan oplyse om aktuelle åbninger og udstillinger. Planlæg et kig på bygningen udefra, hvis du ikke har fået adgang bekræftet."
+      }
+    ]
   }
 }

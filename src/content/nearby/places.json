@@ -866,5 +866,20 @@
       "https://www.sindal-sogn.dk/kirker-og-kirkegaarde/sindal-kirkegaard",
       "https://kirker.dk/kirke/sindal-gamle-kirke/"
     ]
+  },
+  {
+    "slug": "sindal-moelle",
+    "group": "hjoerring",
+    "name": "Sindal Mølle",
+    "locality": "Sindal",
+    "kind": "heritage",
+    "manager": null,
+    "hideManagerPlaceholder": true,
+    "mapQuery": "Sindal Mølle, Møllebakken 11, 9870 Sindal, Denmark",
+    "sources": [
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/sindal-moelle-sindal-gdk643249",
+      "https://realdania.dk/nyhedsoverblik/nyheder/2012/sindal-moelle",
+      "https://lex.dk/Sindal_M%C3%B8lle"
+    ]
   }
 ]

@@ -762,5 +762,17 @@
         "a": "Ask the Sindal-Astrup parish about access on your chosen day. The buttresses and bell frame can be viewed from outside."
       }
     ]
+  },
+  "sindal-moelle": {
+    "history": "Sindal Mølle was moved stone by stone from Fjelsted to Møllebakken in 1872. The Dutch-style masonry windmill ground grain until 1947. Local volunteers and the Sindal Mølle association have since worked to preserve the building.",
+    "visit": "Look for the whitewashed square base, round masonry tower and onion-shaped cap. The structure is easy to read from outside. The mill sometimes hosts exhibitions. Ask the tourist information desk at Sindal Library about visiting the interior.",
+    "access": "Use the visitor address at Møllebakken 11, 9870 Sindal. The pin marks the windmill. Walk the final stretch along Møllebakken and follow local signs if arriving by car.",
+    "photoTip": "From the road, look for an angle that shows the square base, round tower and cap together. Side light helps bring out the shape of the masonry.",
+    "faq": [
+      {
+        "q": "Can I go inside the mill on a particular day?",
+        "a": "Ask the tourist information desk at Sindal Library about current openings and exhibitions. You can plan to see the exterior while checking whether the interior will be open."
+      }
+    ]
   }
 }
