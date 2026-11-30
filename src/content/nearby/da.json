@@ -438,5 +438,29 @@
         "a": "Nej. Parkér ved klitterne og gå resten af vejen. Følg de lokale skilte, og vend om, hvis vand eller vind gør passagen vanskelig."
       }
     ]
+  },
+  "sct-hans-kirke": {
+    "history": "Sct. Hans Kirke i Hjørring er viet til Johannes Døberen. Hjørring Bykirker daterer granitkoret til omkring 1200-tallet. Det lidt yngre skib er hovedsageligt muret i røde munkesten.",
+    "visit": "Se efter de smalle lodrette murbånd og rundbuerne på facaden. Hvis kirken er åben, kan du på skibets nordvæg se et kalkmaleri fra omkring 1350 med Sankt Kristoffer og Jesusbarnet.",
+    "access": "Gå til kirken på Kirkegårdsvej 20A, 9800 Hjørring. Brug kortet til selve kirken. Det fælles kirkekontor ligger på en anden adresse.",
+    "photoTip": "Tag et skråt billede langs muren for at fremhæve rækken af buer. Respektér skiltning om fotografering, og giv plads til kirkegængere.",
+    "faq": [
+      {
+        "q": "Hvordan tjekker jeg, om kirken er åben?",
+        "a": "Se kirkens kalender hos Hjørring Bykirker, og kontakt kirkekontoret, hvis du især vil se kalkmaleriet."
+      }
+    ]
+  },
+  "bagterp-plantage": {
+    "history": "Bagterp Plantage ligger i Hjørrings sydlige udkant. Ifølge VisitDenmark blev der plantet på de indre klitter i begyndelsen af 1900-tallet for at begrænse sandflugten.",
+    "visit": "Følg stierne i den kommunale, østlige del, hvor sandbakker veksler med løvtræer, nåletræer og krat. Hold øje med skiltene ved eventuelle kryds med MTB-spor.",
+    "access": "Brug kortnålen til den p-plads, som Udinaturen kalder Bagterp Plantage - P-plads. Fortsæt til fods i den offentligt tilgængelige, østlige del af plantagen.",
+    "photoTip": "Prøv et billede fra en sti, hvor en sandbakke danner forgrund for træerne. Bliv på stien og giv plads til andre.",
+    "faq": [
+      {
+        "q": "Kan jeg gå gennem hele plantagen?",
+        "a": "Den kommunale, østlige del har offentlig adgang. Den vestlige del er område uden offentlig adgang. Følg afmærkningen på stedet."
+      }
+    ]
   }
 }

@@ -438,5 +438,29 @@
         "a": "Nee. Parkeer bij de duinen en loop verder. Volg de borden en keer om als wind of water de doorgang bemoeilijkt."
       }
     ]
+  },
+  "sct-hans-kirke": {
+    "history": "De Sct. Hans Kirke in Hjørring is gewijd aan Johannes de Doper. Volgens de parochie dateert het granieten koor ongeveer uit de dertiende eeuw. Het iets jongere schip is vooral gebouwd van rode middeleeuwse baksteen.",
+    "visit": "Let op de smalle verticale muurbanden en de rij ronde boogjes. Als de kerk open is, zie je aan de noordwand van het schip een muurschildering van rond 1350 met Sint-Christoffel en het Christuskind.",
+    "access": "Loop naar de kerk aan Kirkegårdsvej 20A, 9800 Hjørring. De kaart wijst de kerk zelf aan. Het gezamenlijke parochiekantoor heeft een ander adres.",
+    "photoTip": "Fotografeer schuin langs de gevel om de rij boogjes goed te laten uitkomen. Volg aanwijzingen over foto’s en geef kerkgangers de ruimte.",
+    "faq": [
+      {
+        "q": "Hoe weet ik of de kerk open is?",
+        "a": "Bekijk de kalender van Hjørring Bykirker. Vraag vooraf bij het parochiekantoor naar toegang als je speciaal voor de muurschildering komt."
+      }
+    ]
+  },
+  "bagterp-plantage": {
+    "history": "Bagterp Plantage ligt aan de zuidrand van Hjørring. Volgens VisitDenmark werd het bos begin twintigste eeuw op landduinen aangeplant om stuivend zand tegen te houden.",
+    "visit": "Volg de paden in het gemeentelijke oostelijke deel, waar zandheuvels afwisselen met loofbomen, naaldbomen en struiken. Let op borden bij kruisingen met mountainbikeroutes.",
+    "access": "Gebruik het kaartpunt voor de parkeerplaats die Udinaturen vermeldt als Bagterp Plantage - P-plads. Loop vanaf daar verder in het openbare oostelijke deel van het bos.",
+    "photoTip": "Fotografeer vanaf het pad een zandheuvel op de voorgrond, met de bomen erachter. Blijf op het pad en geef anderen ruimte.",
+    "faq": [
+      {
+        "q": "Mag ik door het hele bos lopen?",
+        "a": "Het gemeentelijke oostelijke deel is openbaar toegankelijk. Het westelijke deel is gesloten voor het publiek. Volg de borden ter plaatse."
+      }
+    ]
   }
 }

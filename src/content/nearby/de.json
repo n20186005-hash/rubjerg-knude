@@ -438,5 +438,29 @@
         "a": "Nein. Parken Sie bei den Dünen und gehen Sie zu Fuß weiter. Beachten Sie die Schilder und kehren Sie um, wenn Wind oder Wasser den Weg erschweren."
       }
     ]
+  },
+  "sct-hans-kirke": {
+    "history": "Die Sct. Hans Kirke in Hjørring ist Johannes dem Täufer geweiht. Die Kirchengemeinde datiert den Granitchor ungefähr ins 13. Jahrhundert. Das etwas jüngere Schiff besteht überwiegend aus roten Backsteinen.",
+    "visit": "Achten Sie auf die schmalen senkrechten Mauerstreifen und den Rundbogenfries. Bei geöffneter Kirche finden Sie an der Nordwand des Schiffs ein Wandbild um 1350 mit dem heiligen Christophorus und dem Jesuskind.",
+    "access": "Gehen Sie zur Kirche an der Kirkegårdsvej 20A, 9800 Hjørring. Der Kartenpunkt führt zur Kirche. Das gemeinsame Kirchenbüro ist an einer anderen Adresse.",
+    "photoTip": "Fotografieren Sie schräg an der Fassade entlang, damit die Bogenreihe hervortritt. Beachten Sie Foto-Hinweise und lassen Sie Platz für Gottesdienstbesucher.",
+    "faq": [
+      {
+        "q": "Wie prüfe ich die Öffnungszeiten?",
+        "a": "Sehen Sie in den Kalender von Hjørring Bykirker. Wenn Sie wegen des Wandbilds kommen, fragen Sie vorab beim Kirchenbüro nach."
+      }
+    ]
+  },
+  "bagterp-plantage": {
+    "history": "Die Bagterp Plantage liegt am Südrand von Hjørring. Laut VisitDenmark wurde das Gebiet mit seinen Binnendünen Anfang des 20. Jahrhunderts bepflanzt, um den Flugsand einzudämmen.",
+    "visit": "Folgen Sie den Wegen im städtischen Ostteil. Sandhügel wechseln sich dort mit Laubwald, Nadelbäumen und Gebüsch ab. Achten Sie auf Schilder an Kreuzungen mit Mountainbike-Strecken.",
+    "access": "Nutzen Sie den Kartenpunkt für den bei Udinaturen als Bagterp Plantage - P-plads geführten Parkplatz. Gehen Sie von dort in den öffentlich zugänglichen Ostteil.",
+    "photoTip": "Fotografieren Sie vom Weg aus mit einer Sandkuppe im Vordergrund und Bäumen dahinter. Bleiben Sie auf dem Weg und lassen Sie andere vorbei.",
+    "faq": [
+      {
+        "q": "Kann ich durch den gesamten Wald spazieren?",
+        "a": "Der städtische Ostteil ist öffentlich zugänglich. Im Westteil gibt es keinen öffentlichen Zugang. Beachten Sie die Beschilderung."
+      }
+    ]
   }
 }

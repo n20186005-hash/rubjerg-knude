@@ -481,5 +481,31 @@
       "https://udinaturen.dk/facilitet/p-plads/?id=646b9786-4d21-11e8-99ff-0242ac120015",
       "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD"
     ]
+  },
+  {
+    "slug": "sct-hans-kirke",
+    "group": "hjoerring",
+    "name": "Sct. Hans Kirke",
+    "locality": "Hjørring",
+    "kind": "heritage",
+    "manager": "sct-hans-parish",
+    "mapQuery": "Sct. Hans Kirke, Kirkegårdsvej 20A, 9800 Hjørring, Denmark",
+    "sources": [
+      "https://www.hjorringbykirker.dk/sct-hans-kirke/om-kirken",
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/sct-hans-kirke-hjoerring-gdk595436"
+    ]
+  },
+  {
+    "slug": "bagterp-plantage",
+    "group": "hjoerring",
+    "name": "Bagterp Plantage",
+    "locality": "Hjørring",
+    "kind": "nature",
+    "manager": "bagterp-municipality",
+    "mapQuery": "57.440577298329607,9.994375624303675",
+    "sources": [
+      "https://www.visitdenmark.dk/danmark/explore/bagterp-plantage-hjoerring-gdk640460",
+      "https://udinaturen.dk/facilitet/p-plads/?id=F22B66AB-68A2-4397-98D4-5A4FB2B8AA71"
+    ]
   }
 ]

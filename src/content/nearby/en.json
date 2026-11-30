@@ -438,5 +438,29 @@
         "a": "No. Park by the dunes and finish on foot. Follow local signs and turn back if wind or water makes the passage difficult."
       }
     ]
+  },
+  "sct-hans-kirke": {
+    "history": "Sct. Hans Kirke in Hjørring is dedicated to John the Baptist. The parish dates the granite chancel to around the 13th century. The slightly later nave is built mainly of red medieval brick.",
+    "visit": "Look for the narrow vertical bands in the stonework and the row of rounded arches. If the church is open, the north wall of the nave has a wall painting of St Christopher carrying the Christ Child, dated to around 1350.",
+    "access": "Walk to the church at Kirkegårdsvej 20A, 9800 Hjørring. The map targets the church itself. The shared church office is at a different address.",
+    "photoTip": "Photograph along the wall at an angle to show the rhythm of the arches. Follow posted photography rules and give worshippers room.",
+    "faq": [
+      {
+        "q": "How can I check whether the church is open?",
+        "a": "See the Hjørring Bykirker calendar and ask the church office in advance if you are coming especially to see the wall painting."
+      }
+    ]
+  },
+  "bagterp-plantage": {
+    "history": "Bagterp Plantage lies on the southern edge of Hjørring. According to VisitDenmark, the plantation was established on inland dunes in the early 20th century to curb drifting sand.",
+    "visit": "Follow paths in the municipal eastern section, where sandy rises alternate with broadleaf trees, conifers and scrub. Watch for signs at any crossing with mountain-bike tracks.",
+    "access": "Use the map pin for the car park listed by Udinaturen as Bagterp Plantage - P-plads. From there, continue on foot in the public eastern section of the woodland.",
+    "photoTip": "Frame a sandy rise in front of the trees from the path. Stay on the path and leave room for others to pass.",
+    "faq": [
+      {
+        "q": "Can I walk through the whole plantation?",
+        "a": "The municipal eastern section is open to the public. The western part has no public access. Follow the signs on site."
+      }
+    ]
   }
 }

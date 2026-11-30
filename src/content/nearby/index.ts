@@ -31,6 +31,8 @@ export const managers = {
   abbey: { name: 'Børglum Kloster', url: 'https://www.boerglumkloster.dk/' },
   art: { name: 'Vendsyssel Kunstmuseum', url: 'https://vkm.dk/' },
   history: { name: 'Vendsyssel Historiske Museum', url: 'https://vhm.dk/museerne/' },
+  'sct-hans-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-hans-kirke' },
+  'bagterp-municipality': { name: 'Hjørring Kommune', url: 'https://www.visitdenmark.dk/danmark/explore/bagterp-plantage-hjoerring-gdk640460' },
   'sct-olai-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-olai-kirke' },
   'hjoerring-kommune': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD' },
   'hjoerring-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-catharina-kirke' },
