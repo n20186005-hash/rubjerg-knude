@@ -55,6 +55,7 @@ export const managers = {
   'soerig-parish': { name: 'Bindslev-Sørig Pastorat', url: 'https://www.bindslev-soerig-kirker.dk/kirker/sorig-kirke' },
   'sindal-astrup-parish': { name: 'Sindal-Astrup Pastorat', url: 'https://www.sindal-sogn.dk/kirker-og-kirkegaarde/sindal-gl-kirke' },
   'glashuset-vange': { name: 'Glashuset Lønstrup', url: 'https://www.vangeglas.dk/' },
+  'action-house': { name: 'Action House', url: 'https://actionhouse.dk/kontakt/' },
   'kjul-municipality': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015' },
   'hjoerring-kommune': { name: 'Hjørring Kommune', url: 'https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD' },
   'hjoerring-parish': { name: 'Hjørring Bykirker', url: 'https://www.hjorringbykirker.dk/sct-catharina-kirke' },

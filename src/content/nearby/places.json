@@ -923,5 +923,19 @@
       "https://www.visitdenmark.dk/danmark/explore/glashuset-vange-glas-gdk595247",
       "https://oplevloenstrup.dk/virksomheder/glashuset-vange-glas"
     ]
+  },
+  {
+    "slug": "action-house-loekken",
+    "group": "loekken",
+    "name": "Action House",
+    "locality": "Løkken",
+    "kind": "heritage",
+    "manager": "action-house",
+    "mapQuery": "57.373452,9.7285418999",
+    "sources": [
+      "https://actionhouse.dk/kontakt/",
+      "https://actionhouse.dk/om-os/",
+      "https://www.visitdenmark.dk/danmark/explore/action-house-gdk596888"
+    ]
   }
 ]

@@ -810,5 +810,17 @@
         "a": "Besøgende kan følge arbejdet i det åbne værksted, når glaspusterne er i gang. Kontakt Glashuset for at høre om arbejdet på den dag, du vil besøge det."
       }
     ]
+  },
+  "action-house-loekken": {
+    "history": "Action House åbnede i 1994 i de tidligere RC Caravans-bygninger i Løkken. Indendørs gokart og bowling var blandt de første aktiviteter. Senere kom flere baner og et større indendørs legeland til.",
+    "visit": "Vælg aktivitet efter gruppen. Bowling kan samle børn og voksne om samme bane, mens gokart og legeland giver to forskellige måder at bruge tiden på. Se stedets aktivitetsoversigt for alderskrav, priser og ledige tider.",
+    "access": "Brug besøgsadressen Industrivej 1, 9480 Løkken. Kortet følger VisitDenmarks officielle kørselsvejledning til stedet. Gå fra Industrivej til centerets indgang, og følg skiltningen frem til receptionen.",
+    "photoTip": "Til et gruppefoto kan I vælge et roligt sted ved indgangen eller i et venteområde. Spørg personalet før fotografering ved aktiviteterne, og giv andre gæster plads.",
+    "faq": [
+      {
+        "q": "Skal vi booke på forhånd?",
+        "a": "Kontakt centeret eller brug dets onlinebooking for den ønskede aktivitet og dato. Kapacitet og adgangskrav afhænger af aktiviteten."
+      }
+    ]
   }
 }
