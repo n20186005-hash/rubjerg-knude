@@ -786,5 +786,17 @@
         "a": "The municipality’s visitor guidance prohibits dogs, cycling and horse riding in the protected area."
       }
     ]
+  },
+  "nybaek-plantage": {
+    "history": "The Danish Nature Agency acquired Nybæk Plantage in 1957–58. The woodland lies on a former spit formed in the Stone Age sea, with windblown sand over peat. The straight forest roads and deep ditches show how the wet ground was drained.",
+    "visit": "Follow the blue route through Sitka spruce, drainage ditches and open ground around two ponds dug in the late 1970s. A picnic shelter about 200 metres from the main car park makes a convenient stop. The paths offer views across grass and wet ground by the water.",
+    "access": "Use the main entrance at the large rest area at Løkkensvej 998, 9480 Løkken. Coming from Løkken, it is east of the main road just after crossing the Nybæk stream. The pin marks the car park. Continue on foot along the forest road.",
+    "photoTip": "Use the straight forest road as a leading line or frame a pond from the path. Keep to firm ground near ditches and soft banks.",
+    "faq": [
+      {
+        "q": "Where should I start the blue route?",
+        "a": "Enter from the main car park on Løkkensvej and use the on-site signs and VisitNordvestkysten route map."
+      }
+    ]
   }
 }

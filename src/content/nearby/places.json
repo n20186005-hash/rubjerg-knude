@@ -895,5 +895,19 @@
       "https://udinaturen.dk/facilitet/p-plads/?id=F7A06F86-FECE-11E8-ABE7-0242AC120015",
       "https://udinaturen.dk/rute/vandrerute/?routeid=0e58c154-128f-11ea-8146-0242ac120015"
     ]
+  },
+  {
+    "slug": "nybaek-plantage",
+    "group": "loekken",
+    "name": "Nybæk Plantage",
+    "locality": "Løkken",
+    "kind": "nature",
+    "manager": "agency",
+    "mapQuery": "57.3525677,9.7075065",
+    "sources": [
+      "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/nybaek-plantage-gdk739268",
+      "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=20100BC6-52E4-4EE4-8D7A-4AC4540F6971",
+      "https://naturstyrelsen.dk/media/ux2n55ja/nybaeks73.pdf"
+    ]
   }
 ]

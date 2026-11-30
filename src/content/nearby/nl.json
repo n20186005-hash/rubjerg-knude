@@ -786,5 +786,17 @@
         "a": "Volgens de gemeentelijke bezoekersinformatie zijn honden, fietsen en paardrijden in het beschermde gebied niet toegestaan."
       }
     ]
+  },
+  "nybaek-plantage": {
+    "history": "De Deense natuurbeheerder verwierf Nybæk Plantage in 1957–58. Het bos ligt op een voormalige landtong uit de steentijd, waar stuifzand op veen ligt. De rechte boswegen en diepe sloten laten zien hoe het natte terrein werd ontwaterd.",
+    "visit": "Volg de blauwe route langs sitkasparren, sloten en open stukken bij twee vijvers die eind jaren zeventig werden gegraven. Op ongeveer 200 meter van de hoofdparkeerplaats staat een picknickhut. Vanaf de paden kijk je uit over gras en drassige oevers bij het water.",
+    "access": "Gebruik de hoofdingang bij de grote rustplaats aan Løkkensvej 998, 9480 Løkken. Vanuit Løkken ligt die direct na de Nybæk aan de oostkant van de hoofdweg. De kaart wijst de parkeerplaats aan. Ga daarna te voet verder over de bosweg.",
+    "photoTip": "Gebruik de rechte bosweg als lijn naar de achtergrond of fotografeer een vijver vanaf het pad. Blijf bij sloten en zachte oevers op stevige grond.",
+    "faq": [
+      {
+        "q": "Waar begin ik aan de blauwe route?",
+        "a": "Ga het bos in vanaf de hoofdparkeerplaats aan Løkkensvej en volg de plaatselijke borden en de routekaart van VisitNordvestkysten."
+      }
+    ]
   }
 }

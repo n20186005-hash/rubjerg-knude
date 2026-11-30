@@ -786,5 +786,17 @@
         "a": "Kommunens besøgsvejledning angiver, at hunde, cykler og ridning ikke er tilladt i det fredede område."
       }
     ]
+  },
+  "nybaek-plantage": {
+    "history": "Naturstyrelsen erhvervede Nybæk Plantage i 1957–58. Skoven ligger på en tidligere tange fra stenalderhavet, hvor flyvesand ligger over tørven. De lige skovveje og dybe grøfter viser, hvordan det våde terræn tidligere blev drænet.",
+    "visit": "Følg den blå rute mellem sitkagran, grøfter og åbne partier ved de to gravede søer fra slutningen af 1970’erne. Ved madpakkehuset kan du tage en pause omkring 200 meter fra hovedparkeringen. Giv dig tid til at se over det åbne græs og de fugtige partier ved søerne.",
+    "access": "Brug hovedindgangen ved den store rasteplads på Løkkensvej 998, 9480 Løkken. Kommer du fra Løkken, ligger pladsen øst for hovedvejen, lige efter Nybæk. Kortet markerer parkeringen. Fortsæt til fods ad skovvejen.",
+    "photoTip": "Brug skovvejens lige linjer som forgrund, eller fotografér en af søerne fra stien. Bliv på fast underlag ved grøfter og bløde bredder.",
+    "faq": [
+      {
+        "q": "Hvor starter den blå rute?",
+        "a": "Gå ind fra hovedparkeringen ved Løkkensvej, og følg den lokale skiltning og rutekortet fra VisitNordvestkysten."
+      }
+    ]
   }
 }

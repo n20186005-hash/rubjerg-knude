@@ -786,5 +786,17 @@
         "a": "Laut den Besucherhinweisen der Gemeinde sind Hunde, Radfahren und Reiten im Schutzgebiet untersagt."
       }
     ]
+  },
+  "nybaek-plantage": {
+    "history": "Die dänische Naturbehörde erwarb die Nybæk Plantage 1957–58. Der Wald liegt auf einer ehemaligen Landzunge aus der Steinzeit. Dort lagert Flugsand über Torf. Die geraden Waldwege und tiefen Gräben zeigen, wie das feuchte Gelände entwässert wurde.",
+    "visit": "Folgen Sie dem blauen Weg zwischen Sitkafichten, Gräben und den offenen Flächen an den beiden Ende der 1970er-Jahre angelegten Teichen. Rund 200 Meter vom Hauptparkplatz entfernt steht eine Picknickhütte. Von den Wegen aus können Sie über die Wiesen und feuchten Bereiche am Wasser blicken.",
+    "access": "Nutzen Sie den Haupteingang am großen Rastplatz an der Løkkensvej 998, 9480 Løkken. Von Løkken aus liegt er gleich hinter dem Nybæk östlich der Hauptstraße. Der Kartenpunkt zeigt den Parkplatz. Gehen Sie von dort auf dem Waldweg weiter.",
+    "photoTip": "Nutzen Sie die geraden Linien des Waldwegs für den Vordergrund oder fotografieren Sie einen Teich vom Weg aus. Bleiben Sie an Gräben und weichen Ufern auf festem Untergrund.",
+    "faq": [
+      {
+        "q": "Wo beginnt der blaue Weg?",
+        "a": "Betreten Sie den Wald am Hauptparkplatz an der Løkkensvej und orientieren Sie sich an den Schildern und der Karte von VisitNordvestkysten."
+      }
+    ]
   }
 }
