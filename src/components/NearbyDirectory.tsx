@@ -1,4 +1,4 @@
-import { areaNames, getPlacePath, nearbyPath, nearbyPlaces } from '@/content/nearby';
+import { areaNames, getAreaName, getPlaceName, getPlacePath, nearbyPath, nearbyPlaces } from '@/content/nearby';
 import labels from '@/content/nearby/labels';
 import { getLocalePath, type AppLocale } from '@/i18n/config';
 
@@ -18,19 +18,19 @@ export default function NearbyDirectory({ locale, directory = false }: { locale:
           </a>
         )}
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {Object.entries(areaNames).map(([key, name]) => (
+          {(Object.keys(areaNames) as (keyof typeof areaNames)[]).map((key) => (
             <section key={key} id={directory ? key : undefined} className="scroll-mt-20 rounded-xl border p-5" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
-              <GroupHeading className="font-display mb-3 text-xl font-semibold">{name}</GroupHeading>
+              <GroupHeading className="font-display mb-3 text-xl font-semibold">{getAreaName(key, locale)}</GroupHeading>
               {directory ? (
                 <ul className="space-y-2">
                   {nearbyPlaces.filter((place) => place.group === key).map((place) => (
                     <li key={place.slug}>
-                      <a className="hover:underline" href={getLocalePath(locale, getPlacePath(place.slug))}>{place.name}</a>
+                      <a className="hover:underline" href={getLocalePath(locale, getPlacePath(place.slug))}>{getPlaceName(place, locale)}</a>
                     </li>
                   ))}
                 </ul>
               ) : (
-                <a className="underline" aria-label={`${t.menu} · ${name}`} href={`${getLocalePath(locale, nearbyPath)}#${key}`}>{t.menu} →</a>
+                <a className="underline" aria-label={`${t.menu} · ${getAreaName(key, locale)}`} href={`${getLocalePath(locale, nearbyPath)}#${key}`}>{t.menu} →</a>
               )}
             </section>
           ))}

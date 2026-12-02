@@ -1,0 +1,410 @@
+{
+  "rubjerg-klitplantage": {
+    "zh": "鲁比约沙丘林",
+    "en": "Rubjerg Dune Plantation",
+    "de": "Dünenwald Rubjerg",
+    "nl": "Duinbos Rubjerg"
+  },
+  "strandfogedgaarden": {
+    "zh": "海岸巡守员故居",
+    "en": "Strandfogedgården Coast Warden Museum",
+    "de": "Strandfogedgården – Museum des Strandvogts",
+    "nl": "Strandfogedgården – museum van de strandvoogd"
+  },
+  "maarup-kirkegaard": {
+    "zh": "莫鲁普教堂旧墓园",
+    "en": "Mårup Church Cemetery",
+    "de": "Friedhof der ehemaligen Kirche von Mårup",
+    "nl": "Begraafplaats bij de voormalige kerk van Mårup"
+  },
+  "rubjerg-gamle-kirkegaard": {
+    "zh": "鲁比约旧墓园",
+    "en": "Old Rubjerg Cemetery",
+    "de": "Alter Friedhof von Rubjerg",
+    "nl": "Oude begraafplaats van Rubjerg"
+  },
+  "vennebjerg-moelle": {
+    "zh": "文讷比约风车",
+    "en": "Vennebjerg Windmill",
+    "de": "Windmühle Vennebjerg",
+    "nl": "Windmolen van Vennebjerg"
+  },
+  "skallerup-kirke": {
+    "zh": "斯卡勒鲁普教堂",
+    "en": "Skallerup Church",
+    "de": "Kirche von Skallerup",
+    "nl": "Kerk van Skallerup"
+  },
+  "lonstrup-strand": {
+    "zh": "隆斯特鲁普海滩",
+    "en": "Lønstrup Beach",
+    "de": "Strand von Lønstrup",
+    "nl": "Strand van Lønstrup"
+  },
+  "furreby-kystbatteri": {
+    "zh": "富勒比海岸炮台",
+    "en": "Furreby Coastal Battery",
+    "de": "Küstenbatterie Furreby",
+    "nl": "Kustbatterij van Furreby"
+  },
+  "noerre-lyngby-strand": {
+    "zh": "北灵比海滩",
+    "en": "Nørre Lyngby Beach",
+    "de": "Strand von Nørre Lyngby",
+    "nl": "Strand van Nørre Lyngby"
+  },
+  "boerglum-kloster": {
+    "zh": "伯尔卢姆修道院",
+    "en": "Børglum Abbey",
+    "de": "Kloster Børglum",
+    "nl": "Abdij van Børglum"
+  },
+  "loekken-mole": {
+    "zh": "洛肯防波堤",
+    "en": "Løkken Breakwater",
+    "de": "Mole von Løkken",
+    "nl": "Havendam van Løkken"
+  },
+  "loekken-museum": {
+    "zh": "洛肯博物馆",
+    "en": "Løkken Museum",
+    "de": "Museum von Løkken",
+    "nl": "Museum van Løkken"
+  },
+  "loekken-strand": {
+    "zh": "洛肯海滩",
+    "en": "Løkken Beach",
+    "de": "Strand von Løkken",
+    "nl": "Strand van Løkken"
+  },
+  "vendsyssel-kunstmuseum": {
+    "zh": "文叙瑟尔艺术博物馆",
+    "en": "Vendsyssel Art Museum",
+    "de": "Kunstmuseum Vendsyssel",
+    "nl": "Kunstmuseum Vendsyssel"
+  },
+  "vendsyssel-historiske-museum": {
+    "zh": "文叙瑟尔历史博物馆",
+    "en": "Vendsyssel Historical Museum",
+    "de": "Historisches Museum Vendsyssel",
+    "nl": "Historisch Museum Vendsyssel"
+  },
+  "sankt-catharinae-kirke": {
+    "zh": "圣凯瑟琳教堂",
+    "en": "St Catherine’s Church",
+    "de": "St.-Katharinen-Kirche",
+    "nl": "Sint-Catharinakerk"
+  },
+  "svanelunden": {
+    "zh": "天鹅林公园",
+    "en": "Svanelunden Park",
+    "de": "Svanelunden-Park",
+    "nl": "Svanelundenpark"
+  },
+  "hjoerring-bjerge": {
+    "zh": "约灵丘陵",
+    "en": "Hjørring Hills",
+    "de": "Hügel von Hjørring",
+    "nl": "Heuvels van Hjørring"
+  },
+  "hirtshals-fyr": {
+    "zh": "希茨海尔斯灯塔",
+    "en": "Hirtshals Lighthouse",
+    "de": "Leuchtturm Hirtshals",
+    "nl": "Vuurtoren van Hirtshals"
+  },
+  "bunkermuseet-hirtshals": {
+    "zh": "希茨海尔斯地堡博物馆",
+    "en": "Hirtshals Bunker Museum",
+    "de": "Bunkermuseum Hirtshals",
+    "nl": "Bunkermuseum Hirtshals"
+  },
+  "nordsoeen-oceanarium": {
+    "zh": "北海海洋馆",
+    "en": "North Sea Oceanarium",
+    "de": "Nordsee-Ozeanarium",
+    "nl": "Noordzee-oceanarium"
+  },
+  "hirtshals-museum": {
+    "zh": "希茨海尔斯博物馆",
+    "en": "Hirtshals Museum",
+    "de": "Museum von Hirtshals",
+    "nl": "Museum van Hirtshals"
+  },
+  "husmoderstranden": {
+    "zh": "胡斯莫德海滩",
+    "en": "Husmoderstranden Beach",
+    "de": "Strand Husmoderstranden",
+    "nl": "Strand Husmoderstranden"
+  },
+  "tornby-koebmandsgaard": {
+    "zh": "托恩比老商号",
+    "en": "Tornby Old Merchant’s House",
+    "de": "Alter Kaufmannshof Tornby",
+    "nl": "Oud koopmanshuis van Tornby"
+  },
+  "tornby-klitplantage": {
+    "zh": "托恩比沙丘林",
+    "en": "Tornby Dune Plantation",
+    "de": "Dünenwald Tornby",
+    "nl": "Duinbos Tornby"
+  },
+  "tornby-strand": {
+    "zh": "托恩比海滩",
+    "en": "Tornby Beach",
+    "de": "Strand von Tornby",
+    "nl": "Strand van Tornby"
+  },
+  "tversted-strand": {
+    "zh": "特韦斯泰兹海滩",
+    "en": "Tversted Beach",
+    "de": "Strand von Tversted",
+    "nl": "Strand van Tversted"
+  },
+  "tverstedsoeerne": {
+    "zh": "特韦斯泰兹湖群",
+    "en": "Tversted Lakes",
+    "de": "Tversted-Seen",
+    "nl": "Meren van Tversted"
+  },
+  "uggerby-klitplantage": {
+    "zh": "乌格比沙丘林",
+    "en": "Uggerby Dune Plantation",
+    "de": "Dünenwald Uggerby",
+    "nl": "Duinbos Uggerby"
+  },
+  "mosbjerg-landbrugsmuseum": {
+    "zh": "莫斯比约乡土与农业博物馆",
+    "en": "Mosbjerg Landscape and Agriculture Museum",
+    "de": "Landschafts- und Landwirtschaftsmuseum Mosbjerg",
+    "nl": "Museum voor landschap en landbouw in Mosbjerg"
+  },
+  "vennebjerg-kirke": {
+    "zh": "文讷比约教堂",
+    "en": "Vennebjerg Church",
+    "de": "Kirche von Vennebjerg",
+    "nl": "Kerk van Vennebjerg"
+  },
+  "oesterklit-stokmoelle": {
+    "zh": "厄斯特克利特柱式风车",
+    "en": "Østerklit Post Mill",
+    "de": "Bockwindmühle Østerklit",
+    "nl": "Standerdmolen Østerklit"
+  },
+  "loenstrup-kirke": {
+    "zh": "隆斯特鲁普教堂",
+    "en": "Lønstrup Church",
+    "de": "Kirche von Lønstrup",
+    "nl": "Kerk van Lønstrup"
+  },
+  "loekken-miniby": {
+    "zh": "洛肯微缩城",
+    "en": "Løkken Miniature Town",
+    "de": "Miniaturstadt Løkken",
+    "nl": "Miniatuurstad Løkken"
+  },
+  "sct-olai-kirke": {
+    "zh": "圣奥莱教堂",
+    "en": "St Olai Church",
+    "de": "St.-Olai-Kirche",
+    "nl": "Sint-Olaikerk"
+  },
+  "kaersgaard-strand": {
+    "zh": "凯尔斯高海滩",
+    "en": "Kærsgård Beach",
+    "de": "Strand von Kærsgård",
+    "nl": "Strand van Kærsgård"
+  },
+  "sct-hans-kirke": {
+    "zh": "圣汉斯教堂",
+    "en": "St Hans Church",
+    "de": "St.-Johannis-Kirche",
+    "nl": "Sint-Janskerk"
+  },
+  "bagterp-plantage": {
+    "zh": "巴格特普林地",
+    "en": "Bagterp Plantation",
+    "de": "Waldgebiet Bagterp",
+    "nl": "Bosgebied Bagterp"
+  },
+  "lilleheden-klitplantage": {
+    "zh": "利勒赫登沙丘林",
+    "en": "Lilleheden Dune Plantation",
+    "de": "Dünenwald Lilleheden",
+    "nl": "Duinbos Lilleheden"
+  },
+  "bindslev-gl-elvaerk": {
+    "zh": "宾斯莱乌老水力发电站",
+    "en": "Bindslev Old Hydroelectric Plant",
+    "de": "Altes Wasserkraftwerk Bindslev",
+    "nl": "Oude waterkrachtcentrale van Bindslev"
+  },
+  "slotved-skov": {
+    "zh": "斯洛特韦兹森林",
+    "en": "Slotved Forest",
+    "de": "Wald von Slotved",
+    "nl": "Bos van Slotved"
+  },
+  "kjul-strand": {
+    "zh": "屈尔海滩",
+    "en": "Kjul Beach",
+    "de": "Strand von Kjul",
+    "nl": "Strand van Kjul"
+  },
+  "hirtshals-kirke": {
+    "zh": "希茨海尔斯教堂",
+    "en": "Hirtshals Church",
+    "de": "Kirche von Hirtshals",
+    "nl": "Kerk van Hirtshals"
+  },
+  "tolne-skovpavillon": {
+    "zh": "托尔讷森林亭",
+    "en": "Tolne Forest Pavilion",
+    "de": "Waldpavillon Tolne",
+    "nl": "Bospaviljoen Tolne"
+  },
+  "hellehoej": {
+    "zh": "海勒高古墓丘",
+    "en": "Hellehøj Burial Mound",
+    "de": "Grabhügel Hellehøj",
+    "nl": "Grafheuvel Hellehøj"
+  },
+  "herregaarden-odden": {
+    "zh": "奥登庄园",
+    "en": "Odden Manor",
+    "de": "Herrenhaus Odden",
+    "nl": "Landhuis Odden"
+  },
+  "asdal-voldanlaeg": {
+    "zh": "阿斯达尔城堡土垒遗址",
+    "en": "Asdal Castle Earthworks",
+    "de": "Burgwallanlage Asdal",
+    "nl": "Aarden verdedigingswerken van Asdal"
+  },
+  "noerlev-strand": {
+    "zh": "讷勒夫海滩",
+    "en": "Nørlev Beach",
+    "de": "Strand von Nørlev",
+    "nl": "Strand van Nørlev"
+  },
+  "christiansgave": {
+    "zh": "克里斯蒂安斯加韦公园",
+    "en": "Christiansgave Park",
+    "de": "Christiansgave-Park",
+    "nl": "Christiansgavepark"
+  },
+  "horne-kirke": {
+    "zh": "霍讷教堂",
+    "en": "Horne Church",
+    "de": "Kirche von Horne",
+    "nl": "Kerk van Horne"
+  },
+  "katsig-bakker": {
+    "zh": "卡齐格丘陵",
+    "en": "Katsig Hills",
+    "de": "Hügel von Katsig",
+    "nl": "Heuvels van Katsig"
+  },
+  "asdal-kirke": {
+    "zh": "阿斯达尔教堂",
+    "en": "Asdal Church",
+    "de": "Kirche von Asdal",
+    "nl": "Kerk van Asdal"
+  },
+  "tornby-kirke": {
+    "zh": "托恩比教堂",
+    "en": "Tornby Church",
+    "de": "Kirche von Tornby",
+    "nl": "Kerk van Tornby"
+  },
+  "sct-knuds-kilde": {
+    "zh": "圣克努特泉",
+    "en": "St Knud’s Spring",
+    "de": "St.-Knuds-Quelle",
+    "nl": "Sint-Knudbron"
+  },
+  "tversted-kirke": {
+    "zh": "特韦斯泰兹教堂",
+    "en": "Tversted Church",
+    "de": "Kirche von Tversted",
+    "nl": "Kerk van Tversted"
+  },
+  "baalhoeje": {
+    "zh": "博尔高丘群",
+    "en": "Bålhøje Hills",
+    "de": "Hügelgruppe Bålhøje",
+    "nl": "Heuvelgroep Bålhøje"
+  },
+  "uggerby-kirke": {
+    "zh": "乌格比教堂",
+    "en": "Uggerby Church",
+    "de": "Kirche von Uggerby",
+    "nl": "Kerk van Uggerby"
+  },
+  "tornby-bjerg": {
+    "zh": "托恩比山",
+    "en": "Tornby Hill",
+    "de": "Anhöhe Tornby",
+    "nl": "Heuvel van Tornby"
+  },
+  "vidstrup-kirke": {
+    "zh": "维兹斯楚普教堂",
+    "en": "Vidstrup Church",
+    "de": "Kirche von Vidstrup",
+    "nl": "Kerk van Vidstrup"
+  },
+  "den-gemte-bro-nymoelle-baek": {
+    "zh": "尼默勒溪隐桥",
+    "en": "Hidden Bridge over Nymølle Brook",
+    "de": "Verborgene Brücke am Nymølle-Bach",
+    "nl": "Verborgen brug bij de Nymøllebeek"
+  },
+  "bindslev-kirke": {
+    "zh": "宾斯莱乌教堂",
+    "en": "Bindslev Church",
+    "de": "Kirche von Bindslev",
+    "nl": "Kerk van Bindslev"
+  },
+  "soerig-kirke": {
+    "zh": "瑟里教堂",
+    "en": "Sørig Church",
+    "de": "Kirche von Sørig",
+    "nl": "Kerk van Sørig"
+  },
+  "sindal-gl-kirke": {
+    "zh": "辛达尔老教堂",
+    "en": "Old Sindal Church",
+    "de": "Alte Kirche von Sindal",
+    "nl": "Oude kerk van Sindal"
+  },
+  "sindal-moelle": {
+    "zh": "辛达尔风车",
+    "en": "Sindal Windmill",
+    "de": "Windmühle Sindal",
+    "nl": "Windmolen van Sindal"
+  },
+  "aasted-aadal": {
+    "zh": "奥斯泰兹河谷",
+    "en": "Åsted River Valley",
+    "de": "Åsted-Flusstal",
+    "nl": "Beekdal van Åsted"
+  },
+  "nybaek-plantage": {
+    "zh": "尼贝克林地",
+    "en": "Nybæk Plantation",
+    "de": "Waldgebiet Nybæk",
+    "nl": "Bosgebied Nybæk"
+  },
+  "glashuset-loenstrup": {
+    "zh": "隆斯特鲁普玻璃工坊",
+    "en": "Lønstrup Glass Studio",
+    "de": "Glaswerkstatt Lønstrup",
+    "nl": "Glasatelier Lønstrup"
+  },
+  "action-house-loekken": {
+    "zh": "洛肯 Action House 游乐中心",
+    "en": "Action House Løkken Entertainment Centre",
+    "de": "Freizeitzentrum Action House Løkken",
+    "nl": "Recreatiecentrum Action House Løkken"
+  }
+}

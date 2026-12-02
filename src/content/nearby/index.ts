@@ -1,5 +1,10 @@
 import type { AppLocale } from '@/i18n/config';
 import placesJson from './places.json';
+import names from './names.json';
+import hjorring from './hjorring.json';
+import south from './south.json';
+import hirtshals from './hirtshals.json';
+import tversted from './tversted.json';
 import da from './da.json';
 import de from './de.json';
 import en from './en.json';
@@ -7,7 +12,7 @@ import nl from './nl.json';
 import zh from './zh.json';
 
 export const nearbyPath = '/nearby';
-export const nearbyReviewed = '2026-11-20';
+export const nearbyReviewed = '2026-12-02';
 
 export const areaNames = {
   rubjerg: 'Rubjerg · Lønstrup',
@@ -16,6 +21,18 @@ export const areaNames = {
   hirtshals: 'Hirtshals · Tornby',
   tversted: 'Tversted · Uggerby · Mosbjerg',
 } as const;
+
+const chineseAreaNames: Record<keyof typeof areaNames, string> = {
+  rubjerg: '鲁比约 · 隆斯特鲁普',
+  loekken: '洛肯 · 伯尔卢姆',
+  hjoerring: '约灵',
+  hirtshals: '希茨海尔斯 · 托恩比',
+  tversted: '特韦斯泰兹 · 乌格比 · 莫斯比约',
+};
+
+export function getAreaName(group: keyof typeof areaNames, locale: AppLocale) {
+  return locale === 'zh' ? chineseAreaNames[group] : areaNames[group];
+}
 
 const areaMapTargets: Record<keyof typeof areaNames, string> = {
   rubjerg: 'Lønstrup, Hjørring, Denmark',
@@ -70,8 +87,8 @@ type Photo = {
   url: string;
   source: string;
   author: string;
-  license: string;
-  licenseUrl: string;
+  license?: string;
+  licenseUrl?: string;
 };
 
 export type NearbyPlace = {
@@ -81,7 +98,6 @@ export type NearbyPlace = {
   locality: string;
   kind: 'nature' | 'beach' | 'museum' | 'heritage';
   manager: keyof typeof managers | null;
-  hideManagerPlaceholder?: boolean;
   sources: string[];
   photo?: Photo | null;
   mapQuery?: string;
@@ -97,6 +113,23 @@ type PlaceCopy = {
 
 export const nearbyPlaces = placesJson as NearbyPlace[];
 const copy: Record<AppLocale, Record<string, PlaceCopy>> = { da, de, en, nl, zh };
+
+type VisitDetails = {
+  highlights: string[];
+  route: string[];
+};
+
+const visitDetails: Partial<Record<string, Record<AppLocale, VisitDetails>>> = { ...south, ...hjorring, ...hirtshals, ...tversted };
+
+export function getNearbyVisitDetails(slug: string, locale: AppLocale) {
+  return visitDetails[slug]?.[locale];
+}
+
+const translatedNames: Record<string, Record<Exclude<AppLocale, 'da'>, string>> = names;
+
+export function getPlaceName(place: NearbyPlace, locale: AppLocale) {
+  return locale === 'da' ? place.name : translatedNames[place.slug][locale];
+}
 
 export function getNearbyCopy(slug: string, locale: AppLocale) {
   return copy[locale][slug];

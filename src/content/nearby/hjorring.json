@@ -1,0 +1,678 @@
+{
+  "vendsyssel-kunstmuseum": {
+    "zh": {
+      "highlights": [
+        "馆藏里的保罗·安克尔·贝克作品常把熟悉的风景画得出人意料，留意地平线两侧的细节。",
+        "若有临展，选一个主题与馆藏里的当地风景作品对照看。"
+      ],
+      "route": [
+        "从车站步行到 Nørkjærs Plads 15。",
+        "挑一件喜欢的作品，再沿美术馆的贝克主题路线前往约灵丘陵观景塔。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look for Poul Anker Bech’s landscapes in the collection and notice how he makes familiar terrain feel unexpected.",
+        "Pick a theme from a temporary show and compare it with the region’s landscapes in the collection."
+      ],
+      "route": [
+        "Walk from the station to Nørkjærs Plads 15.",
+        "Choose a favourite picture, then follow the museum’s Bech trail to the lookout tower in Hjørring Bjerge."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se efter Poul Anker Bechs landskaber i samlingen, og læg mærke til, hvordan han gør det velkendte terræn overraskende.",
+        "Vælg et tema fra en særudstilling, og sammenlign med egnens landskaber i samlingen."
+      ],
+      "route": [
+        "Gå fra stationen til Nørkjærs Plads 15.",
+        "Vælg et yndlingsbillede, og følg derefter museets Bech-rute til udsigtstårnet i Hjørring Bjerge."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Achten Sie in der Sammlung auf Poul Anker Bechs Landschaften und darauf, wie er vertraute Gegenden überraschend darstellt.",
+        "Wählen Sie ein Thema aus einer Sonderausstellung und vergleichen Sie es mit den regionalen Landschaften in der Sammlung."
+      ],
+      "route": [
+        "Gehen Sie vom Bahnhof zum Nørkjærs Plads 15.",
+        "Wählen Sie ein Lieblingsbild und folgen Sie dem Bech-Rundgang des Museums zum Aussichtsturm in Hjørring Bjerge."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Zoek de landschappen van Poul Anker Bech in de collectie en kijk hoe hij vertrouwd terrein verrassend maakt.",
+        "Kies een thema uit een tijdelijke tentoonstelling en vergelijk het met de regionale landschappen in de collectie."
+      ],
+      "route": [
+        "Loop vanaf het station naar Nørkjærs Plads 15.",
+        "Kies een favoriet schilderij en volg daarna de Bech-route van het museum naar de uitkijktoren in Hjørring Bjerge."
+      ]
+    }
+  },
+  "vendsyssel-historiske-museum": {
+    "zh": {
+      "highlights": [
+        "从旧农具入手，看农业怎样融入昔日市镇生活。",
+        "随展览开放情况，试戴耳机听当地旧方言，留意哪些发音听得出来。"
+      ],
+      "route": [
+        "先到 Museumsgade 3 的主馆，按当天展览安排选择参观顺序。",
+        "出馆后走向圣凯瑟琳教堂，从街道尺度接着看老城。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Start with farm tools to see how agriculture was woven into the old market town.",
+        "If the display is open, use the headphones to hear the old local dialect and see what you can recognise."
+      ],
+      "route": [
+        "Start at the main museum at Museumsgade 3 and order the visit around the exhibitions open that day.",
+        "Continue to St Catherine’s Church afterwards to see the scale of the old streets around it."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Begynd ved landbrugsredskaberne, og se hvordan landbruget var en del af købstadens liv.",
+        "Hvis udstillingen er åben, kan du lytte til det gamle vendelbomål i hovedtelefonerne og prøve at genkende ordene."
+      ],
+      "route": [
+        "Begynd på hovedmuseet i Museumsgade 3, og vælg rækkefølgen efter dagens åbne udstillinger.",
+        "Fortsæt bagefter mod Sct. Catharinæ Kirke, og læg mærke til de gamle gaders målestok."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Beginnen Sie bei den landwirtschaftlichen Geräten und entdecken Sie, wie die Landwirtschaft das Leben der alten Marktstadt prägte.",
+        "Wenn die Ausstellung geöffnet ist, hören Sie den alten Dialekt über Kopfhörer an und achten Sie auf vertraute Wörter."
+      ],
+      "route": [
+        "Beginnen Sie im Hauptmuseum in der Museumsgade 3 und richten Sie die Reihenfolge nach den geöffneten Ausstellungen.",
+        "Gehen Sie anschließend zur Katharinenkirche und betrachten Sie die engen Straßen der Altstadt."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Begin bij de landbouwwerktuigen om te zien hoe landbouw in het leven van de oude marktstad verweven was.",
+        "Als de tentoonstelling open is, luister dan via de koptelefoon naar het oude streekdialect en probeer woorden te herkennen."
+      ],
+      "route": [
+        "Begin bij het hoofdmuseum aan Museumsgade 3 en stem de volgorde af op de geopende tentoonstellingen.",
+        "Loop daarna naar de Sint-Catharinakerk en let op de schaal van de oude straten."
+      ]
+    }
+  },
+  "sankt-catharinae-kirke": {
+    "zh": {
+      "highlights": [
+        "这是约灵三座中世纪教堂中最晚建的一座，沿街退几步看塔楼与砖墙的比例。",
+        "开放时可看大管风琴，部分音管与正面保留自早期管风琴。"
+      ],
+      "route": [
+        "从老城步行到教堂，先在街边看轮廓，再走到入口查看访客告示。",
+        "继续走到圣奥拉夫教堂，对照两座中世纪教堂的体量和入口。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "This is the youngest of Hjørring’s three medieval churches. Step back along the street to see the proportions of tower and brick walls.",
+        "When open, look for the main organ, which reuses pipes and the front from an earlier instrument."
+      ],
+      "route": [
+        "Walk from the old town, taking in the outline from the street before checking the visitor notice at the entrance.",
+        "Continue to St Olaf’s Church and compare the scale and entrances of the two medieval churches."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Det er den yngste af Hjørrings tre middelalderkirker. Træd et par skridt tilbage ad gaden for at se tårnets forhold til teglmuren.",
+        "Se efter hovedorglet, når kirken er åben. Facaden og nogle piber er genbrugt fra et tidligere orgel."
+      ],
+      "route": [
+        "Gå fra den gamle bydel, se omridset fra gaden, og læs opslaget for besøgende ved indgangen.",
+        "Fortsæt til Sct. Olai Kirke, og sammenlign de to middelalderkirkers størrelse og indgange."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Dies ist die jüngste der drei mittelalterlichen Kirchen Hjørrings. Von der Straße aus sehen Sie das Verhältnis von Turm und Backsteinmauern.",
+        "Bei geöffneter Kirche lohnt ein Blick auf die Hauptorgel, die Pfeifen und den Prospekt eines älteren Instruments weiterverwendet."
+      ],
+      "route": [
+        "Gehen Sie von der Altstadt zur Kirche, betrachten Sie den Bau von der Straße und lesen Sie den Besucherhinweis am Eingang.",
+        "Gehen Sie weiter zur St.-Olai-Kirche und vergleichen Sie Größe und Eingänge der beiden mittelalterlichen Kirchen."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Dit is de jongste van de drie middeleeuwse kerken in Hjørring. Stap op straat wat terug om de verhoudingen tussen toren en bakstenen muren te zien.",
+        "Kijk bij een open kerk naar het hoofdorgel, met pijpen en het front van een ouder instrument."
+      ],
+      "route": [
+        "Loop vanuit de oude stad naar de kerk, bekijk de omtrek vanaf de straat en lees de bezoekersinformatie bij de ingang.",
+        "Loop door naar de Sint-Olafskerk en vergelijk de omvang en ingangen van beide middeleeuwse kerken."
+      ]
+    }
+  },
+  "svanelunden": {
+    "zh": {
+      "highlights": [
+        "湖面开阔处适合看水中倒影，树荫一侧更适合缓步休息。",
+        "若带孩子，选能从步道看清水面的地方停留，别走下岸坡。"
+      ],
+      "route": [
+        "从市中心走到公园入口，沿湖边步道先走一段。",
+        "再从较高的林边步道折返，天气和路况适合时可绕完整一圈。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Open banks give a clear view of reflections, while the wooded side suits a slower walk.",
+        "With children, pause where they can see the water from the path and stay off the banks."
+      ],
+      "route": [
+        "Walk from town to a park entrance and follow the pond path for the first stretch.",
+        "Take a higher path by the trees back, or make a full circuit when the paths are in good condition."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "De åbne bredder giver udsyn til spejlingerne, mens skovsiden passer til en rolig tur.",
+        "Med børn kan I holde pause, hvor vandet kan ses fra stien, uden at gå ned ad bredden."
+      ],
+      "route": [
+        "Gå fra centrum til en indgang, og følg først stien ved dammen.",
+        "Gå tilbage ad en højere sti ved træerne, eller tag hele runden, når stierne er gode."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Am offenen Ufer sind Spiegelungen gut zu sehen. Die bewaldete Seite eignet sich für einen ruhigen Spaziergang.",
+        "Mit Kindern lohnt eine Pause dort, wo das Wasser vom Weg aus sichtbar ist. Bleiben Sie am oberen Uferweg."
+      ],
+      "route": [
+        "Gehen Sie vom Zentrum zu einem Parkeingang und folgen Sie zunächst dem Teichweg.",
+        "Nehmen Sie einen höher gelegenen Weg am Waldrand zurück oder gehen Sie bei guten Wegen eine ganze Runde."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Aan de open oevers zie je de weerspiegelingen goed. De boomrijke zijde leent zich voor een rustige wandeling.",
+        "Pauzeer met kinderen waar ze het water vanaf het pad kunnen zien en blijf van de oeverhelling af."
+      ],
+      "route": [
+        "Loop vanuit het centrum naar een parkingang en volg eerst het pad langs de vijver.",
+        "Neem een hoger pad bij de bomen terug, of maak een hele ronde als de paden in goede staat zijn."
+      ]
+    }
+  },
+  "hjoerring-bjerge": {
+    "zh": {
+      "highlights": [
+        "视线从低处的草坡转到山脊时，可以看清这段地形的起伏。",
+        "观景塔适合做路线终点，但即使不登塔，沿途也能看到不同高度的景观。"
+      ],
+      "route": [
+        "在步道入口看导览图，选一条能按原路折返的上坡路线。",
+        "先到观景塔一带，遇强风或泥泞就在较低处折返。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Notice how the relief becomes clearer as the view shifts from lower grassy slopes to the ridge.",
+        "Make the lookout tower a waypoint. The changing views along the climb are worth stopping for even without ascending the tower."
+      ],
+      "route": [
+        "Check the trailhead map and choose an uphill route you can retrace.",
+        "Head towards the lookout tower and turn back lower down if wind or mud makes the climb impractical."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Læg mærke til terrænets former, når udsynet flytter sig fra de lave græsskråninger til toppen.",
+        "Brug udsigtstårnet som pejlemærke. Udsigterne undervejs er værd at stoppe ved, også uden en tur op i tårnet."
+      ],
+      "route": [
+        "Se på kortet ved stistarten, og vælg en bakkerute, hvor du kan gå tilbage samme vej.",
+        "Gå mod udsigtstårnet, og vend om længere nede, hvis blæst eller mudder gør stigningen besværlig."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Das Relief wird deutlicher, wenn der Blick von den unteren Grashängen zur Hügelkuppe wechselt.",
+        "Nutzen Sie den Aussichtsturm als Wegpunkt. Auch ohne Turmaufstieg lohnen die wechselnden Aussichten am Hang."
+      ],
+      "route": [
+        "Prüfen Sie die Karte am Einstieg und wählen Sie einen Aufstieg, den Sie auf demselben Weg zurückgehen können.",
+        "Gehen Sie in Richtung Aussichtsturm und kehren Sie bei Wind oder Schlamm schon weiter unten um."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Let op het reliëf als het uitzicht verschuift van de lage grashellingen naar de heuvelkam.",
+        "Gebruik de uitkijktoren als richtpunt. Ook zonder de toren te beklimmen zijn de uitzichten tijdens de klim het stoppen waard."
+      ],
+      "route": [
+        "Bekijk de kaart bij het beginpunt en kies een klim waarlangs je ook terug kunt lopen.",
+        "Loop richting de uitkijktoren en keer eerder om als wind of modder de klim lastig maakt."
+      ]
+    }
+  },
+  "sct-olai-kirke": {
+    "zh": {
+      "highlights": [
+        "从门廊侧面看新旧砌体的交接，较容易认出后加的部分。",
+        "知道地下曾发现木教堂遗迹后，再看现存石造教堂，会更容易理解重建的层次。"
+      ],
+      "route": [
+        "从圣凯瑟琳教堂走到 Nørrebro 3，在街边先看整体。",
+        "走到入口看当日告示，礼拜期间把参观重点放在室外。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "View the porch from the side to read the junction between the original masonry and the later addition.",
+        "Use the discovery of an earlier timber church below the floor to put the surviving stone building in context."
+      ],
+      "route": [
+        "Walk from St Catherine’s to Nørrebro 3 and view the whole building from the street.",
+        "Check the entrance notice. During services, keep the visit outdoors."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se våbenhuset fra siden, hvor mødet mellem det oprindelige murværk og tilbygningen er tydeligt.",
+        "Fundet af en tidligere trækirke under gulvet sætter den nuværende stenbygning i perspektiv."
+      ],
+      "route": [
+        "Gå fra Sct. Catharinæ Kirke til Nørrebro 3, og se hele bygningen fra gaden.",
+        "Læs opslaget ved indgangen. Hold dig udenfor under gudstjenester."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Von der Seite des Vorbaus sehen Sie gut, wo das ältere Mauerwerk auf den späteren Anbau trifft.",
+        "Der Fund einer früheren Holzkirche unter dem Boden liefert den Hintergrund für den erhaltenen Steinbau."
+      ],
+      "route": [
+        "Gehen Sie von der Katharinenkirche zur Nørrebro 3 und betrachten Sie den ganzen Bau von der Straße aus.",
+        "Lesen Sie den Aushang am Eingang. Bleiben Sie während des Gottesdienstes draußen."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bekijk het portaal van opzij om de aansluiting tussen het oorspronkelijke metselwerk en de latere aanbouw te zien.",
+        "De vondst van een vroegere houten kerk onder de vloer helpt om het bewaard gebleven stenen gebouw te plaatsen."
+      ],
+      "route": [
+        "Loop vanaf de Sint-Catharinakerk naar Nørrebro 3 en bekijk het hele gebouw vanaf de straat.",
+        "Lees het bericht bij de ingang. Blijf tijdens diensten buiten."
+      ]
+    }
+  },
+  "sct-hans-kirke": {
+    "zh": {
+      "highlights": [
+        "站在能同时看到唱诗席与中殿的位置，对照花岗岩和红砖的纹理。",
+        "开放时看北墙上的圣克里斯托弗壁画，辨认他肩上的孩童。"
+      ],
+      "route": [
+        "到 Kirkegårdsvej 20A，从教堂外侧沿步道观察砌筑细节。",
+        "若当天可入内，再到中殿看壁画。把现场的参观时间与办公时间分开看。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Find a view of both chancel and nave to compare the texture of granite and red brick.",
+        "When open, look for the child on St Christopher’s shoulders in the painting on the north wall."
+      ],
+      "route": [
+        "At Kirkegårdsvej 20A, follow the church path to see the masonry details from outside.",
+        "If open that day, continue into the nave for the painting. Check visitor times separately from office hours."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Find et sted med udsyn til både kor og skib, og sammenlign granit og røde tegl.",
+        "Når kirken er åben, kan du se efter barnet på Sct. Christophorus’ skuldre i kalkmaleriet på nordvæggen."
+      ],
+      "route": [
+        "Følg stien ved kirken på Kirkegårdsvej 20A, og se murværket udefra.",
+        "Hvis kirken er åben den dag, så gå videre ind i skibet til maleriet. Kontorets tider er adskilt fra kirkens besøgstider."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Suchen Sie eine Stelle mit Blick auf Chor und Schiff, um Granit und roten Backstein zu vergleichen.",
+        "Suchen Sie bei geöffneter Kirche das Kind auf den Schultern des heiligen Christophorus im Wandbild an der Nordwand."
+      ],
+      "route": [
+        "Folgen Sie an der Kirkegårdsvej 20A dem Kirchenweg und betrachten Sie das Mauerwerk von außen.",
+        "Bei geöffneter Kirche gehen Sie zum Wandbild ins Schiff. Prüfen Sie Besuchszeiten und Bürozeiten getrennt."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Zoek een plek waar je koor en schip tegelijk ziet, zodat je graniet en rode baksteen kunt vergelijken.",
+        "Zoek bij een open kerk het kind op de schouders van Sint-Christoffel op de muurschildering aan de noordwand."
+      ],
+      "route": [
+        "Volg bij Kirkegårdsvej 20A het kerkpad en bekijk het metselwerk van buiten.",
+        "Ga bij een open kerk het schip in voor de schildering. Controleer bezoektijden en kantoortijden apart."
+      ]
+    }
+  },
+  "bagterp-plantage": {
+    "zh": {
+      "highlights": [
+        "起伏的沙地揭示了造林以前的内陆沙丘地貌。",
+        "在阔叶树与针叶树交错处留意光线变化，林下比空旷的沙坡更阴凉。"
+      ],
+      "route": [
+        "由公共停车点进入东侧林区，在第一处分岔记下返程方向。",
+        "沿林间步行线往返，遇山地车路线交叉处先观察再通过。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The sandy rises reveal the inland dune terrain that predated the plantation.",
+        "Look for changes in light between broadleaf stands and conifers. The woodland is shadier than the open slopes."
+      ],
+      "route": [
+        "Enter the eastern woodland from the public car park and note your return direction at the first junction.",
+        "Take the footpath back the same way and check for riders at mountain-bike crossings."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "De sandede bakker viser det indlandsklitterræn, der fandtes før plantagen.",
+        "Læg mærke til lyset mellem løvtræerne og nåletræerne. Skoven er mere skyggefuld end de åbne skråninger."
+      ],
+      "route": [
+        "Gå ind i den østlige skov fra den offentlige parkeringsplads, og husk retningen tilbage ved første stikryds.",
+        "Gå tilbage ad gangstien, og hold øje med ryttere ved kryds med mountainbikespor."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Die sandigen Hügel zeigen das Binnendünenrelief aus der Zeit vor der Aufforstung.",
+        "Achten Sie auf den Lichtwechsel zwischen Laub- und Nadelbäumen. Der Wald bietet mehr Schatten als die offenen Hänge."
+      ],
+      "route": [
+        "Betreten Sie den östlichen Waldteil vom öffentlichen Parkplatz und merken Sie sich die Rückrichtung an der ersten Abzweigung.",
+        "Gehen Sie auf dem Fußweg zurück und achten Sie auf Radfahrer an Kreuzungen mit Mountainbikestrecken."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "De zandige heuvels laten het binnenduinlandschap van voor de aanplant zien.",
+        "Let op de lichtverschillen tussen loofbomen en naaldbomen. Het bos geeft meer schaduw dan de open hellingen."
+      ],
+      "route": [
+        "Ga vanaf de openbare parkeerplaats het oostelijke bos in en onthoud bij de eerste splitsing de terugrichting.",
+        "Loop via het voetpad terug en kijk uit voor fietsers waar mountainbikepaden kruisen."
+      ]
+    }
+  },
+  "slotved-skov": {
+    "zh": {
+      "highlights": [
+        "绿色环线的下切小道与湿地木栈道，能在一趟短程里看到两种地形。",
+        "想看开阔景观就选黄色环线，遇到鹿时停下远看。"
+      ],
+      "route": [
+        "从 Astrupvej 183 停车场看线路牌，短走选约 2.5 公里的绿色环线。",
+        "有充裕时间再选约 6 公里的黄色环线，按同色标记回到起点。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The hollow ways and wetland boardwalk on the green loop show two very different terrains on one short walk.",
+        "Choose the yellow loop for more open views and watch any deer quietly from a distance."
+      ],
+      "route": [
+        "Read the board at Astrupvej 183 and choose the roughly 2.5 km green loop for a shorter walk.",
+        "Allow more time for the roughly 6 km yellow loop and follow the matching markers back to the start."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Hulvejene og vådområdets gangbro på den grønne rute viser to forskellige terræner på én kort tur.",
+        "Vælg den gule rute for mere åbne udsigter, og betragt eventuelle hjorte stille på afstand."
+      ],
+      "route": [
+        "Læs tavlen ved Astrupvej 183, og vælg den cirka 2,5 km lange grønne rute til en kort tur.",
+        "Sæt mere tid af til den cirka 6 km lange gule rute, og følg markeringerne i samme farve tilbage til starten."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Die Hohlwege und der Bohlensteg im Feuchtgebiet zeigen auf der grünen Runde zwei sehr unterschiedliche Geländeformen.",
+        "Wählen Sie die gelbe Runde für offenere Aussichten und beobachten Sie Hirsche ruhig aus der Ferne."
+      ],
+      "route": [
+        "Lesen Sie die Tafel an der Astrupvej 183 und wählen Sie für einen kurzen Spaziergang die etwa 2,5 km lange grüne Runde.",
+        "Planen Sie für die etwa 6 km lange gelbe Runde mehr Zeit ein und folgen Sie den gelben Markierungen zurück zum Start."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "De holle wegen en het vlonderpad langs het natte gebied tonen twee verschillende terreinen op de korte groene lus.",
+        "Kies de gele lus voor ruimere uitzichten en bekijk eventuele herten rustig op afstand."
+      ],
+      "route": [
+        "Lees het bord bij Astrupvej 183 en kies de groene lus van circa 2,5 km voor een korte wandeling.",
+        "Trek meer tijd uit voor de gele lus van circa 6 km en volg de kleurmarkeringen terug naar het begin."
+      ]
+    }
+  },
+  "christiansgave": {
+    "zh": {
+      "highlights": [
+        "从菩提树列植的大道转入成熟林木间，最能看出这座旧苗圃与城市公园的两重面貌。",
+        "留意悬铃木与旁边山毛榉的树冠和树皮差别。"
+      ],
+      "route": [
+        "从 Skolegade 的铁门入园，先走树列大道。",
+        "转进林中步道寻找大树，再朝 Christiansgade 方向返回市中心。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Walk from the lime avenue into mature woodland to see the character of the former nursery and city park in one visit.",
+        "Compare the crowns and bark of the plane trees with those of the beeches."
+      ],
+      "route": [
+        "Enter through the iron gate on Skolegade and start along the avenue.",
+        "Turn onto the woodland paths for the large trees, then head towards Christiansgade to return to town."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Gå fra lindealléen ind mellem de store træer, og oplev både den tidligere planteskole og byparken på samme tur.",
+        "Sammenlign platanernes kroner og bark med bøgenes."
+      ],
+      "route": [
+        "Gå ind gennem jernporten på Skolegade, og begynd i alléen.",
+        "Drej ind på stierne mellem de store træer, og gå derefter mod Christiansgade tilbage til byen."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Gehen Sie von der Lindenallee in den alten Baumbestand, um die ehemalige Baumschule und den Stadtpark auf einem Weg zu erleben.",
+        "Vergleichen Sie Kronen und Rinde der Platanen mit denen der Buchen."
+      ],
+      "route": [
+        "Betreten Sie den Park durch das Eisentor an der Skolegade und beginnen Sie an der Allee.",
+        "Biegen Sie zu den großen Bäumen ab und gehen Sie anschließend über die Christiansgade zurück in die Stadt."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Loop van de lindelaan het oude bomenbestand in om de vroegere kwekerij en het stadspark op één wandeling te ervaren.",
+        "Vergelijk de kronen en de schors van platanen en beuken."
+      ],
+      "route": [
+        "Ga door het ijzeren hek aan Skolegade naar binnen en begin op de laan.",
+        "Sla af naar de paden tussen de grote bomen en keer via Christiansgade terug naar het centrum."
+      ]
+    }
+  },
+  "sct-knuds-kilde": {
+    "zh": {
+      "highlights": [
+        "分开看泉水周围的湿地与花岗岩纪念石，一边是水与地形，一边是地方历史。",
+        "弯曲的山毛榉在池边很醒目，可从步道转弯处取景。"
+      ],
+      "route": [
+        "从 Åstrupvej 入园，沿干燥步道先到池塘一带。",
+        "回程留时间读几块纪念石，再按原路回到道路入口。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look separately at the wetlands by the spring and the granite memorials to see how the park presents landscape and local history.",
+        "The crooked beeches stand out by the ponds. Look for a clear view from a bend in the path."
+      ],
+      "route": [
+        "Enter from Åstrupvej and take the dry paths towards the ponds first.",
+        "On the way back, read a few memorial stones before retracing the path to the road."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se særskilt på vådområdet ved kilden og granitminderne, så både landskabet og den lokale historie får plads på turen.",
+        "De krogede bøge ved dammene er iøjnefaldende. Find frit udsyn fra et sving på stien."
+      ],
+      "route": [
+        "Gå ind fra Åstrupvej, og tag først de tørre stier mod dammene.",
+        "Læs nogle af mindestenene på tilbagevejen, før du går samme vej tilbage til vejen."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Betrachten Sie das Feuchtgebiet an der Quelle und die Granitdenkmäler getrennt, um Landschaft und Ortsgeschichte zu erfassen.",
+        "Die knorrigen Buchen fallen an den Teichen auf. An einer Wegbiegung finden Sie einen freien Blick."
+      ],
+      "route": [
+        "Gehen Sie von der Åstrupvej hinein und nehmen Sie zuerst trockene Wege zu den Teichen.",
+        "Lesen Sie auf dem Rückweg einige Gedenksteine und kehren Sie auf demselben Weg zur Straße zurück."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bekijk het natte gebied bij de bron en de granieten gedenkstenen apart om het landschap en de streekgeschiedenis te leren kennen.",
+        "De kromme beuken vallen op langs de vijvers. Zoek vrij zicht vanaf een bocht in het pad."
+      ],
+      "route": [
+        "Ga vanaf Åstrupvej het park in en neem eerst de droge paden naar de vijvers.",
+        "Lees op de terugweg een paar gedenkstenen en volg hetzelfde pad terug naar de weg."
+      ]
+    }
+  },
+  "sindal-gl-kirke": {
+    "zh": {
+      "highlights": [
+        "绕到东端看厚重的扶壁，再转到西端辨认晚期扩建留下的阶梯形山墙。",
+        "开放时先看花岗岩洗礼盆，再看迈克尔·安彻绘制的祭坛画。"
+      ],
+      "route": [
+        "先导航到 Astrupvej 135，从墓园步道走近古教堂。",
+        "想继续散步，另到 Astrupvej 183 的斯洛特韦德森林停车点，从那里选环线。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look at the heavy east-end buttresses, then go west to find the stepped gable from the later extension.",
+        "If the church is open, see the granite font and then Michael Ancher’s altarpiece."
+      ],
+      "route": [
+        "Navigate to Astrupvej 135 first and approach the old church along the churchyard path.",
+        "For a longer walk, go to the separate Slotved Skov car park at Astrupvej 183 and choose a loop from there."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se de kraftige stræbepiller i øst, og find derefter trappegavlen fra den senere udvidelse mod vest.",
+        "Hvis kirken er åben, kan du se granitdøbefonten og derefter Michael Anchers alterbillede."
+      ],
+      "route": [
+        "Kør først til Astrupvej 135, og gå til den gamle kirke ad kirkegårdsstien.",
+        "Til en længere tur kan du fortsætte til Slotved Skovs særskilte parkeringsplads ved Astrupvej 183 og vælge en rundrute derfra."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Betrachten Sie die massiven Strebepfeiler im Osten und suchen Sie danach im Westen den Treppengiebel der späteren Erweiterung.",
+        "Bei geöffneter Kirche sehen Sie zuerst das Granittaufbecken und dann Michael Anchers Altarbild an."
+      ],
+      "route": [
+        "Fahren Sie zuerst zur Astrupvej 135 und gehen Sie über den Friedhofsweg zur alten Kirche.",
+        "Für einen längeren Spaziergang fahren Sie zum eigenen Waldparkplatz an der Astrupvej 183 und wählen dort einen Rundweg."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bekijk de zware steunberen aan de oostzijde en zoek daarna aan de westzijde de trapgevel van de latere uitbreiding.",
+        "Bekijk bij een open kerk eerst de granieten doopvont en daarna het altaarstuk van Michael Ancher."
+      ],
+      "route": [
+        "Ga eerst naar Astrupvej 135 en volg het pad over het kerkhof naar de oude kerk.",
+        "Ga voor een langere wandeling naar de aparte parkeerplaats van Slotved Skov aan Astrupvej 183 en kies daar een lus."
+      ]
+    }
+  },
+  "sindal-moelle": {
+    "zh": {
+      "highlights": [
+        "从斜侧面看白色方形基座、圆塔与洋葱形顶盖，三部分更容易同框。",
+        "想了解从磨粮到展览空间的变化，先问辛达尔图书馆旅游咨询台当天是否能进。"
+      ],
+      "route": [
+        "到 Møllebakken 11 后步行靠近，先在街边选能看完整轮廓的位置。",
+        "有时间再单独前往 Astrupvej 一带，把风车与辛达尔古教堂串成两站。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "An oblique view fits the white square base, round tower and onion-shaped cap in one frame.",
+        "For the story from grain mill to exhibition space, ask at Sindal Library’s tourist desk about access that day."
+      ],
+      "route": [
+        "At Møllebakken 11, approach on foot and start where the full outline is visible from the street.",
+        "With more time, continue separately to Astrupvej and pair the mill with Sindal’s old church."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Fra skrå vinkel kan den hvide firkantede base, det runde tårn og løghatten være i samme billede.",
+        "Spørg hos turistinformationen på Sindal Bibliotek om dagens adgang, hvis du vil høre om vejen fra kornmølle til udstillingssted."
+      ],
+      "route": [
+        "Gå det sidste stykke til Møllebakken 11, og begynd et sted på gaden med udsyn til hele møllen.",
+        "Med mere tid kan du fortsætte til Astrupvej og kombinere møllen med Sindal Gl. Kirke."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Aus schrägem Blickwinkel passen weißer quadratischer Sockel, runder Turm und Zwiebelhaube gemeinsam ins Bild.",
+        "Fragen Sie bei der Touristenauskunft der Bibliothek Sindal nach dem heutigen Zugang, wenn Sie mehr über den Wandel von der Getreidemühle zum Ausstellungsort erfahren möchten."
+      ],
+      "route": [
+        "Gehen Sie das letzte Stück zum Møllebakken 11 zu Fuß und suchen Sie an der Straße einen Blick auf den ganzen Bau.",
+        "Mit mehr Zeit lohnt sich ein zweiter Halt an der alten Kirche von Sindal an der Astrupvej."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Van opzij passen de witte vierkante voet, ronde toren en uivormige kap samen in beeld.",
+        "Vraag bij de toeristenbalie van de bibliotheek in Sindal naar toegang die dag als je meer wilt weten over de overgang van graanmolen naar tentoonstellingsruimte."
+      ],
+      "route": [
+        "Loop bij Møllebakken 11 het laatste stuk en zoek eerst vanaf de straat zicht op de hele molen.",
+        "Ga met extra tijd verder naar Astrupvej en combineer de molen met de oude kerk van Sindal."
+      ]
+    }
+  }
+}

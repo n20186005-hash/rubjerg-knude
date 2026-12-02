@@ -11,7 +11,11 @@
       "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/rubjerg-knude-og-rubjerg-klitplantage/praktisk",
       "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/rubjerg-knude-og-rubjerg-klitplantage/dyr-og-planter"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/rubjerg-klitplantage.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/rubjerg-plantage-gdk595324",
+      "author": "VisitNordvestkysten, Lønstrup"
+    }
   },
   {
     "slug": "strandfogedgaarden",
@@ -24,7 +28,11 @@
       "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/rubjerg-knude-og-rubjerg-klitplantage/oplevelser",
       "https://arkiv.dk/vis/5709897"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/strandfogedgaarden.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/herberg-paa-strandfogedgaarden-ved-rubjerg-knude-gdk1104495",
+      "author": "VisitNordvestkysten, Lønstrup"
+    }
   },
   {
     "slug": "maarup-kirkegaard",
@@ -37,7 +45,11 @@
       "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/rubjerg-knude-og-rubjerg-klitplantage/historie",
       "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/rubjerg-knude-og-rubjerg-klitplantage/praktisk"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/maarup-kirkegaard.jpg",
+      "source": "https://www.komoot.com/de-de/highlight/1583496",
+      "author": "Komoot"
+    }
   },
   {
     "slug": "rubjerg-gamle-kirkegaard",
@@ -50,7 +62,11 @@
       "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/rubjerg-knude-og-rubjerg-klitplantage/oplevelser",
       "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/rubjerg-knude-og-rubjerg-klitplantage/praktisk"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/rubjerg-gamle-kirkegaard.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/rubjerg-gl-kirke-gdk595276",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "vennebjerg-moelle",
@@ -80,7 +96,11 @@
     "sources": [
       "https://www.svmpastorat.dk/kontakt/medarbejdere"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/skallerup-kirke.jpg",
+      "source": "https://www.visit-nordvestkysten.com/the-northwest-coast/whatson/skallerup-kirke-gdk595201",
+      "author": "VisitNordvestkysten, Lønstrup"
+    }
   },
   {
     "slug": "lonstrup-strand",
@@ -92,7 +112,11 @@
     "sources": [
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/loenstrup-strand-gdk595182"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/lonstrup-strand.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/loenstrup-strand-gdk595182",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "furreby-kystbatteri",
@@ -104,7 +128,11 @@
     "sources": [
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/bunkerne-i-loekken-og-omegn-gdk1104104"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/furreby-kystbatteri.jpg",
+      "source": "https://www.kak.net/2017/11/04/furreby-kystbatteri-i-danmark/",
+      "author": "Kak.net"
+    }
   },
   {
     "slug": "noerre-lyngby-strand",
@@ -117,7 +145,11 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/nr-lyngby-strand-gdk739220",
       "https://researchprofiles.ku.dk/da/publications/late-palaeolithic-n%C3%B8rre-lyngby-a-northern-outpost-close-to-the-we/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/noerre-lyngby-strand.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/nr-lyngby-strand-gdk739220",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "boerglum-kloster",
@@ -129,7 +161,11 @@
     "sources": [
       "https://www.boerglumkloster.dk/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/boerglum-kloster.jpg",
+      "source": "https://www.visitnordvestkysten.dk/erhverv/aktiviteter/oplevelser-ved-nordvestkysten-tversted-hirtshals-loenstrup",
+      "author": "VisitNordvestkysten, Løkken"
+    }
   },
   {
     "slug": "loekken-mole",
@@ -141,7 +177,11 @@
     "sources": [
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/loekken-strand-gdk738248"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/loekken-mole.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/loekken-strand-gdk738248",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "loekken-museum",
@@ -154,7 +194,11 @@
       "https://www.loekkenmuseum.dk/",
       "https://www.visitnordvestkysten.dk/nordvestkysten/inspiration/kunst-og-historie-i-loekken"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/loekken-museum.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/inspiration/kunst-og-historie-i-loekken",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "loekken-strand",
@@ -184,7 +228,11 @@
     "sources": [
       "https://vkm.dk/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/vendsyssel-kunstmuseum.jpg",
+      "source": "https://vkm.dk/",
+      "author": "Vendsyssel Kunstmuseum"
+    }
   },
   {
     "slug": "vendsyssel-historiske-museum",
@@ -196,7 +244,11 @@
     "sources": [
       "https://vhm.dk/museerne/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/vendsyssel-historiske-museum.jpg",
+      "source": "https://vhm.dk/museerne/",
+      "author": "Vendsyssel Historiske Museum"
+    }
   },
   {
     "slug": "sankt-catharinae-kirke",
@@ -228,7 +280,11 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/svanelunden-gdk643031",
       "https://vhm.dk/den-gode-historie/hjoerringhistorier/svanelunden-og-folkeparken/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/svanelunden.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/svanelunden-gdk643031",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "hjoerring-bjerge",
@@ -241,7 +297,11 @@
       "https://www.visitdenmark.dk/danmark/explore/hjoerring-bjerge-gdk642434",
       "https://hjoerring.dk/borger/tilflytter/byer-og-landsbyer/naturskoenne-steder-du-skal-besoege"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/hjoerring-bjerge.jpg",
+      "source": "https://www.visitdenmark.dk/danmark/explore/hjoerring-bjerge-gdk642434",
+      "author": "VisitDenmark"
+    }
   },
   {
     "slug": "hirtshals-fyr",
@@ -272,7 +332,11 @@
     "sources": [
       "https://vhm.dk/museerne/bunkermuseet/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/bunkermuseet-hirtshals.jpg",
+      "source": "https://vhm.dk/museerne/bunkermuseet/",
+      "author": "Vendsyssel Historiske Museum"
+    }
   },
   {
     "slug": "nordsoeen-oceanarium",
@@ -303,7 +367,11 @@
     "sources": [
       "https://vhm.dk/museerne/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/hirtshals-museum.jpg",
+      "source": "https://vhm.dk/museerne/",
+      "author": "Vendsyssel Historiske Museum"
+    }
   },
   {
     "slug": "husmoderstranden",
@@ -315,7 +383,11 @@
     "sources": [
       "https://www.visitnordvestkysten.dk/inspiration/strande"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/husmoderstranden.jpg",
+      "source": "https://www.visit-nordvestkysten.com/the-northwest-coast/whatson/husmoderstranden-beach-gdk640659",
+      "author": "visit-nordvestkysten.com"
+    }
   },
   {
     "slug": "tornby-koebmandsgaard",
@@ -328,7 +400,11 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tornby-gamle-koebmandsgaard-gdk595089",
       "https://tornby.info/vi-tilbyder/oplevelser-et-besoeg-vaerd/tornby-gl-koebmandsgaard-og-sognearkiv/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/tornby-koebmandsgaard.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tornby-gamle-koebmandsgaard-gdk595089",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "tornby-klitplantage",
@@ -340,7 +416,11 @@
     "sources": [
       "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/tornby-klitplantage"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/tornby-klitplantage.jpg",
+      "source": "https://www.visitnordvestkysten.dk/erhverv/aktiviteter/oplevelser-ved-nordvestkysten-tversted-hirtshals-loenstrup",
+      "author": "Hirtshals Turistbureau/Feriehusudlejning"
+    }
   },
   {
     "slug": "tornby-strand",
@@ -352,7 +432,11 @@
     "sources": [
       "https://www.visitnordvestkysten.dk/nordvestkysten/feriesteder/naturoplevelser-i-hirtshals-tornby-tversted"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/tornby-strand.jpg",
+      "source": "https://www.visitdenmark.dk/danmark/explore/tornby-strand-gdk642357",
+      "author": "Hirtshals Turistbureau/Feriehusudlejning"
+    }
   },
   {
     "slug": "tversted-strand",
@@ -364,7 +448,11 @@
     "sources": [
       "https://www.visitnordvestkysten.dk/inspiration/strande"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/tversted-strand.jpg",
+      "source": "https://www.visitnordvestkysten.dk/inspiration/strande",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "tverstedsoeerne",
@@ -377,7 +465,11 @@
       "https://naturstyrelsen.dk/kontakt-os-lokalt/lokale-nyheder/2022/december/tverstedsoeerne-staar-klar-til-juleferien",
       "https://naturstyrelsen.dk/publikationer/2008/tversted-klitplantage"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/tverstedsoeerne.jpg",
+      "source": "https://www.visitnordvestkysten.dk/erhverv/aktiviteter/oplevelser-ved-nordvestkysten-tversted-hirtshals-loenstrup",
+      "author": "Hirtshals Turisme"
+    }
   },
   {
     "slug": "uggerby-klitplantage",
@@ -389,7 +481,11 @@
     "sources": [
       "https://naturstyrelsen.dk/vildere-natur/planer-for-naturen/driftsplaner/vendsyssel/arealbeskrivelser"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/uggerby-klitplantage.jpg",
+      "source": "https://www.visitnordvestkysten.dk/erhverv/aktiviteter/oplevelser-ved-nordvestkysten-tversted-hirtshals-loenstrup",
+      "author": "Hirtshals Turistbureau/Feriehusudlejning"
+    }
   },
   {
     "slug": "mosbjerg-landbrugsmuseum",
@@ -401,7 +497,11 @@
     "sources": [
       "https://vhm.dk/museerne/landskabs-og-landbrugsmuseet/"
     ],
-    "photo": null
+    "photo": {
+      "url": "/nearby/mosbjerg-landbrugsmuseum.jpg",
+      "source": "https://vhm.dk/museerne/landskabs-og-landbrugsmuseet/",
+      "author": "Vendsyssel Historiske Museum"
+    }
   },
   {
     "slug": "vennebjerg-kirke",
@@ -414,7 +514,12 @@
       "https://www.svmpastorat.dk/kirkerne/vennebjerg-kirke",
       "https://www.svmpastorat.dk/kirkerne",
       "https://www.svmpastorat.dk/kontakt"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/vennebjerg-kirke.jpg",
+      "source": "https://www.svmpastorat.dk/kirkerne/vennebjerg-kirke",
+      "author": "Skallerup–Vennebjerg–Mårup Pastorat"
+    }
   },
   {
     "slug": "oesterklit-stokmoelle",
@@ -427,7 +532,12 @@
       "https://udinaturen.dk/facilitet/information/?id=4EC4F1C2-D26A-4787-A10C-A5185C662344",
       "https://naturstyrelsen.dk/publikationer/2008/tversted-klitplantage",
       "https://naturringtversted.dk/stokmollen/"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/oesterklit-stokmoelle.jpg",
+      "source": "https://www.visitdenmark.com/denmark/plan-your-trip/stokmollen-roof-mill-osterklit-gdk599008",
+      "author": "VisitNordvestkysten, Hirtshals"
+    }
   },
   {
     "slug": "loenstrup-kirke",
@@ -440,7 +550,12 @@
     "sources": [
       "https://www.svmpastorat.dk/kirkerne/loenstrup-kirke",
       "https://www.svmpastorat.dk/kirkerne"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/loenstrup-kirke.jpg",
+      "source": "https://www.svmpastorat.dk/kirkerne/loenstrup-kirke",
+      "author": "Skallerup–Vennebjerg–Mårup Pastorat"
+    }
   },
   {
     "slug": "loekken-miniby",
@@ -453,7 +568,12 @@
     "sources": [
       "https://www.loekkenminiby.dk/",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/loekken-miniby-gdk738133"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/loekken-miniby.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/loekken-miniby-gdk738133",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "sct-olai-kirke",
@@ -466,7 +586,12 @@
     "sources": [
       "https://www.hjorringbykirker.dk/sct-olai-kirke/om-sct-olai-kirke",
       "https://www.hjorringbykirker.dk/sct-olai-kirke"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/sct-olai-kirke.jpg",
+      "source": "https://www.hjorringbykirker.dk/sct-olai-kirke",
+      "author": "Hjørring Bykirker"
+    }
   },
   {
     "slug": "kaersgaard-strand",
@@ -480,7 +605,12 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/kaersgaard-strand-gdk1091611",
       "https://udinaturen.dk/facilitet/p-plads/?id=646b9786-4d21-11e8-99ff-0242ac120015",
       "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26861E02-A392-11EC-9DE6-062AD32497BD"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/kaersgaard-strand.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/kaersgaard-strand-gdk1091611",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "sct-hans-kirke",
@@ -493,7 +623,12 @@
     "sources": [
       "https://www.hjorringbykirker.dk/sct-hans-kirke/om-kirken",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/sct-hans-kirke-hjoerring-gdk595436"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/sct-hans-kirke.jpg",
+      "source": "https://www.hjorringbykirker.dk/sct-hans-kirke/om-kirken",
+      "author": "Hjørring Bykirker"
+    }
   },
   {
     "slug": "bagterp-plantage",
@@ -506,7 +641,12 @@
     "sources": [
       "https://www.visitdenmark.dk/danmark/explore/bagterp-plantage-hjoerring-gdk640460",
       "https://udinaturen.dk/facilitet/p-plads/?id=F22B66AB-68A2-4397-98D4-5A4FB2B8AA71"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/bagterp-plantage.jpg",
+      "source": "https://www.visitdenmark.dk/danmark/explore/bagterp-plantage-hjoerring-gdk640460",
+      "author": "VisitDenmark"
+    }
   },
   {
     "slug": "lilleheden-klitplantage",
@@ -520,7 +660,12 @@
       "https://naturstyrelsen.dk/media/nhpdzfn1/lillehedens43.pdf",
       "https://udinaturen.dk/facilitet/p-plads/?id=85B5B640-81ED-493E-90C8-E57032BEE98A",
       "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=D27DA832-F458-4DEA-B883-F0BE5B2551D6"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/lilleheden-klitplantage.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/kjul-strand-gdk640662",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "bindslev-gl-elvaerk",
@@ -534,7 +679,12 @@
       "https://www.bindslevglel.dk/main/Default.htm",
       "https://visitvendsyssel.dk/gl-elvaerk/",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/fisketrappen-i-bindslev-gdk599013"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/bindslev-gl-elvaerk.webp",
+      "source": "https://www.objektivtset.dk/hjrring-kommune",
+      "author": "Objektivt Set"
+    }
   },
   {
     "slug": "slotved-skov",
@@ -549,7 +699,12 @@
       "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=9CA6A896-9FF2-4D92-80DB-725107CA9C3D",
       "https://udinaturen.dk/facilitet/p-plads/?id=f742ee55-c8df-46cd-819e-0160c48c4010",
       "https://udinaturen.dk/rute/vandrerute/?routeid=e5f14e60-63d8-4267-92d6-a9fa5168450a"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/slotved-skov.jpg",
+      "source": "https://www.visit-nordvestkysten.com/the-northwest-coast/whatson/slotved-woods-in-sindal-gdk643252",
+      "author": "visit-nordvestkysten.com"
+    }
   },
   {
     "slug": "kjul-strand",
@@ -563,7 +718,12 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/kjul-strand-gdk640662",
       "https://hjoerring.dk/borger/miljoe-og-natur/vand/badevand",
       "https://udinaturen.dk/facilitet/badested/?id=BD0B0290-BF2E-11E7-BABC-0242AC120015"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/kjul-strand.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/kjul-strand-gdk640662",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "hirtshals-kirke",
@@ -576,7 +736,12 @@
     "sources": [
       "https://www.hirtshalssogn.dk/om-sogn-og-kirker/kirkerne/hirtshals-kirke",
       "https://sogn.dk/hirtshals"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/hirtshals-kirke.jpg",
+      "source": "https://sogn.dk/hirtshals",
+      "author": "Folkekirken"
+    }
   },
   {
     "slug": "tolne-skovpavillon",
@@ -592,7 +757,12 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tolne-skovpavillon-gdk1071183",
       "https://naturparktolne.dk/friluftsliv",
       "https://www.fredninger.dk/fredning/baalhoeje/"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/tolne-skovpavillon.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tolne-skovpavillon-gdk1071183",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "hellehoej",
@@ -607,7 +777,12 @@
       "https://udinaturen.dk/facilitet/p-plads/?id=631c8ccc-b046-11e8-85b9-0242ac120015",
       "https://geovendia.dk/udsigtspunkter/helleh-j",
       "https://www.fredninger.dk/fredning/hellehoej/"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/hellehoej.jpg",
+      "source": "https://udinaturen.dk/facilitet/udsigtspunkt/?id=631B6112-B046-11E8-85B9-0242AC120015",
+      "author": "Udinaturen"
+    }
   },
   {
     "slug": "herregaarden-odden",
@@ -621,7 +796,12 @@
       "https://www.jfwillumsenodden.dk/",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/herregaarden-odden-gdk594870",
       "https://www.danskeherregaarde.dk/nutid/odden"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/herregaarden-odden.jpg",
+      "source": "https://www.visitnordvestkysten.dk/erhverv/aktiviteter/oplevelser-ved-nordvestkysten-tversted-hirtshals-loenstrup",
+      "author": "Hirtshals Turisme"
+    }
   },
   {
     "slug": "asdal-voldanlaeg",
@@ -637,7 +817,11 @@
       "https://hirtshals.dk/asdal-hovedgaard/",
       "https://arkiv.flaskeposten.nu/?p=162324"
     ],
-    "hideManagerPlaceholder": true
+    "photo": {
+      "url": "/nearby/asdal-voldanlaeg.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/herregaarden-odden-gdk594870",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "noerlev-strand",
@@ -651,7 +835,12 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/noerlev-strand-gdk595188",
       "https://hjoerring.dk/borger/miljoe-og-natur/vand/badevand",
       "https://udinaturen.dk/facilitet/badested/?id=BD0B9034-BF2E-11E7-BABC-0242AC120015"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/noerlev-strand.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/noerlev-strand-gdk595188",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "christiansgave",
@@ -666,7 +855,12 @@
       "https://vhm.dk/den-gode-historie/hjoerringhistorier/christiansgave/",
       "https://www.visitdenmark.dk/danmark/explore/christiansgave-hjoerring-gdk640686",
       "https://www.fblihjoerring.dk/?page_id=7635"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/christiansgave.jpg",
+      "source": "https://vhm.dk/den-gode-historie/hjoerringhistorier/christiansgave/",
+      "author": "Vendsyssel Historiske Museum"
+    }
   },
   {
     "slug": "horne-kirke",
@@ -680,7 +874,12 @@
       "https://www.asdalkirke.dk/om-kirkerne/horne-kirke",
       "https://sogn.dk/horne-hjoerring",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/horne-kirke-gdk595035"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/horne-kirke.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/horne-kirke-gdk595035",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "katsig-bakker",
@@ -695,7 +894,12 @@
       "https://naturparktolne.dk/24-historier/24-katsig-bakker",
       "https://udinaturen.dk/rute/vandrerute/?routeid=804cec42-be48-11e7-93aa-0242ac120015",
       "https://udinaturen.dk/facilitet/p-plads/?id=4ce47376-e56a-4e4d-a811-76432cf340c6"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/katsig-bakker.jpg",
+      "source": "https://natur.frederikshavn.dk/besoeg-naturen/skove/skovene/katsig-bakker",
+      "author": "Frederikshavn Kommune"
+    }
   },
   {
     "slug": "asdal-kirke",
@@ -709,7 +913,12 @@
       "https://www.asdalkirke.dk/om-kirkerne/asdal-kirke",
       "https://sogn.dk/asdal",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/asdal-kirke-gdk594755"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/asdal-kirke.jpg",
+      "source": "https://sogn.dk/asdal",
+      "author": "Folkekirken"
+    }
   },
   {
     "slug": "tornby-kirke",
@@ -724,7 +933,12 @@
       "https://sogn.dk/tornby/",
       "https://lex.dk/Tornby_Kirke",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tornby-kirke-gdk594746"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/tornby-kirke.jpg",
+      "source": "https://sogn.dk/tornby/",
+      "author": "Folkekirken"
+    }
   },
   {
     "slug": "sct-knuds-kilde",
@@ -738,7 +952,12 @@
       "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=26963AF8-A392-11EC-9E38-062AD32497BD",
       "https://www.visitdenmark.dk/danmark/explore/sct-knuds-kilde-gdk642811",
       "https://historiskatlas.dk/Sct._Knuds_Kilde_%2811820%29"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/sct-knuds-kilde.jpg",
+      "source": "https://www.visitdenmark.dk/danmark/explore/sct-knuds-kilde-gdk642811",
+      "author": "VisitDenmark"
+    }
   },
   {
     "slug": "tversted-kirke",
@@ -752,7 +971,14 @@
       "https://www.tversted-uggerby.dk/kirker-og-kirkegarde/tversted-kirke",
       "https://sogn.dk/tversted/",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tversted-kirke-gdk599156"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/tversted-kirke.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_Tversted_0_da_060706.jpg",
+      "author": "No machine-readable author provided. Ultramandk assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
   },
   {
     "slug": "baalhoeje",
@@ -768,7 +994,11 @@
       "https://www.fredninger.dk/fredning/tolne-skov/",
       "https://udinaturen.dk/rute/vandrerute/?routeid=CF98D5E8-9EEC-11EC-8329-062AD32497BD"
     ],
-    "hideManagerPlaceholder": true
+    "photo": {
+      "url": "/nearby/baalhoeje.jpg",
+      "source": "https://tolneskov.com/onewebmedia/Tolne_DST_1_06_med_forside_LAV_OPLOSNING.pdf#page=4",
+      "author": "JPS (1997)"
+    }
   },
   {
     "slug": "uggerby-kirke",
@@ -781,7 +1011,12 @@
     "sources": [
       "https://www.tversted-uggerby.dk/kirker-og-kirkegarde/uggerby-kirke",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/uggerby-kirke-gdk955679"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/uggerby-kirke.jpg",
+      "source": "https://www.tversted-uggerby.dk/kirker-og-kirkegarde/uggerby-kirke",
+      "author": "Niels Clemmensen"
+    }
   },
   {
     "slug": "tornby-bjerg",
@@ -796,7 +1031,12 @@
       "https://udinaturen.dk/facilitet/p-plads/?id=01f5333e-5c5b-11ed-9058-0672519e6b99",
       "https://udinaturen.dk/rute/vandrerute/?routeid=f2b78bfa-5c33-11ed-a6c3-0672519e6b99",
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/tornby-bjerg-gdk642353"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/tornby-bjerg.jpg",
+      "source": "https://udinaturen.dk/facilitet/udsigtspunkt/?id=631B8502-B046-11E8-85B9-0242AC120015",
+      "author": "Udinaturen"
+    }
   },
   {
     "slug": "vidstrup-kirke",
@@ -810,7 +1050,12 @@
       "https://www.tornby-vidstrup-sogne.dk/kirker-og-garde/vidstrup-kirkes-historie",
       "https://sogn.dk/vidstrup",
       "https://www.tornby-vidstrup-sogne.dk/kirker-og-garde/vidstrup-kirke-og-kirkegard"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/vidstrup-kirke.jpg",
+      "source": "https://sogn.dk/vidstrup",
+      "author": "Folkekirken"
+    }
   },
   {
     "slug": "den-gemte-bro-nymoelle-baek",
@@ -819,12 +1064,16 @@
     "locality": "Østervrå",
     "kind": "heritage",
     "manager": null,
-    "hideManagerPlaceholder": true,
     "mapQuery": "57.303179125733,10.219233513926",
     "sources": [
       "https://www.visitdenmark.dk/danmark/explore/den-gemte-bro-ved-nymoelle-baek-gdk1153890",
       "https://natur.frederikshavn.dk/besoeg-naturen/udvalgte-naturperler/nymoelle-baek"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/den-gemte-bro-nymoelle-baek.jpg",
+      "source": "https://www.visitdenmark.dk/danmark/explore/den-gemte-bro-ved-nymoelle-baek-gdk1153890",
+      "author": "VisitDenmark"
+    }
   },
   {
     "slug": "bindslev-kirke",
@@ -838,7 +1087,12 @@
       "https://www.bindslev-soerig-kirker.dk/kirker/bindslev-kirke",
       "https://sogn.dk/bindslev",
       "https://lex.dk/Bindslev_Kirke"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/bindslev-kirke.jpg",
+      "source": "https://lex.dk/Bindslev_Kirke",
+      "author": "Lex.dk"
+    }
   },
   {
     "slug": "soerig-kirke",
@@ -851,7 +1105,12 @@
     "sources": [
       "https://www.bindslev-soerig-kirker.dk/kirker/sorig-kirke",
       "https://lex.dk/S%C3%B8rig_Kirke"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/soerig-kirke.jpg",
+      "source": "https://lex.dk/S%C3%B8rig_Kirke",
+      "author": "Lex.dk"
+    }
   },
   {
     "slug": "sindal-gl-kirke",
@@ -865,7 +1124,12 @@
       "https://www.sindal-sogn.dk/kirker-og-kirkegaarde/sindal-gl-kirke",
       "https://www.sindal-sogn.dk/kirker-og-kirkegaarde/sindal-kirkegaard",
       "https://kirker.dk/kirke/sindal-gamle-kirke/"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/sindal-gl-kirke.jpg",
+      "source": "https://www.sindal-sogn.dk/kirker-og-kirkegaarde/sindal-gl-kirke",
+      "author": "Sindal Sogn"
+    }
   },
   {
     "slug": "sindal-moelle",
@@ -874,13 +1138,17 @@
     "locality": "Sindal",
     "kind": "heritage",
     "manager": null,
-    "hideManagerPlaceholder": true,
     "mapQuery": "Sindal Mølle, Møllebakken 11, 9870 Sindal, Denmark",
     "sources": [
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/sindal-moelle-sindal-gdk643249",
       "https://realdania.dk/nyhedsoverblik/nyheder/2012/sindal-moelle",
       "https://lex.dk/Sindal_M%C3%B8lle"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/sindal-moelle.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/sindal-moelle-sindal-gdk643249",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "aasted-aadal",
@@ -894,7 +1162,12 @@
       "https://natur.frederikshavn.dk/besoeg-naturen/udvalgte-naturperler/aasted-aadal",
       "https://udinaturen.dk/facilitet/p-plads/?id=F7A06F86-FECE-11E8-ABE7-0242AC120015",
       "https://udinaturen.dk/rute/vandrerute/?routeid=0e58c154-128f-11ea-8146-0242ac120015"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/aasted-aadal.jpg",
+      "source": "https://natur.frederikshavn.dk/besoeg-naturen/udvalgte-naturperler/aasted-aadal",
+      "author": "Frederikshavn Kommune"
+    }
   },
   {
     "slug": "nybaek-plantage",
@@ -908,7 +1181,12 @@
       "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/nybaek-plantage-gdk739268",
       "https://udinaturen.dk/facilitet/rekreative-naturomr%C3%A5der/?id=20100BC6-52E4-4EE4-8D7A-4AC4540F6971",
       "https://naturstyrelsen.dk/media/ux2n55ja/nybaeks73.pdf"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/nybaek-plantage.jpg",
+      "source": "https://www.visitnordvestkysten.dk/nordvestkysten/planlaeg-din-tur/nybaek-plantage-gdk739268",
+      "author": "VisitNordvestkysten"
+    }
   },
   {
     "slug": "glashuset-loenstrup",
@@ -922,7 +1200,12 @@
       "https://www.vangeglas.dk/",
       "https://www.visitdenmark.dk/danmark/explore/glashuset-vange-glas-gdk595247",
       "https://oplevloenstrup.dk/virksomheder/glashuset-vange-glas"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/glashuset-loenstrup.jpg",
+      "source": "https://www.visitdenmark.dk/danmark/explore/glashuset-vange-glas-gdk595247",
+      "author": "VisitDenmark"
+    }
   },
   {
     "slug": "action-house-loekken",
@@ -936,6 +1219,11 @@
       "https://actionhouse.dk/kontakt/",
       "https://actionhouse.dk/om-os/",
       "https://www.visitdenmark.dk/danmark/explore/action-house-gdk596888"
-    ]
+    ],
+    "photo": {
+      "url": "/nearby/action-house-loekken.jpg",
+      "source": "https://actionhouse.dk/om-os/",
+      "author": "Action House"
+    }
   }
 ]

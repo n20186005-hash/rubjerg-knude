@@ -1,0 +1,990 @@
+{
+  "hirtshals-fyr": {
+    "zh": {
+      "highlights": [
+        "从塔基远望港口入口，比较防波堤内外的水面。",
+        "沿低矮的海岸植被看塔身，能读出灯塔在高地上的位置。"
+      ],
+      "route": [
+        "先在入口辨认塔区与地堡区的分路。",
+        "塔楼开放时再登塔，随后去旁边的地堡博物馆。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "From the tower base, look across the harbour entrance and compare the water inside and outside the breakwaters.",
+        "View the tower across the low coastal vegetation to see how it sits on the rise."
+      ],
+      "route": [
+        "At the entrance, find the fork for the tower and bunker grounds.",
+        "Climb the tower when it is open, then visit the bunker museum next door."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se ind mod havneindløbet fra tårnets fod, og sammenlign vandet inden for og uden for molerne.",
+        "Se tårnet hen over den lave kystvegetation for at fornemme dets placering på højden."
+      ],
+      "route": [
+        "Find skiltningen til fyret og bunkerne ved indgangen.",
+        "Gå op i tårnet, når det er åbent, og fortsæt til bunkermuseet ved siden af."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Blicken Sie vom Fuß des Turms auf die Hafeneinfahrt und vergleichen Sie das Wasser diesseits und jenseits der Molen.",
+        "Über der niedrigen Küstenvegetation ist gut zu erkennen, wie der Turm auf der Anhöhe steht."
+      ],
+      "route": [
+        "Achten Sie am Eingang auf die Abzweigung zum Turm und zum Bunkergelände.",
+        "Besteigen Sie bei geöffnetem Turm die Aussichtsplattform und besuchen Sie danach das Bunkermuseum nebenan."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk vanaf de voet van de toren naar de havenmond en vergelijk het water binnen en buiten de golfbrekers.",
+        "Bekijk de toren over de lage kustbegroeiing heen om te zien hoe hij op de hoogte staat."
+      ],
+      "route": [
+        "Zoek bij de ingang de splitsing naar de toren en het bunkerterrein.",
+        "Beklim de toren als die open is en bezoek daarna het bunkermuseum ernaast."
+      ]
+    }
+  },
+  "bunkermuseet-hirtshals": {
+    "zh": {
+      "highlights": [
+        "找一段从地面能看清的战壕，观察它如何在沙丘之间连接地堡。",
+        "对比裸露的混凝土墙和沙丘覆盖的部分，能理解工事如何融入地形。"
+      ],
+      "route": [
+        "先在灯塔旁入口看示意图，再选一段有指示牌的战壕路线。",
+        "遇到狭窄或封闭的入口，就沿地面标示路线回到灯塔一侧。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Find a trench visible from above and follow its line as it connects bunkers between dunes.",
+        "Compare exposed concrete with dune-covered sections to see how the defences fit the terrain."
+      ],
+      "route": [
+        "Read the plan by the lighthouse entrance before choosing a signed stretch of trench.",
+        "Where a passage is narrow or closed, follow the marked surface route back towards the lighthouse."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Find en skyttegrav, der kan ses ovenfra, og følg dens linje mellem bunkerne i klitterne.",
+        "Sammenlign den synlige beton med de tildækkede dele for at forstå anlæggets placering i terrænet."
+      ],
+      "route": [
+        "Se oversigtskortet ved fyret, før du vælger en skiltet strækning med skyttegrave.",
+        "Ved smalle eller lukkede indgange kan du følge den afmærkede sti ovenpå tilbage mod fyret."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Suchen Sie einen von oben sichtbaren Graben und folgen Sie seinem Verlauf zwischen den Bunkern in den Dünen.",
+        "Vergleichen Sie freiliegenden Beton mit überdeckten Abschnitten, um die Lage der Anlage im Gelände zu verstehen."
+      ],
+      "route": [
+        "Lesen Sie den Plan am Eingang beim Leuchtturm und wählen Sie einen beschilderten Grabenabschnitt.",
+        "An engen oder gesperrten Zugängen führt der oberirdisch markierte Weg zurück in Richtung Leuchtturm."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Zoek een loopgraaf die van boven zichtbaar is en volg de lijn tussen de bunkers in de duinen.",
+        "Vergelijk open beton met bedekte delen om te zien hoe de stelling in het terrein ligt."
+      ],
+      "route": [
+        "Bekijk de plattegrond bij de vuurtoren en kies een aangegeven stuk loopgraaf.",
+        "Volg bij een nauwe of gesloten doorgang de gemarkeerde route bovengronds terug richting de toren."
+      ]
+    }
+  },
+  "nordsoeen-oceanarium": {
+    "zh": {
+      "highlights": [
+        "在主水槽前看鱼群如何齐转，再观察靠近底部的鱼。",
+        "把中央水槽和小展缸对照着看，比较开阔水域与近岸环境的鱼类。"
+      ],
+      "route": [
+        "进门先看当天讲解安排，把最想听的一场留出时间。",
+        "先在主水槽看一轮，再挑附近小展缸慢慢看，最后按当天开放安排参观海豹区。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Watch a shoal turn together in the main tank, then look for fish near the bottom.",
+        "Compare the large tank and smaller displays to see which fish use open water and which live closer to shore."
+      ],
+      "route": [
+        "Check the day's talks on arrival and set aside time for the one you most want to hear.",
+        "Start at the main tank, take your time at the smaller displays, and visit the seal area according to the day's programme."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se en fiskestime vende samlet i det store akvarium, og kig derefter efter fisk ved bunden.",
+        "Sammenlign det store akvarium med de mindre for at se forskellen på fisk fra åbent vand og kystmiljøer."
+      ],
+      "route": [
+        "Tjek dagens formidling ved ankomst, og sæt tid af til det indslag, du helst vil høre.",
+        "Begynd ved hovedakvariet, tag dig god tid ved de mindre akvarier, og besøg sælerne efter dagens program."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Beobachten Sie, wie ein Fischschwarm im großen Becken gemeinsam wendet, und suchen Sie danach nach Fischen am Boden.",
+        "Vergleichen Sie das Hauptbecken mit den kleineren Aquarien und entdecken Sie Fische aus dem offenen Meer und aus Küstengewässern."
+      ],
+      "route": [
+        "Sehen Sie beim Ankommen ins Tagesprogramm und planen Sie Zeit für Ihren bevorzugten Vortrag ein.",
+        "Beginnen Sie am Hauptbecken, nehmen Sie sich Zeit für die kleineren Aquarien und besuchen Sie den Seehundbereich nach Tagesprogramm."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Zie een school vissen tegelijk draaien in het grote bassin en zoek vervolgens vissen vlak bij de bodem.",
+        "Vergelijk het grote bassin met de kleinere bakken en ontdek vissen uit open water en uit de kustzone."
+      ],
+      "route": [
+        "Bekijk bij binnenkomst het dagprogramma en maak tijd voor de presentatie die je het liefst wilt horen.",
+        "Begin bij het hoofdbassin, bekijk de kleinere bakken op je gemak en ga volgens het dagprogramma naar de zeehonden."
+      ]
+    }
+  },
+  "hirtshals-museum": {
+    "zh": {
+      "highlights": [
+        "留意渔民旧居各房间的尺度，想一想住宅如何适应渔港生活。",
+        "把生活用品和渔业展品放在一起看，找出家务与捕鱼工作之间的联系。"
+      ],
+      "route": [
+        "先从街边看房子外观，开放时再进入屋内看展。",
+        "出馆后向市中心和港口方向走一段，把展览里提到的生活环境与今天的街道对照。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Notice the size of the rooms in the former fisherman's home and consider how the household fitted into a fishing port.",
+        "Compare household objects with the fishing displays and look for connections between domestic life and work at sea."
+      ],
+      "route": [
+        "View the house from the street first and go inside when the museum is open.",
+        "After the museum, walk towards the centre and harbour to compare the setting of the displays with the streets today."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Læg mærke til rummenes størrelse i det tidligere fiskerhjem, og tænk over, hvordan hjemmet passede til livet i en fiskerihavn.",
+        "Sammenlign husholdningsgenstande med fiskeriudstillingen, og se forbindelsen mellem hjemmet og arbejdet til søs."
+      ],
+      "route": [
+        "Se huset fra gaden, og gå derefter ind, når museet er åbent.",
+        "Gå mod centrum og havnen bagefter, og sammenlign miljøet i udstillingen med gaderne i dag."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Achten Sie auf die Größe der Räume im ehemaligen Fischerhaus und darauf, wie der Haushalt zum Leben im Fischereihafen passte.",
+        "Vergleichen Sie Haushaltsgegenstände und Exponate zum Fischfang, um Verbindungen zwischen Alltag und Arbeit auf See zu erkennen."
+      ],
+      "route": [
+        "Betrachten Sie das Haus zuerst von der Straße und besuchen Sie bei geöffnetem Museum die Innenräume.",
+        "Gehen Sie danach Richtung Zentrum und Hafen und vergleichen Sie das Umfeld aus der Ausstellung mit den Straßen von heute."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Let op de grootte van de kamers in het voormalige vissershuis en bedenk hoe het huishouden paste bij het leven in een vissershaven.",
+        "Vergelijk de huisraad met de stukken over de visserij en zoek verbanden tussen het huishouden en het werk op zee."
+      ],
+      "route": [
+        "Bekijk het huis eerst vanaf de straat en ga naar binnen als het museum open is.",
+        "Loop daarna richting centrum en haven en vergelijk de omgeving uit de tentoonstelling met de huidige straten."
+      ]
+    }
+  },
+  "husmoderstranden": {
+    "zh": {
+      "highlights": [
+        "从干沙上观察渡轮穿过港口航道，看看港口如何改变海岸视野。",
+        "风起时留意沙面上的风纹，退回海滨步道也能看海。"
+      ],
+      "route": [
+        "从镇中心沿滨水步道前往沙滩入口。",
+        "在干沙上走一段再原路返回，避开防波堤和港区作业通道。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Watch ferries cross the harbour approaches from dry sand and see how the port changes the coastal view.",
+        "Look for ripples in the sand when the wind picks up, then use the promenade for a view of the sea."
+      ],
+      "route": [
+        "Follow the waterfront promenade from town to the beach approach.",
+        "Walk a short stretch of dry sand and return the same way, clear of the breakwaters and port working areas."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se færgerne passere havneindløbet fra det tørre sand, og læg mærke til, hvordan havnen præger udsigten langs kysten.",
+        "Kig efter vindens mønstre i sandet, og oplev havet fra promenaden, hvis vinden tager til."
+      ],
+      "route": [
+        "Følg havnepromenaden fra byen hen til strandadgangen.",
+        "Gå et kort stykke på det tørre sand og samme vej tilbage, væk fra moler og havnens arbejdsområder."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Beobachten Sie vom trockenen Sand aus die Fähren in der Hafeneinfahrt und sehen Sie, wie der Hafen den Blick auf die Küste prägt.",
+        "Achten Sie bei auffrischendem Wind auf Muster im Sand und genießen Sie den Meerblick von der Promenade."
+      ],
+      "route": [
+        "Folgen Sie der Uferpromenade von der Stadt bis zum Strandzugang.",
+        "Gehen Sie ein kurzes Stück auf trockenem Sand und auf demselben Weg zurück. Meiden Sie Molen und Betriebsflächen des Hafens."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk vanaf het droge zand naar de veerboten in de havenmond en zie hoe de haven het kustbeeld bepaalt.",
+        "Zoek bij meer wind naar ribbels in het zand en bekijk de zee vanaf de promenade."
+      ],
+      "route": [
+        "Volg de boulevard vanaf het centrum tot de strandopgang.",
+        "Loop een kort stuk over droog zand en keer dezelfde weg terug, buiten de golfbrekers en werkterreinen van de haven."
+      ]
+    }
+  },
+  "tornby-koebmandsgaard": {
+    "zh": {
+      "highlights": [
+        "老店的柜台与陈设保留着 1860 年商铺的样子，可以从柜台两侧想象当年的买卖。",
+        "贸易展讲述文叙瑟尔与挪威之间的海上往来。"
+      ],
+      "route": [
+        "先看老店陈设，再去贸易展读沿岸运输的故事。",
+        "离开商行后可单独去托恩比海滩，看看贸易故事发生的这段海岸。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The counter and shop fittings date to 1860 and help you picture the exchange on either side of the counter.",
+        "The trade exhibition follows the sea connections between Vendsyssel and Norway."
+      ],
+      "route": [
+        "Start with the old shop fittings and continue to the exhibition on coastal shipping.",
+        "After the merchant's house, make a separate stop at Tornby Strand to see the coast behind the trading story."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Disken og butiksinventaret fra 1860 gør det let at forestille sig handelen på begge sider af disken.",
+        "Udstillingen fortæller om søhandelen mellem Vendsyssel og Norge."
+      ],
+      "route": [
+        "Se først inventaret i landhandlen og fortsæt til udstillingen om skudehandelen.",
+        "Tag derefter en separat tur til Tornby Strand og se kysten bag fortællingen om handelen."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Die Ladentheke und die Einrichtung von 1860 lassen den Handel auf beiden Seiten der Theke lebendig werden.",
+        "Die Ausstellung erzählt vom Seehandel zwischen Vendsyssel und Norwegen."
+      ],
+      "route": [
+        "Sehen Sie zuerst die alte Ladeneinrichtung an und besuchen Sie danach die Ausstellung zum Küstenhandel.",
+        "Fahren Sie anschließend separat zum Tornby Strand und sehen Sie die Küste, die zu dieser Handelsgeschichte gehört."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "De toonbank en winkelinrichting stammen uit 1860 en helpen je de handel aan beide kanten van de toonbank voor te stellen.",
+        "De tentoonstelling vertelt over de zeehandel tussen Vendsyssel en Noorwegen."
+      ],
+      "route": [
+        "Bekijk eerst de oude winkelinrichting en ga daarna naar de tentoonstelling over de kustvaart.",
+        "Bezoek daarna apart Tornby Strand om de kust achter het handelsverhaal te zien."
+      ]
+    }
+  },
+  "tornby-klitplantage": {
+    "zh": {
+      "highlights": [
+        "沿林缘从针叶林看向迎风沙坡，观察树冠和地表植被的变化。",
+        "在西侧较亮的林隙里，注意老松树与沙丘起伏同框的景象。"
+      ],
+      "route": [
+        "想兼看海岸时从 Strandvej 的停车点选一段标示林路。",
+        "在靠海的开阔处回头，沿标示路线折返，另留一段时间给托恩比海滩。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "From the forest edge, look from the conifers towards the exposed sandy slopes and compare the tree canopy and ground cover.",
+        "In the lighter western clearings, look for old pines set against the curves of the dunes."
+      ],
+      "route": [
+        "For a forest walk with coastal scenery, choose a signed trail from the Strandvej parking area.",
+        "Turn around at the open coastal edge and follow the marked route back, leaving separate time for Tornby Strand."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se fra nåleskoven mod de vindudsatte sandskråninger, og læg mærke til skiftet i trækroner og bundvegetation.",
+        "Kig i de lyse åbninger mod vest efter gamle fyrretræer foran de bakkede klitter."
+      ],
+      "route": [
+        "Vælg en afmærket skovsti fra parkeringspladsen ved Strandvej, hvis du også vil opleve kysten.",
+        "Vend ved den åbne kystkant, og følg markeringen tilbage. Sæt særskilt tid af til Tornby Strand."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Schauen Sie vom Nadelwald auf die windoffenen Sandhänge und achten Sie auf den Wechsel von Baumkronen und Bodenbewuchs.",
+        "Suchen Sie in den hellen westlichen Lichtungen nach alten Kiefern vor den geschwungenen Dünen."
+      ],
+      "route": [
+        "Wählen Sie für Wald und Küstenlandschaft einen markierten Weg ab dem Parkplatz an der Strandvej.",
+        "Kehren Sie am offenen Küstenrand auf demselben markierten Weg um und planen Sie separat Zeit für den Tornby Strand ein."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk vanaf het naaldbos naar de open zandhellingen en vergelijk het bladerdak en de bodembegroeiing.",
+        "Zoek in de lichtere westelijke open plekken naar oude dennen tegen de glooiende duinen."
+      ],
+      "route": [
+        "Kies vanaf de parkeerplaats aan de Strandvej een gemarkeerd bospad als je ook de kust wilt zien.",
+        "Keer bij de open kustrand om en volg de markering terug. Trek apart tijd uit voor Tornby Strand."
+      ]
+    }
+  },
+  "tornby-strand": {
+    "zh": {
+      "highlights": [
+        "从海滩回望，观察长草的沙丘与光亮的潮湿沙面如何分层。",
+        "把海滩和林区连着看，能感受到防护林与开阔岸线的风力差别。"
+      ],
+      "route": [
+        "沿托恩比的标示入口到海边，先辨认行车和步行范围。",
+        "向任一侧走一小段再折返；遇强风就把托恩比林区作为下一站。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look inland from the beach to see the layers of grass-topped dunes and bright wet sand.",
+        "Visit both beach and plantation to feel the difference in wind between sheltered woodland and open shore."
+      ],
+      "route": [
+        "Use the signed Tornby approach and identify pedestrian and vehicle areas before heading along the shore.",
+        "Walk a short way in either direction and retrace your steps. If the wind is strong, make the Tornby plantation your next stop."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se ind over land fra stranden, hvor klitter med græs og det blanke, våde sand ligger i tydelige lag.",
+        "Besøg både stranden og plantagen for at mærke forskellen på vinden i skovens læ og på den åbne kyst."
+      ],
+      "route": [
+        "Brug den skiltede adgang i Tornby, og orientér dig om fodgængernes og bilernes områder.",
+        "Gå et kort stykke langs stranden og tilbage samme vej. Tag videre til Tornby Plantage i hård vind."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Blicken Sie vom Strand landeinwärts auf die Schichten aus grasbewachsenen Dünen und glänzendem, nassem Sand.",
+        "Besuchen Sie Strand und Küstenwald, um den Windunterschied zwischen geschütztem Wald und offener Küste zu spüren."
+      ],
+      "route": [
+        "Nehmen Sie den ausgeschilderten Zugang in Tornby und achten Sie auf Fußgänger- und Fahrbereiche.",
+        "Gehen Sie ein kurzes Stück am Ufer entlang und auf demselben Weg zurück. Bei starkem Wind bietet sich danach der Tornbyer Küstenwald an."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk landinwaarts naar de lagen van begroeide duinen en glanzend nat zand.",
+        "Bezoek ook het bos om het verschil in wind tussen beschutte bomen en open kust te voelen."
+      ],
+      "route": [
+        "Volg de aangegeven toegang in Tornby en kijk waar wandelaars en voertuigen bewegen.",
+        "Loop een kort stuk langs de kust en keer op dezelfde manier terug. Ga bij harde wind daarna naar het bos van Tornby."
+      ]
+    }
+  },
+  "kaersgaard-strand": {
+    "zh": {
+      "highlights": [
+        "对照旧海崖坡脚的湿地与干燥沙丘，能看清渗水如何塑造两种生境。",
+        "若芦苇随风倒向一侧，可在路径上停步观察，无需踏进湿地。"
+      ],
+      "route": [
+        "从 Kjærsgaard Strandvej 的公共停车场沿步道穿过沙丘。",
+        "到达海滩后从原入口返回，把湿地观景留在现有步道上。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Compare the wet ground at the old bluff with the dry dunes to see how seepage creates different habitats.",
+        "Pause on the path to watch the reeds move in the wind without stepping into the wetland."
+      ],
+      "route": [
+        "Walk through the dunes from the public parking area on Kjærsgaard Strandvej.",
+        "Return from the beach by the same crossing and observe the wet ground from the established path."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Sammenlign den våde jord ved den gamle kystskrænt med de tørre klitter, og se hvordan udsivende vand skaber forskellige levesteder.",
+        "Stands på stien for at se sivene bøje i vinden uden at træde ud i vådområdet."
+      ],
+      "route": [
+        "Gå gennem klitterne fra den offentlige parkeringsplads på Kjærsgaard Strandvej.",
+        "Gå tilbage fra stranden ad samme overgang, og se vådområdet fra den eksisterende sti."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Vergleichen Sie nassen Boden am Fuß der alten Küstenkante mit den trockenen Dünen und sehen Sie, wie Sickerwasser verschiedene Lebensräume schafft.",
+        "Bleiben Sie auf dem Weg stehen und beobachten Sie, wie sich das Schilf im Wind bewegt."
+      ],
+      "route": [
+        "Gehen Sie vom öffentlichen Parkplatz an der Kjærsgaard Strandvej durch die Dünen.",
+        "Nehmen Sie vom Strand denselben Übergang zurück und betrachten Sie das Feuchtgebiet vom bestehenden Weg aus."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Vergelijk de natte bodem onder de oude kusthelling met de droge duinen en zie hoe kwel verschillende leefgebieden vormt.",
+        "Blijf op het pad staan om te zien hoe het riet in de wind beweegt."
+      ],
+      "route": [
+        "Loop vanaf de openbare parkeerplaats aan de Kjærsgaard Strandvej door de duinen.",
+        "Keer via dezelfde doorgang terug van het strand en bekijk het natte terrein vanaf het bestaande pad."
+      ]
+    }
+  },
+  "lilleheden-klitplantage": {
+    "zh": {
+      "highlights": [
+        "从林道看脚下沙脊的起伏，想象种树之前风沙如何在这里移动。",
+        "在针叶林较暗的一段停下，再留意前方林隙里光线的变化。"
+      ],
+      "route": [
+        "从 Lilleheden Skovvej 的标示停车点走上林道。",
+        "选一条横过沙脊的林道作短程往返，另由公共入口前往屈尔海滩。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Follow the shape of the sand ridges from the forest road and picture how sand moved here before planting.",
+        "Pause in a darker stretch of conifers and notice the change in light at the next clearing."
+      ],
+      "route": [
+        "Start on the forest road from the marked parking area on Lilleheden Skovvej.",
+        "Choose a forest road across the ridges for a short return walk, then use the public approach for a separate stop at Kjul Strand."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se sandryggenes form fra skovvejen, og forestil dig sandets bevægelse før tilplantningen.",
+        "Stands i en mørkere del af nåleskoven, og se hvordan lyset ændrer sig ved den næste lysning."
+      ],
+      "route": [
+        "Gå ind ad skovvejen fra den afmærkede parkeringsplads på Lilleheden Skovvej.",
+        "Vælg en skovvej over sandryggene til en kort tur frem og tilbage, og brug en offentlig adgang til et særskilt besøg på Kjul Strand."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Verfolgen Sie vom Waldweg aus die Form der Sandrücken und stellen Sie sich vor, wie sich der Sand vor der Aufforstung bewegte.",
+        "Halten Sie in einem dunkleren Abschnitt des Nadelwaldes an und achten Sie auf das Licht der nächsten Lichtung."
+      ],
+      "route": [
+        "Beginnen Sie am markierten Parkplatz an der Lilleheden Skovvej und folgen Sie dem Waldweg.",
+        "Wählen Sie einen Waldweg über die Sandrücken für einen kurzen Hin- und Rückweg. Besuchen Sie den Kjul Strand separat über den öffentlichen Zugang."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Volg vanaf de bosweg de vorm van de zandruggen en stel je voor hoe het zand vóór de aanplant bewoog.",
+        "Sta even stil op een donkerder stuk naaldbos en zie hoe het licht bij de volgende open plek verandert."
+      ],
+      "route": [
+        "Begin op de bosweg bij de gemarkeerde parkeerplaats aan de Lilleheden Skovvej.",
+        "Kies voor een korte wandeling heen en terug een bosweg over de zandruggen en bezoek daarna Kjul Strand via de openbare toegang."
+      ]
+    }
+  },
+  "kjul-strand": {
+    "zh": {
+      "highlights": [
+        "向西看希茨海尔斯港，耐心等船驶过港口入口。",
+        "回望沙丘，观察草坡怎样把林区和开阔沙滩隔开。"
+      ],
+      "route": [
+        "从 Peter Hermansensvej 的公共设施旁进沙滩，先读入口标示。",
+        "沿干沙向港口方向走一段再折返，把林区另排一站。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look west towards Hirtshals and wait for a vessel to cross the harbour entrance.",
+        "Turn towards the dunes and see how their grassy slopes separate woodland from the open beach."
+      ],
+      "route": [
+        "Enter beside the public facilities on Peter Hermansensvej and read the entrance signs.",
+        "Walk a short way along dry sand towards the harbour and turn back. Plan a separate woodland stop."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Kig mod vest til Hirtshals, og vent på et skib i havneindløbet.",
+        "Se tilbage mod klitterne, hvor de græsklædte skrænter skiller skoven fra den åbne strand."
+      ],
+      "route": [
+        "Gå ind ved de offentlige faciliteter på Peter Hermansensvej, og læs skiltene ved adgangen.",
+        "Gå et kort stykke mod havnen på det tørre sand, og vend om. Planlæg skoven som et separat stop."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Blicken Sie westwärts nach Hirtshals und warten Sie, bis ein Schiff die Hafeneinfahrt passiert.",
+        "Blicken Sie zu den Dünen zurück und sehen Sie, wie die grasbewachsenen Hänge den Wald vom offenen Strand trennen."
+      ],
+      "route": [
+        "Nutzen Sie den Zugang bei den öffentlichen Einrichtungen an der Peter Hermansensvej und lesen Sie die Schilder.",
+        "Gehen Sie auf trockenem Sand ein Stück zum Hafen hin und kehren Sie um. Planen Sie einen eigenen Halt für den Wald ein."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk naar Hirtshals in het westen en wacht op een schip dat de havenmond passeert.",
+        "Kijk terug naar de duinen en zie hoe de grashellingen het bos van het open strand scheiden."
+      ],
+      "route": [
+        "Ga bij de openbare voorzieningen aan de Peter Hermansensvej het strand op en lees de borden.",
+        "Loop een stukje over droog zand richting de haven en keer om. Plan het bos als aparte stop."
+      ]
+    }
+  },
+  "hirtshals-kirke": {
+    "zh": {
+      "highlights": [
+        "开放时把中殿上方的帆船模型与祭坛的胡桃木雕放在同一条观察线上，看看港镇的航海记忆与礼拜空间如何相遇。",
+        "从外部绕看主入口和塔身，留意教堂与街区的尺度变化。"
+      ],
+      "route": [
+        "由车站穿过镇中心前往 Kirkevænget，先在教堂外看整体。",
+        "开放时从中殿向祭坛方向看一轮，随后可步行去希茨海尔斯博物馆。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "When open, sight along the nave from the ship model to the walnut altar sculpture and see where the port's maritime memory meets the worship space.",
+        "Walk around the outside to view the main entrance and tower in the context of the surrounding streets."
+      ],
+      "route": [
+        "From the station, cross the town centre towards Kirkevænget and take in the exterior first.",
+        "When open, look along the nave towards the altar before walking on to Hirtshals Museum."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se, når kirken er åben, langs midtergangen fra kirkeskibet til alterets valnøddeskulptur og oplev mødet mellem havnens historie og kirkerummet.",
+        "Gå rundt udenfor, og se hovedindgang og tårn i forhold til gaderne omkring kirken."
+      ],
+      "route": [
+        "Gå fra stationen gennem centrum til Kirkevænget, og se først kirken udefra.",
+        "Kig langs skibet mod alteret, når kirken er åben, og gå derefter videre til Hirtshals Museum."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Blicken Sie bei geöffneter Kirche durch das Schiff vom Schiffsmodell zur Altarskulptur aus Walnussholz und erleben Sie, wie Hafengeschichte und Kirchenraum zusammenkommen.",
+        "Sehen Sie sich außen den Haupteingang und den Turm im Zusammenhang mit den umliegenden Straßen an."
+      ],
+      "route": [
+        "Gehen Sie vom Bahnhof durch die Innenstadt zum Kirkevænget und betrachten Sie zunächst den Außenbau.",
+        "Blicken Sie bei geöffneter Kirche durch das Kirchenschiff zum Altar und gehen Sie anschließend zum Hirtshals Museum."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk als de kerk open is langs het schip van het scheepsmodel naar het altaarbeeld uit walnotenhout en zie hoe de havengeschiedenis in de kerk terugkomt.",
+        "Loop buiten rond en bekijk de hoofdingang en toren in verhouding tot de omliggende straten."
+      ],
+      "route": [
+        "Loop vanaf het station door het centrum naar Kirkevænget en bekijk eerst de buitenkant.",
+        "Kijk als de kerk open is door het schip naar het altaar en wandel daarna naar het Hirtshals Museum."
+      ]
+    }
+  },
+  "hellehoej": {
+    "zh": {
+      "highlights": [
+        "山顶的花岗岩测量标记与墓丘遗迹相邻，停下来分辨两者的用途。",
+        "天气清朗时，顺着坡地的轮廓寻找北面的坦尼斯湾和西面的灯塔。"
+      ],
+      "route": [
+        "从 Hellehøjvej 的山脚停车点上坡到观景处。",
+        "在山顶依次朝北和西看，沿原路下坡，可在山脚桌椅处休息。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The granite survey marker stands near the burial mound remains. Pause to distinguish the two features.",
+        "On a clear day, follow the shape of the hills towards Tannis Bay to the north and the lighthouse to the west."
+      ],
+      "route": [
+        "Take the path uphill from the foot-of-hill car park on Hellehøjvej.",
+        "Look north and west at the top, retrace your steps, and take a break by the picnic table at the foot of the hill."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Granittens opmålingsmærke står nær resterne af gravhøjen. Hold en pause, og skeln mellem de to spor.",
+        "Følg bakkernes linjer mod Tannis Bugt i nord og fyret i vest på en klar dag."
+      ],
+      "route": [
+        "Gå op ad stien fra parkeringspladsen neden for bakken på Hellehøjvej.",
+        "Se mod nord og vest fra toppen, gå tilbage samme vej, og hold eventuelt pause ved bordet for foden af bakken."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Der Vermessungsstein aus Granit steht unweit der Reste des Grabhügels. Achten Sie auf die unterschiedlichen Funktionen der beiden Spuren.",
+        "Folgen Sie an klaren Tagen den Hügelkonturen zur Tannis Bugt im Norden und zum Leuchtturm im Westen."
+      ],
+      "route": [
+        "Nehmen Sie den Pfad bergauf vom Parkplatz am Fuß des Hügels an der Hellehøjvej.",
+        "Blicken Sie oben nach Norden und Westen, gehen Sie denselben Weg zurück und rasten Sie am Picknicktisch am Fuß des Hügels."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "De granieten meetsteen staat vlak bij de resten van de grafheuvel. Neem even de tijd om die twee sporen uit elkaar te houden.",
+        "Volg op een heldere dag de heuvels naar de Tannisbocht in het noorden en de vuurtoren in het westen."
+      ],
+      "route": [
+        "Loop vanaf de parkeerplaats aan de voet van de heuvel aan de Hellehøjvej omhoog.",
+        "Kijk boven naar het noorden en westen, daal af via dezelfde route en rust eventueel bij de picknicktafel beneden."
+      ]
+    }
+  },
+  "asdal-voldanlaeg": {
+    "zh": {
+      "highlights": [
+        "先看低处的护城沟，再看高处的平顶城堡台地，读出中世纪防御的高差。",
+        "比较遗址的土工轮廓与远处较晚的庄园建筑，可以区分两个时代。"
+      ],
+      "route": [
+        "从 Åbyen 的 Allingdamvej 公共步道口沿屈尔溪走向遗址。",
+        "在标示路线的两个角度观察土垒与沟渠，遇到牧羊闸门随手关好，再原路返回。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look across the low moat to the raised, flat-topped castle platform and read the height difference used for medieval defence.",
+        "Compare the shape of the earthworks with the later manor building in the distance to distinguish two periods."
+      ],
+      "route": [
+        "Follow the path along Kjul Å from the public Allingdamvej trail entrance in Åbyen.",
+        "View the banks and moat from two points on the marked route, shut any grazing gates behind you, and retrace your steps."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se fra den lave voldgrav op mod borgbankens flade top, og aflæs højdeforskellen i middelalderens forsvar.",
+        "Sammenlign jordværkets kontur med den senere hovedgård i det fjerne for at skelne de to perioder."
+      ],
+      "route": [
+        "Følg stien langs Kjul Å fra den offentlige adgang ved Allingdamvej i Åbyen.",
+        "Se volde og grav fra to steder på den afmærkede sti, luk eventuelle låger bag dig, og gå tilbage samme vej."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Blicken Sie vom tief liegenden Graben auf die abgeflachte Burganhöhe und erkennen Sie den Höhenunterschied der mittelalterlichen Verteidigung.",
+        "Vergleichen Sie die Kontur der Erdwälle mit dem späteren Gutshaus in der Ferne, um die Epochen auseinanderzuhalten."
+      ],
+      "route": [
+        "Folgen Sie vom öffentlichen Zugang an der Allingdamvej in Åbyen dem Weg entlang der Kjul Å.",
+        "Betrachten Sie Wälle und Graben von zwei Punkten am markierten Weg, schließen Sie Weidetore hinter sich und kehren Sie auf demselben Weg zurück."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk over de lage gracht naar het vlakke verhoogde kasteelterrein en zie hoe het hoogteverschil bij de middeleeuwse verdediging hielp.",
+        "Vergelijk de contouren van de aarden wallen met het latere landhuis in de verte om de perioden te onderscheiden."
+      ],
+      "route": [
+        "Volg vanaf de openbare toegang aan de Allingdamvej in Åbyen het pad langs de Kjul Å.",
+        "Bekijk wal en gracht vanaf twee plekken op de gemarkeerde route, sluit eventuele weidehekken en loop dezelfde weg terug."
+      ]
+    }
+  },
+  "horne-kirke": {
+    "zh": {
+      "highlights": [
+        "看花岗岩墙脚的凹形边线，石块的接缝顺着基座排开。",
+        "把塔楼和圣坛端的东窗放在一起看，辨认不同建造时期留下的部分。"
+      ],
+      "route": [
+        "从 Tornbyvej 的墓园步道先到北侧入口。",
+        "沿公共步道去东侧找石楣，再回塔楼一侧看整体。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look for the concave profile at the base of the granite wall and see how the joints line up above it.",
+        "Compare the tower and the east window of the chancel to recognise work from different periods."
+      ],
+      "route": [
+        "Take the churchyard path from Tornbyvej to the north entrance first.",
+        "Follow the public churchyard path to find the stone lintel on the east side, then return to the tower side for an overall view."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se efter den hulkantede sokkel under granitmuren og de fuger, der ligger over den.",
+        "Sammenlign tårnet med korets østvindue, og læg mærke til byggeri fra forskellige perioder."
+      ],
+      "route": [
+        "Gå ad kirkegårdsstien fra Tornbyvej til nordindgangen.",
+        "Følg kirkegårdsstien til østsiden for at se den hele overligger, og gå tilbage til tårnet for at se kirken i sammenhæng."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Achten Sie auf das Hohlkehlprofil am Fuß der Granitmauer und auf die Fugen darüber.",
+        "Vergleichen Sie Turm und östliches Chorfenster, um Arbeiten aus verschiedenen Bauphasen zu erkennen."
+      ],
+      "route": [
+        "Gehen Sie von der Tornbyvej über den Kirchhofweg zuerst zum Nordeingang.",
+        "Folgen Sie dem Kirchhofweg nach Osten zum steinernen Fenstersturz und gehen Sie für einen Gesamtblick zur Turmseite zurück."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Zoek het holle profiel aan de voet van de granieten muur en kijk hoe de voegen erboven lopen.",
+        "Vergelijk de toren met het oostvenster van het koor en herken werk uit verschillende bouwperiodes."
+      ],
+      "route": [
+        "Loop vanaf de Tornbyvej over het kerkhofpad eerst naar de noordingang.",
+        "Volg het pad naar de oostkant voor de stenen latei en keer terug naar de torenzijde voor een overzicht."
+      ]
+    }
+  },
+  "asdal-kirke": {
+    "zh": {
+      "highlights": [
+        "木骨门廊的横梁和立柱在白墙上很醒目，可从步道辨认接合位置。",
+        "2003 年的钟架把钟悬在礼拜空间外，站在墓园步道上可同时看见两座构筑物。"
+      ],
+      "route": [
+        "从 Allingdamvej 走上墓园主路，先看门廊和钟架。",
+        "开放时再看没有圣坛拱的室内，随后从遗址自己的入口前往阿斯达尔土垒。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The porch's posts and beams stand out against the white walls. Look for the joints from the churchyard path.",
+        "The 2003 bell frame holds the bells outside the worship space, with both structures visible from the path."
+      ],
+      "route": [
+        "Take the main churchyard path from Allingdamvej and start with the porch and bell frame.",
+        "When open, see the interior without a chancel arch, then use the separate entrance if continuing to the Asdal earthworks."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Våbenhusets stolper og bjælker træder frem mod de hvide vægge. Kig efter samlingerne fra stien.",
+        "Klokkestablen fra 2003 bærer klokkerne uden for kirkerummet, og de to bygninger kan ses sammen fra stien."
+      ],
+      "route": [
+        "Tag kirkegårdens hovedsti fra Allingdamvej og begynd med våbenhuset og klokkestablen.",
+        "Se rummet uden korbue, når kirken er åben. Skal du videre, så brug den særskilte adgang til Asdal Voldanlæg."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Die Pfosten und Balken des Vorhauses heben sich von den weißen Wänden ab. Suchen Sie vom Weg aus nach den Holzverbindungen.",
+        "Das Glockengestell von 2003 trägt die Glocken außerhalb des Kirchenraums. Vom Weg aus sind beide Bauwerke zu sehen."
+      ],
+      "route": [
+        "Nehmen Sie ab der Allingdamvej den Hauptweg über den Kirchhof und sehen Sie zuerst das Vorhaus und das Glockengestell an.",
+        "Betrachten Sie bei geöffneter Kirche den Raum ohne Chorbogen. Für die Asdaler Burgwälle nehmen Sie danach den eigenen Zugang."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "De stijlen en balken van het voorportaal steken af tegen de witte muren. Bekijk vanaf het pad waar het hout aansluit.",
+        "De klokkenstoel uit 2003 staat buiten de kerkruimte. Vanaf het pad zie je beide bouwwerken samen."
+      ],
+      "route": [
+        "Neem vanaf de Allingdamvej het hoofdpad over het kerkhof en begin bij het portaal en de klokkenstoel.",
+        "Bekijk als de kerk open is de ruimte zonder koorboog. Gebruik daarna de afzonderlijke toegang als je ook naar de Asdal-wallen gaat."
+      ]
+    }
+  },
+  "tornby-kirke": {
+    "zh": {
+      "highlights": [
+        "从墓园找半圆形后殿和直线圣坛的交界，能读出罗曼式平面。",
+        "开放时在圣坛北侧找受玻璃保护的卢恩铭文，再找名为 Juno 的船模。"
+      ],
+      "route": [
+        "从 Nejstgårdvej 沿墓园步道先到北侧入口。",
+        "从东侧看后殿曲线，若教堂开放，再从北门进入看铭文。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "From the churchyard, find where the curved apse meets the straight chancel to read the Romanesque layout.",
+        "When open, look for the protected runes on the north side of the chancel and the ship model named Juno."
+      ],
+      "route": [
+        "Follow the churchyard path from Nejstgårdvej to the north entrance.",
+        "View the apse from the east, then use the north entrance to see the inscription if the church is open."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Find fra kirkegården overgangen fra den runde apsis til det lige kor for at aflæse den romanske grundplan.",
+        "Se efter runerne bag glas på korets nordside og skibsmodellen Juno, når kirken er åben."
+      ],
+      "route": [
+        "Følg kirkegårdsstien fra Nejstgårdvej til nordindgangen.",
+        "Se apsiden fra øst, og gå ind ad nordindgangen for at se indskriften, når kirken er åben."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Suchen Sie vom Kirchhof aus den Übergang der runden Apsis zum geraden Chor und erkennen Sie den romanischen Grundriss.",
+        "Suchen Sie bei geöffneter Kirche auf der Nordseite des Chors nach den geschützten Runen und nach dem Schiffsmodell Juno."
+      ],
+      "route": [
+        "Folgen Sie ab Nejstgårdvej dem Kirchhofweg zum Nordeingang.",
+        "Betrachten Sie die Apsis von Osten. Ist die Kirche geöffnet, gehen Sie durch den Nordeingang zur Inschrift."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Zoek vanaf het kerkhof de overgang van de ronde apsis naar het rechte koor en lees zo de romaanse plattegrond af.",
+        "Zoek als de kerk open is de beschermde runen aan de noordzijde van het koor en het scheepsmodel Juno."
+      ],
+      "route": [
+        "Volg vanaf de Nejstgårdvej het kerkhofpad tot de noordingang.",
+        "Bekijk de apsis vanuit het oosten en loop als de kerk open is via de noordingang naar het opschrift."
+      ]
+    }
+  },
+  "tornby-bjerg": {
+    "zh": {
+      "highlights": [
+        "先从近处看田界顺着坡地折转，再把视线移到远处的沙丘林。",
+        "晴天时可用鲁比约灯塔与伯格卢姆修道院给远处地平线定位。"
+      ],
+      "route": [
+        "只想看山顶景色，可从 Bjergvej 的停车点上山再折返。",
+        "想走完整环线，从村里商店旁出发，循蓝色箭头走 Bjergstien，雨后留意黏土路面。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Follow the nearby field boundaries as they bend across the slopes, then look out to the distant dune woods.",
+        "On a clear day, use Rubjerg Knude lighthouse and Børglum Abbey to orient yourself on the skyline."
+      ],
+      "route": [
+        "For the viewpoint alone, start at the Bjergvej parking area, walk uphill and return the same way.",
+        "For the full circuit, start by the village shop and follow Bjergstien's blue arrows. Watch the clay paths after rain."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Følg markskellene, der bukker om skråningerne i forgrunden, og se derfra mod klitplantagerne i det fjerne.",
+        "Brug Rubjerg Knude Fyr og Børglum Kloster som pejlemærker på en klar dag."
+      ],
+      "route": [
+        "Til et kort besøg ved udsigten kan du gå op og tilbage fra parkeringspladsen på Bjergvej.",
+        "Til hele rundruten kan du starte ved købmanden og følge de blå pile på Bjergstien. Hold øje med lerstierne efter regn."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Folgen Sie den Feldgrenzen im Vordergrund über die Hänge und blicken Sie dann auf die fernen Dünenwälder.",
+        "An klaren Tagen helfen der Leuchtturm Rubjerg Knude und das Kloster Børglum bei der Orientierung am Horizont."
+      ],
+      "route": [
+        "Für den Aussichtspunkt allein gehen Sie vom Parkplatz an der Bjergvej hinauf und auf demselben Weg zurück.",
+        "Für die ganze Runde starten Sie am Dorfladen und folgen den blauen Pfeilen des Bjergstien. Achten Sie nach Regen auf die lehmigen Wege."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Volg de perceelgrenzen die over de hellingen buigen en kijk dan naar de duinbossen in de verte.",
+        "Gebruik de vuurtoren Rubjerg Knude en de abdij van Børglum op heldere dagen als herkenningspunten aan de horizon."
+      ],
+      "route": [
+        "Loop voor alleen het uitzicht vanaf de parkeerplaats aan de Bjergvej omhoog en keer via dezelfde weg terug.",
+        "Start bij de dorpswinkel voor de hele lus en volg de blauwe pijlen van de Bjergstien. Let na regen op de kleipaden."
+      ]
+    }
+  },
+  "vidstrup-kirke": {
+    "zh": {
+      "highlights": [
+        "沿西山墙看立在一旁的小花岗岩十字架，再看墓园西北角的钟架。",
+        "开放时，从洗礼盆抬头找圣坛拱上方壁画里的鸽子。"
+      ],
+      "route": [
+        "从 Gl Hirtshalsvej 走进墓园，先沿步道看西侧石构。",
+        "开放时再进教堂看洗礼盆和壁画，之后可去托恩比教堂对照两处罗曼式建筑。"
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look for the small granite cross near the west gable and the bell frame in the northwest corner of the churchyard.",
+        "When open, look up from the font for the dove in the painting above the chancel arch."
+      ],
+      "route": [
+        "Enter the churchyard from Gl Hirtshalsvej and follow the path to inspect the stonework on the west side.",
+        "If open, see the font and painting indoors. Continue to Tornby Kirke to compare two Romanesque churches."
+      ]
+    },
+    "da": {
+      "highlights": [
+        "Se det lille granitkors ved vestgavlen og klokkestablen i kirkegårdens nordvestlige hjørne.",
+        "Se op fra døbefonten efter duen i kalkmaleriet over korbuen, når kirken er åben."
+      ],
+      "route": [
+        "Gå ind på kirkegården fra Gl Hirtshalsvej, og følg stien til stenværket mod vest.",
+        "Se fonten og kalkmaleriet, hvis kirken er åben. Tag videre til Tornby Kirke for at sammenligne to romanske kirker."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Suchen Sie das kleine Granitkreuz am Westgiebel und das Glockengestell in der Nordwestecke des Kirchhofs.",
+        "Blicken Sie bei geöffneter Kirche vom Taufbecken nach oben zur Taube im Wandbild über dem Chorbogen."
+      ],
+      "route": [
+        "Betreten Sie den Kirchhof von der Gl Hirtshalsvej und folgen Sie dem Weg zum Mauerwerk auf der Westseite.",
+        "Besichtigen Sie bei geöffneter Kirche Taufbecken und Wandbild. Vergleichen Sie anschließend den Bau mit der romanischen Kirche von Tornby."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Zoek het kleine granieten kruis bij de westgevel en de klokkenstoel in de noordwesthoek van het kerkhof.",
+        "Kijk als de kerk open is vanaf de doopvont omhoog naar de duif in de schildering boven de koorboog."
+      ],
+      "route": [
+        "Ga vanaf de Gl Hirtshalsvej het kerkhof op en volg het pad naar het steenwerk aan de westkant.",
+        "Bekijk als de kerk open is het doopvont en de muurschildering. Vergelijk het gebouw daarna met de romaanse kerk van Tornby."
+      ]
+    }
+  }
+}

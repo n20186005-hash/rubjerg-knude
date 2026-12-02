@@ -3,7 +3,7 @@ import { hasLocale } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import NearbyGuide from '@/components/NearbyGuide';
-import { getNearbyCopy, getPlacePath, nearbyPlaces } from '@/content/nearby';
+import { getNearbyCopy, getPlaceName, getPlacePath, nearbyPlaces } from '@/content/nearby';
 import labels from '@/content/nearby/labels';
 import { getAlternateLanguageLinks, getLocalePath, siteConfig } from '@/i18n/config';
 import { routing } from '@/i18n/routing';
@@ -25,7 +25,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, place } = await resolvePage(params);
   const path = getPlacePath(place.slug);
   const canonical = `${siteConfig.baseUrl}${getLocalePath(locale, path)}`;
-  const title = `${place.name} · ${labels[locale].guide}`;
+  const name = getPlaceName(place, locale);
+  const title = `${name} · ${labels[locale].guide}`;
+  const photoUrl = place.photo ? new URL(place.photo.url, siteConfig.baseUrl).href : undefined;
   const description = getNearbyCopy(place.slug, locale).history;
 
   return {
@@ -34,13 +36,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: { canonical, languages: getAlternateLanguageLinks(path) },
     openGraph: {
       title, description, url: canonical, type: 'article',
-      ...(place.photo ? { images: [{ url: place.photo.url, alt: place.name }] } : {}),
+      ...(photoUrl ? { images: [{ url: photoUrl, alt: name }] } : {}),
     },
     twitter: {
-      card: place.photo ? 'summary_large_image' : 'summary',
+      card: photoUrl ? 'summary_large_image' : 'summary',
       title,
       description,
-      ...(place.photo ? { images: [place.photo.url] } : {}),
+      ...(photoUrl ? { images: [photoUrl] } : {}),
     },
   };
 }

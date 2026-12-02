@@ -1,0 +1,834 @@
+{
+  "tversted-strand": {
+    "da": {
+      "highlights": [
+        "Fra klitpassagen kan du se hele den flade sandstrand og hvor åbent den ligger for vinden.",
+        "Stranden ved byen er et godt sted at vurdere bølger og sigtbarhed, inden du går længere langs bugten."
+      ],
+      "route": [
+        "Gå fra Tversted ad den skiltede vej mod stranden og find en afmærket passage gennem klitterne.",
+        "Vælg en kort strækning langs sandet og vend om inden den løse sandbund eller modvinden bliver trættende."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The dune opening gives you a broad view of the flat sand and the beach’s exposure to wind.",
+        "The village entrance is a convenient place to check waves and visibility before walking farther along the bay."
+      ],
+      "route": [
+        "Follow the signed beach approach from Tversted and enter through the marked dune passage.",
+        "Walk a short stretch along the sand and turn back before soft footing or headwinds make the return tiring."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Am Dünenzugang überblickst du die flache Sandfläche und erkennst, wie offen der Strand zum Wind liegt.",
+        "Am Zugang vom Ort kannst du Wellen und Sicht einschätzen, bevor du weiter an der Bucht entlanggehst."
+      ],
+      "route": [
+        "Folge ab Tversted den Strandschildern und nutze den markierten Durchgang durch die Dünen.",
+        "Geh ein Stück am Strand entlang und kehre um, bevor weicher Sand oder Gegenwind den Rückweg erschweren."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bij de doorgang door de duinen overzie je het vlakke strand en zie je hoe open het voor de wind ligt.",
+        "Bij de toegang vanuit het dorp kun je de golven en het zicht inschatten voordat je verder langs de baai loopt."
+      ],
+      "route": [
+        "Volg vanuit Tversted de borden naar het strand en steek de duinen over via de gemarkeerde doorgang.",
+        "Loop een kort stuk over het zand en keer om voordat los zand of tegenwind de terugweg zwaar maakt."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "站在沙丘通道口就能看清平坦开阔的沙滩，也能感受到这段海岸有多迎风。",
+        "从村里走到沙滩入口，先看看浪况和能见度，再决定沿海湾走多远。"
+      ],
+      "route": [
+        "从特韦斯特德村沿路标前往海滩，从标出的通道穿过沙丘。",
+        "沿沙滩走一小段，趁松软的沙地或逆风还不影响体力时原路折返。"
+      ]
+    }
+  },
+  "tverstedsoeerne": {
+    "da": {
+      "highlights": [
+        "Ved søerne ligger en naturlegeplads og et madpakkehus, så der er et naturligt stop for børn og frokost.",
+        "På den røde Ravklitrute afløses udsigten over vandet af udsigten fra Ravklit."
+      ],
+      "route": [
+        "Start ved søparkeringen og gå først ned til vandet.",
+        "Følg de røde markeringer mod Ravklit, hvis du vil forlænge turen, og brug kortet ved parkeringen til at vælge vejen tilbage."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "A nature playground and picnic shelter by the lakes make convenient stops for children and lunch.",
+        "On the red Ravklit trail, the lakeside view gives way to a higher lookout at Ravklit."
+      ],
+      "route": [
+        "Start at the lakes car park and walk down to the water first.",
+        "For a longer outing, follow the red signs toward Ravklit and use the car park map to choose your return."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Naturspielplatz und Picknickunterstand an den Seen eignen sich für einen Familien- und einen Mittagsstopp.",
+        "Auf dem roten Ravklit-Weg wechselt der Blick aufs Wasser zur Aussicht vom höher gelegenen Ravklit."
+      ],
+      "route": [
+        "Starte am Parkplatz der Seen und geh zuerst hinunter ans Wasser.",
+        "Für eine längere Runde folge den roten Markierungen Richtung Ravklit und orientiere dich für den Rückweg an der Karte am Parkplatz."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bij de meren liggen een natuurspeeltuin en een overdekte picknickplek voor een pauze met kinderen.",
+        "Op de rode Ravklitroute maakt het uitzicht op het water plaats voor het hogere uitkijkpunt Ravklit."
+      ],
+      "route": [
+        "Begin bij de parkeerplaats van de meren en loop eerst naar het water.",
+        "Volg voor een langere wandeling de rode markering richting Ravklit en kies je terugweg op de kaart bij de parkeerplaats."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "湖边的自然游乐场和野餐棚适合带孩子歇脚，也方便安排午餐。",
+        "沿红色的拉夫克利特步道走，视野会从近处的湖面转到高处的观景点。"
+      ],
+      "route": [
+        "从湖区停车场出发，先走到水边。",
+        "想多走一段，就沿红色路标前往拉夫克利特，出发前在停车场地图上选好返程路线。"
+      ]
+    }
+  },
+  "uggerby-klitplantage": {
+    "da": {
+      "highlights": [
+        "Omkring Uggerby Ås udløb mødes å, klit og kyst, mens skoven ligger mere i læ.",
+        "Læg mærke til, hvordan sandet og vegetationen ændrer sig, når du går ud af plantagen mod det åbne klitlandskab."
+      ],
+      "route": [
+        "Vælg en skiltet indgang på Naturstyrelsens kort, og læs stiforløbet, før du går mod udløbet.",
+        "Brug kun passagerne på kortet mellem skov og strand, og vend om, hvis et lavt parti er oversvømmet."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Near the mouth of the Uggerby River, the river meets the dunes and coast, while the woodland offers more shelter.",
+        "As you leave the plantation for the open dunes, watch how the sand and vegetation change."
+      ],
+      "route": [
+        "Choose a marked entrance on the Nature Agency map and check the trail layout before heading toward the river mouth.",
+        "Use the mapped passages between forest and beach and turn back if a low stretch is flooded."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "An der Mündung des Uggerby-Flusses treffen Fluss, Dünen und Küste aufeinander. Der Wald bietet mehr Windschutz.",
+        "Beim Übergang vom Wald in die offenen Dünen ändert sich die Beschaffenheit von Sand und Bewuchs."
+      ],
+      "route": [
+        "Wähle einen markierten Zugang auf der Karte der Naturbehörde und prüfe den Weg zur Mündung.",
+        "Nutze die eingezeichneten Übergänge zwischen Wald und Strand und kehre bei überfluteten Senken um."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bij de monding van de Uggerby komen rivier, duinen en kust samen. Het bos ligt meer beschut.",
+        "Let op de overgang in zand en begroeiing wanneer je het bos verlaat en de open duinen in loopt."
+      ],
+      "route": [
+        "Kies een aangegeven ingang op de kaart van de natuurbeheerder en bekijk het pad naar de monding.",
+        "Gebruik de aangegeven doorgangen tussen bos en strand en keer om wanneer een laag stuk onder water staat."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "乌格比河口把河流、沙丘和海岸连在一起，往林内走则更避风。",
+        "从林间走进开阔沙丘时，留意脚下沙地和两侧植被的变化。"
+      ],
+      "route": [
+        "在丹麦自然署地图上选一个有路标的入口，先看清通往河口的路线。",
+        "林地与海滩之间只走地图标出的通道，低洼路段被水淹时原路折返。"
+      ]
+    }
+  },
+  "mosbjerg-landbrugsmuseum": {
+    "da": {
+      "highlights": [
+        "Ved Højen forklarer udstillingen, hvordan landskabet med bakker og slugter er blevet til.",
+        "På Bjørnager viser landbrugsmaskiner og billeder arbejdet og hverdagen på landet omkring 1900–1950."
+      ],
+      "route": [
+        "Begynd ved Højen og vælg en af de afmærkede stier forbi kultursporene ud fra museets kort.",
+        "Sæt tid af til Bjørnager som særskilt stop, så du kan sammenligne terrænet med de redskaber, der blev brugt på gårdene."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The Højen exhibition explains how the surrounding hills and gullies formed.",
+        "At Bjørnager, machinery and photographs document farm work and everyday life from around 1900 to 1950."
+      ],
+      "route": [
+        "Begin at Højen and use the museum map to choose one of the marked trails past archaeological and historic features.",
+        "Allow time for Bjørnager as a separate stop and connect the terrain you walked through with the tools that farmers used."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "In Højen erklärt die Ausstellung, wie die umliegenden Hügel und Schluchten entstanden sind.",
+        "In Bjørnager zeigen Maschinen und Fotos die Landarbeit und den Alltag von etwa 1900 bis 1950."
+      ],
+      "route": [
+        "Beginne in Højen und wähle auf der Museumskarte einen markierten Pfad an den Kulturspuren vorbei.",
+        "Plane Bjørnager als eigenen Halt ein und vergleiche das Gelände mit den Werkzeugen, die auf den Höfen zum Einsatz kamen."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "De tentoonstelling in Højen legt uit hoe de omringende heuvels en ravijnen zijn ontstaan.",
+        "In Bjørnager tonen machines en foto’s het werk en dagelijks leven op het platteland rond 1900–1950."
+      ],
+      "route": [
+        "Begin in Højen en kies op de museumkaart een gemarkeerd pad langs historische en archeologische sporen.",
+        "Trek apart tijd uit voor Bjørnager en vergelijk het landschap waar je doorheen liep met het gereedschap van de boeren."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "赫延农场的展览解释了周围丘陵与沟谷是怎么形成的。",
+        "比约纳格农场用机械和老照片呈现约 1900 至 1950 年的农活与乡村日常。"
+      ],
+      "route": [
+        "从赫延农场开始，按馆方地图选一条经过历史遗迹的标记步道。",
+        "给比约纳格农场单独留一站，看看展出的农具如何适应你刚走过的地形。"
+      ]
+    }
+  },
+  "oesterklit-stokmoelle": {
+    "da": {
+      "highlights": [
+        "Se længden af stokken over taget, og find ud af, hvordan dens rotation blev overført til redskaber i laden.",
+        "Den åbne mark omkring gården viser, hvor anderledes terrænet så ud, før klitplantagen blev anlagt."
+      ],
+      "route": [
+        "Fra søparkeringen kan du gå ad den skiltede sti mod Østerklit og se laden fra markens åbne side.",
+        "Vend tilbage samme vej for en kort tur, eller følg den blå Østerklitrute videre med plantagekortet."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look at the shaft above the roof and trace how its rotation could drive equipment inside the barn.",
+        "The clearing around the farm gives a view of the open landscape that preceded the dune plantation."
+      ],
+      "route": [
+        "From the lakes car park, follow the signed walk to Østerklit and approach the barn from the open side of the field.",
+        "Retrace your steps for the short outing, or take the blue Østerklit trail farther with the plantation map."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Sieh dir die Welle über dem Dach an und verfolge, wie ihre Drehung die Geräte in der Scheune antreiben konnte.",
+        "Die offene Fläche am Hof vermittelt einen Eindruck von der Landschaft vor der Aufforstung der Dünen."
+      ],
+      "route": [
+        "Folge vom Parkplatz an den Seen dem ausgeschilderten Fußweg nach Østerklit und nähere dich der Scheune von der offenen Feldseite.",
+        "Kehre für den kurzen Ausflug auf demselben Weg zurück oder folge mit der Karte weiter dem blauen Østerklit-Weg."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk naar de lange as boven het dak en volg hoe de draaiing het gereedschap in de schuur kon aandrijven.",
+        "Het open veld rond de boerderij geeft een indruk van het landschap voordat het duinbos werd aangeplant."
+      ],
+      "route": [
+        "Volg vanaf de parkeerplaats van de meren het wandelpad naar Østerklit en bekijk de schuur vanaf de open kant van het veld.",
+        "Loop voor een korte tocht dezelfde weg terug of volg met de kaart de blauwe Østerklitroute verder."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "抬头找出伸过屋顶的传动轴，再顺着展陈看看风力怎样带动谷仓内的农具。",
+        "农舍周围的开阔地保留了这一带植林前的田野景象。"
+      ],
+      "route": [
+        "从湖区停车场沿路标步行到厄斯特克利特，在田野开阔的一侧看谷仓。",
+        "短游可以原路回停车场，想多走一段就看着林区地图沿蓝色步道继续。"
+      ]
+    }
+  },
+  "bindslev-gl-elvaerk": {
+    "da": {
+      "highlights": [
+        "Ved maskinhuset kan du følge forbindelsen mellem åens vandkraft, turbinerne og den jævnstrøm, værket leverede.",
+        "Fisketrappen giver et andet perspektiv på, hvordan anlæg ved åen påvirker fiskens passage."
+      ],
+      "route": [
+        "Gå fra pladsen ved Sdr. Bindslevvej til maskinhuset, og begynd med udsigten til åen fra den offentlige sti.",
+        "Fortsæt til den skiltede fisketrappe, og gå tilbage ad samme adgang frem for langs den våde bred."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "At the machine house, follow the connection from river power through the turbines to the direct current the station supplied.",
+        "The fish ladder shows another side of a river works, where fish need a passage past changes in water level."
+      ],
+      "route": [
+        "From the parking area on Sdr. Bindslevvej, walk to the machine house and look at the river from the public approach.",
+        "Continue to the signed fish ladder, then return along the approach to avoid the wet bank."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Am Maschinenhaus lässt sich nachvollziehen, wie die Turbinen aus der Wasserkraft des Flusses Gleichstrom erzeugten.",
+        "Die Fischtreppe zeigt, wie Fische an einem Flussbauwerk Höhenunterschiede im Wasser überwinden können."
+      ],
+      "route": [
+        "Geh vom Parkplatz am Sdr. Bindslevvej zum Maschinenhaus und sieh dir den Fluss vom öffentlichen Zugang aus an.",
+        "Geh weiter zur ausgeschilderten Fischtreppe und nutze für den Rückweg denselben Zugang abseits des nassen Ufers."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bij het machinehuis zie je de samenhang tussen de waterkracht van de rivier, de turbines en de gelijkstroom die het station leverde.",
+        "De vistrap laat zien hoe vissen bij waterwerken een doorgang krijgen langs hoogteverschillen."
+      ],
+      "route": [
+        "Loop vanaf het parkeerterrein aan Sdr. Bindslevvej naar het machinehuis en bekijk de rivier vanaf het openbare pad.",
+        "Loop door naar de aangegeven vistrap en neem op de terugweg hetzelfde pad, weg van de natte oever."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "在机房旁理清一条线索：河水提供动力，涡轮驱动发电设备，电站再送出直流电。",
+        "鱼道提供了另一个观察角度，可以看懂鱼如何绕过河道工程造成的水位落差。"
+      ],
+      "route": [
+        "从南宾斯莱乌路的停车区走到机房，先在公共步道上看河流。",
+        "沿指示走到鱼道，再从来时的通道折返，避开湿滑的河岸。"
+      ]
+    }
+  },
+  "tolne-skovpavillon": {
+    "da": {
+      "highlights": [
+        "Se, hvordan skovbrynet omslutter pavillonen, der blev opført som udflugtssted og mødested.",
+        "Jernbaneunderføringen viser den konkrete forbindelse mellem pavillonen og skovstierne mod syd."
+      ],
+      "route": [
+        "Start ved pavillonen på Bakkevej og tag et kig på bygningen fra adgangsstien.",
+        "Følg stien gennem underføringen, hvis du vil gå i skoven, og sæt kurs tilbage mod pavillonen ved første passende vendepunkt."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look at how the forest frames a pavilion built as a place for outings and gatherings.",
+        "The railway underpass makes the link from the gathering place to the wooded paths farther south easy to follow."
+      ],
+      "route": [
+        "Start at the pavilion on Bakkevej and look at the building from the approach path.",
+        "For a woodland walk, take the path through the underpass and pick a suitable turnaround before returning to the pavilion."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Vom Zugangsweg aus siehst du, wie der Wald den als Ausflugs- und Treffpunkt gebauten Pavillon einfasst.",
+        "Die Bahnunterführung verbindet den Pavillon mit den weiter südlich gelegenen Waldwegen."
+      ],
+      "route": [
+        "Beginne am Pavillon am Bakkevej und betrachte das Gebäude vom Zugangsweg.",
+        "Für einen Waldspaziergang geh durch die Unterführung und wähle einen passenden Wendepunkt für den Rückweg zum Pavillon."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Vanaf het toegangspad zie je hoe het bos rond het paviljoen ligt dat als uitje en ontmoetingsplek is gebouwd.",
+        "Via de spooronderdoorgang bereik je vanuit het paviljoen de bospaden verder naar het zuiden."
+      ],
+      "route": [
+        "Begin bij het paviljoen aan Bakkevej en bekijk het gebouw vanaf het toegangspad.",
+        "Neem voor een boswandeling het pad door de onderdoorgang en kies onderweg een geschikt punt om terug te keren."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "从入口步道看过去，林木围着这座为郊游与聚会而建的木亭。",
+        "铁路下穿通道把聚会场地与南侧的林间步道连在一起。"
+      ],
+      "route": [
+        "从巴克路的林亭起步，先在入口步道看建筑外观。",
+        "想进林散步，就沿步道穿过铁路下方，选一个合适的折返点再回到林亭。"
+      ]
+    }
+  },
+  "herregaarden-odden": {
+    "da": {
+      "highlights": [
+        "Se gårdens fløje samlet fra gårdspladsen, før du går ind i de rum, hvor Willumsens arbejder vises.",
+        "Studierne gør det muligt at følge et værk fra en tidlig idé til valg af komposition, form eller farve."
+      ],
+      "route": [
+        "Gå fra besøgsparkeringen ind på gårdspladsen og videre til den skiltede indgang.",
+        "Tag udstillingen rum for rum og afslut på gårdspladsen, hvor du igen kan se, hvordan rummene hører til herregårdens fløje."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Take in the manor wings together from the courtyard before entering the rooms that display Willumsen’s work.",
+        "The preparatory studies are a chance to follow early ideas through choices about composition, shape or colour."
+      ],
+      "route": [
+        "Walk from the visitor parking area into the courtyard and follow the signs for the exhibition entrance.",
+        "See the exhibition room by room, then return to the courtyard to put the rooms back in the context of the manor’s wings."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Vom Hof aus kannst du die Flügel des Herrenhauses zusammen sehen, bevor du die Ausstellungsräume betrittst.",
+        "An Willumsens Vorstudien lässt sich nachvollziehen, wie er von der ersten Idee zu Entscheidungen über Komposition, Form oder Farbe gelangte."
+      ],
+      "route": [
+        "Geh vom Besucherparkplatz in den Hof und folge den Schildern zum Ausstellungseingang.",
+        "Besichtige die Ausstellungsräume nacheinander und kehre zum Hof zurück, um ihre Lage im Herrenhaus nachzuvollziehen."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bekijk vanaf de binnenplaats hoe de vleugels bij elkaar komen voordat je de expositieruimtes binnenstapt.",
+        "Willumsens voorstudies laten zien hoe een vroeg idee uitgroeit tot keuzes over compositie, vorm of kleur."
+      ],
+      "route": [
+        "Loop van de bezoekersparkeerplaats naar de binnenplaats en volg de borden naar de tentoonstelling.",
+        "Bekijk de tentoonstelling kamer voor kamer en keer terug naar de binnenplaats om de kamers in het geheel van het landhuis te plaatsen."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "进展厅前先在庭院看一眼庄园各翼的布局，参观时就更容易辨认自己走到哪里。",
+        "看威卢姆森的草稿时，可以顺着最初构想去找他在构图、形状和色彩上的调整。"
+      ],
+      "route": [
+        "从游客停车场走进庭院，跟着路标找到展览入口。",
+        "按房间依次看展，最后回到庭院，对照刚走过的房间分别位于哪一翼。"
+      ]
+    }
+  },
+  "katsig-bakker": {
+    "da": {
+      "highlights": [
+        "På den blå rute åbner udsigten sig på højderyggen mellem bøgeskov og hede.",
+        "Sankt Jørgens Kilde og stenen ved kilden giver en kort afstikker tæt på parkeringen."
+      ],
+      "route": [
+        "Fra Katsigvej følges de blå mærker over højderyggen og gangbroerne på den 1,8 km lange rute.",
+        "Hold øje med skiltene ved kryds med mountainbikesporet og træd forsigtigt ved rødder efter regn."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The blue trail opens up along a ridge between beech woodland and heath.",
+        "Sankt Jørgens Kilde and its memorial stone are a short detour near the car park."
+      ],
+      "route": [
+        "From Katsigvej, follow the blue marks along the 1.8 km route over the ridge and footbridges.",
+        "Watch the signs at mountain-bike crossings and slow down where roots are wet after rain."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Auf dem blauen Weg öffnet sich auf dem Höhenrücken zwischen Buchenwald und Heide die Aussicht.",
+        "Die Quelle Sankt Jørgens Kilde und ihr Gedenkstein liegen einen kurzen Abstecher vom Parkplatz entfernt."
+      ],
+      "route": [
+        "Folge ab Katsigvej den blauen Markierungen über den Höhenrücken und die Stege auf der 1,8 km langen Route.",
+        "Achte an Kreuzungen mit dem Mountainbike-Weg auf die Schilder und geh nach Regen vorsichtig über nasse Wurzeln."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Op de blauwe route opent het uitzicht zich op de heuvelrug tussen beukenbos en heide.",
+        "De bron Sankt Jørgens Kilde en de gedenksteen liggen op een korte afsteker vanaf de parkeerplaats."
+      ],
+      "route": [
+        "Volg vanaf Katsigvej de blauwe markeringen over de heuvelrug en voetbruggetjes op de route van 1,8 km.",
+        "Let op de borden bij kruisingen met het mountainbikepad en loop na regen voorzichtig over natte wortels."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "蓝色步道沿山脊延伸，在山毛榉林与石南荒地之间能看到开阔的风景。",
+        "从停车场稍走一段，就能到圣约恩斯泉和旁边的纪念石。"
+      ],
+      "route": [
+        "从卡特西路沿蓝色标记走，上山脊、过小桥，这条路线长约 1.8 公里。",
+        "遇到山地自行车道交叉口时留意路标，雨后放慢脚步，小心湿滑的树根。"
+      ]
+    }
+  },
+  "tversted-kirke": {
+    "da": {
+      "highlights": [
+        "Sammenlign granitkvadrene i skib og kor med det senere våbenhus på nordsiden.",
+        "Dyrehovedet under sydsidens vestligste vindue er lettest at finde, når du først tæller vinduerne fra vest."
+      ],
+      "route": [
+        "Gå fra Skagensvej gennem kirkegården til nordportalen.",
+        "Rund kirken ad kirkegårdsstien og se sydmuren. Er kirken åben, kan du derefter finde modelskonnerten Skjold inde i skibet."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Compare the dressed granite of the nave and chancel with the later porch on the north side.",
+        "To find the carved animal head, start with the westernmost window on the south wall and look below it."
+      ],
+      "route": [
+        "Walk from Skagensvej through the churchyard to the north porch.",
+        "Follow the churchyard path round to the south wall. If the church is open, look for the model schooner Skjold in the nave."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Vergleiche die Granitquader von Schiff und Chor mit der später errichteten Vorhalle an der Nordseite.",
+        "Suche den geschnitzten Tierkopf unter dem westlichsten Fenster der Südwand."
+      ],
+      "route": [
+        "Geh von Skagensvej durch den Kirchhof zur nördlichen Vorhalle.",
+        "Folge dem Kirchhofweg bis zur Südwand. Wenn die Kirche geöffnet ist, kannst du im Schiff nach dem Schoner-Modell Skjold Ausschau halten."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Vergelijk de granietblokken van schip en koor met het latere portaal aan de noordkant.",
+        "Zoek voor de gebeeldhouwde dierenkop eerst het westelijkste raam van de zuidmuur en kijk eronder."
+      ],
+      "route": [
+        "Loop vanaf Skagensvej over het kerkhof naar het noordportaal.",
+        "Volg het pad over het kerkhof naar de zuidmuur. Kijk bij een open kerk in het schip naar de modelschoener Skjold."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "把中殿和圣坛的花岗岩方石与北侧后建的门廊对照着看。",
+        "想找倒置的兽首雕刻，先认出南墙最西边的窗，再往窗下看。"
+      ],
+      "route": [
+        "从斯卡恩路经墓园步道走到北侧门廊。",
+        "沿墓园小路绕到南墙。教堂开放时，再进中殿找「斯基奥尔德」号帆船模型。"
+      ]
+    }
+  },
+  "baalhoeje": {
+    "da": {
+      "highlights": [
+        "Se gravhøjenes afrundede profiler fra stien, og sammenlign den største med de lavere høje.",
+        "Fra den østvendte udsigt kan du se, hvorfor den høje placering egnede sig som udkigspunkt."
+      ],
+      "route": [
+        "Start ved Dvergetvedvej, og gå ad stien syd for vejen til højene.",
+        "Brug samme sti tilbage, når du har set udsigten, så turen kan holdes kort uden at gå op på højene."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look at the rounded mound profiles from the path and compare the largest mound with the lower ones.",
+        "At the east-facing viewpoint, the surrounding terrain helps explain the hill’s later use as a lookout."
+      ],
+      "route": [
+        "Start at Dvergetvedvej and follow the path south of the road to the mounds.",
+        "After taking in the view, return down the same path for a short visit without stepping onto the mounds."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Betrachte die runden Profile vom Weg aus und vergleiche den größten Grabhügel mit den niedrigeren.",
+        "Am Aussichtspunkt nach Osten wird im Gelände nachvollziehbar, warum der Hügel später als Ausguck diente."
+      ],
+      "route": [
+        "Beginne am Dvergetvedvej und folge südlich der Straße dem Weg zu den Grabhügeln.",
+        "Kehre nach dem Blick über die Landschaft auf demselben Weg zurück, ohne die Grabhügel zu betreten."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Bekijk de afgeronde profielen vanaf het pad en vergelijk de grootste grafheuvel met de lagere heuvels.",
+        "Vanaf het uitzichtpunt naar het oosten zie je aan het landschap waarom de heuvel later als uitkijkpost diende."
+      ],
+      "route": [
+        "Begin bij Dvergetvedvej en volg het pad ten zuiden van de weg naar de heuvels.",
+        "Loop na het uitzicht via hetzelfde pad terug voor een kort bezoek zonder de grafheuvels op te gaan."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "从步道看圆缓的墓丘轮廓，对照最大的墓丘和旁边几座较低的墓丘。",
+        "在朝东的观景处看看四周地势，就能理解这里为何后来用作瞭望点。"
+      ],
+      "route": [
+        "从德韦格特韦德路出发，沿道路南侧的步道走到墓丘。",
+        "看完景色沿原路返回，走步道即可看清墓丘，无需登上遗址。"
+      ]
+    }
+  },
+  "uggerby-kirke": {
+    "da": {
+      "highlights": [
+        "De tre sydgavle viser udvidelsen fra 1920’erne, mens det tilmurede rundbuevindue peger tilbage mod romansk byggeri.",
+        "Hvis kirken er åben, kan du sammenligne den romanske granitdøbefont med granitten i ydermurene."
+      ],
+      "route": [
+        "Gå ind fra Uggerhøjvej ad kirkegårdsstien og find en vinkel mod sydgavlene og vesttårnet.",
+        "Følg stien mod koret for at finde det tilmurede vindue, og gå tilbage samme vej gennem kirkegården."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The three south gables show the 1920s extension, while the blocked round-arched window points to the Romanesque building.",
+        "If the church is open, compare the granite of the Romanesque font with the stonework outside."
+      ],
+      "route": [
+        "Approach from Uggerhøjvej along the churchyard path and find a view of the south gables and west tower.",
+        "Continue along the path toward the chancel to spot the blocked window, then return through the churchyard."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Die drei Südgiebel zeigen den Anbau aus den 1920er-Jahren. Das vermauerte Rundbogenfenster verweist auf den romanischen Bau.",
+        "Wenn die Kirche geöffnet ist, vergleiche den Granit des romanischen Taufsteins mit dem Mauerwerk draußen."
+      ],
+      "route": [
+        "Geh vom Uggerhøjvej auf dem Kirchhofweg zu einem Blickpunkt auf die Südgiebel und den Westturm.",
+        "Folge dem Weg zum Chor, suche das vermauerte Fenster und kehre durch den Kirchhof zurück."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "De drie zuidgevels laten de uitbreiding uit de jaren twintig zien. Het dichtgemetselde rondboograam wijst op het romaanse gebouw.",
+        "Vergelijk bij een open kerk het graniet van het romaanse doopvont met het metselwerk buiten."
+      ],
+      "route": [
+        "Loop vanaf Uggerhøjvej over het pad naar een plek vanwaar je de zuidgevels en westtoren kunt zien.",
+        "Loop verder richting het koor om het dichtgemetselde raam te vinden en keer terug over het kerkhof."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "南侧三座尖山墙体现了 1920 年代的扩建，封砌的圆拱窗则是早期罗曼式建筑的线索。",
+        "教堂开放时，可以比较罗曼式洗礼池与外墙所用的花岗岩。"
+      ],
+      "route": [
+        "从乌格霍伊路走上墓园步道，找个能同时看见南侧山墙和西塔的位置。",
+        "沿步道往圣坛方向找封砌的窗，再穿过墓园原路折返。"
+      ]
+    }
+  },
+  "den-gemte-bro-nymoelle-baek": {
+    "da": {
+      "highlights": [
+        "Se, hvordan de store granitblokke bærer den gamle vejlinje over det våde terræn.",
+        "Følg landskabet fra eng til ellesump, og læg mærke til hvorfor en stenkiste var nyttig her."
+      ],
+      "route": [
+        "Gå fra den anviste parkering ved Tværhøjvej og Nymøllevej ind på den skiltede gangsti til broen.",
+        "Se blokkene fra stien og fortsæt kun på de afmærkede stier mod den anden stenbro, hvis underlaget er egnet."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Notice how the large granite blocks carried the old road line above wet terrain.",
+        "As the scenery changes from meadow to alder swamp, consider why this low crossing needed a stone culvert."
+      ],
+      "route": [
+        "From the designated parking by Tværhøjvej and Nymøllevej, take the signed footpath to the bridge.",
+        "View the blocks from the path and continue toward the second stone bridge only on marked paths when the footing suits you."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Achte darauf, wie die großen Granitblöcke die alte Straße über dem nassen Gelände trugen.",
+        "Beim Übergang von der Wiese zum Erlenbruch wird deutlich, warum der tiefe Abschnitt einen steinernen Durchlass brauchte."
+      ],
+      "route": [
+        "Nimm vom ausgewiesenen Parkplatz an Tværhøjvej und Nymøllevej den ausgeschilderten Fußweg zur Brücke.",
+        "Sieh dir die Steinblöcke vom Weg aus an und geh nur bei geeignetem Untergrund auf markierten Wegen weiter zur zweiten Steinbrücke."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk hoe de grote granietblokken het oude wegtracé boven het natte terrein droegen.",
+        "Aan de overgang van weide naar elzenmoeras zie je waarom de lage oversteek een stenen duiker nodig had."
+      ],
+      "route": [
+        "Volg vanaf de aangegeven parkeerplaats bij Tværhøjvej en Nymøllevej het bewegwijzerde voetpad naar de brug.",
+        "Bekijk de blokken vanaf het pad en loop alleen bij geschikte ondergrond via gemarkeerde paden verder naar de tweede stenen brug."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "从步道看大块花岗岩如何托住旧路，让道路跨过湿地。",
+        "从草地走到桤木沼泽边，就能理解这处低洼路段为何需要石涵洞。"
+      ],
+      "route": [
+        "从特韦尔霍伊路与尼默勒路一带指定的停车区出发，沿有指示的步道前往石桥。",
+        "站在步道上看石块。路面适合步行时，再沿标记小路前往另一座石桥。"
+      ]
+    }
+  },
+  "bindslev-kirke": {
+    "da": {
+      "highlights": [
+        "Friserne under taget og den tilmurede syddør gør middelalderens murværk let at læse udefra.",
+        "Det nyere tårn giver et tydeligt modspil til koret og de store middelalderlige teglsten."
+      ],
+      "route": [
+        "Gå fra Kirkevej gennem kirkegården til nordindgangen, og følg stien rundt mod sydsiden.",
+        "Se døromridset i sydmuren. Hvis kirken er åben, så se efter kalkmaleriet nord for korbuen på vej ind."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The friezes under the roof and the blocked south door reveal the medieval brickwork from outside.",
+        "The later tower provides a clear comparison with the chancel and its large medieval bricks."
+      ],
+      "route": [
+        "From Kirkevej, walk through the churchyard to the north entrance and follow the path around to the south side.",
+        "Find the outline of the south door. If the church is open, look for the wall painting north of the chancel arch when you go inside."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Die Friese unter der Dachkante und die vermauerte Südtür machen das mittelalterliche Mauerwerk von außen gut erkennbar.",
+        "Der neuere Turm bietet einen klaren Vergleich zum Chor mit seinen großen mittelalterlichen Ziegeln."
+      ],
+      "route": [
+        "Geh vom Kirkevej durch den Kirchhof zum Nordeingang und folge dem Weg an die Südseite.",
+        "Suche den Umriss der Südtür. Wenn die Kirche geöffnet ist, achte drinnen auf das Wandgemälde nördlich des Chorbogens."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "De friezen onder het dak en de dichtgemetselde zuiddeur maken het middeleeuwse metselwerk van buitenaf goed zichtbaar.",
+        "De latere toren laat zich goed vergelijken met het koor en de grote middeleeuwse bakstenen."
+      ],
+      "route": [
+        "Loop vanaf Kirkevej over het kerkhof naar de noordingang en volg het pad naar de zuidkant.",
+        "Zoek de omtrek van de zuiddeur. Kijk bij een open kerk binnen naar de muurschildering ten noorden van de koorboog."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "屋檐下的连拱饰带和封砌的南门，让人从外面就能辨认中世纪的砖工。",
+        "把后建的塔楼与圣坛的大块中世纪砖墙放在一起看，年代差异更清楚。"
+      ],
+      "route": [
+        "从教堂路穿过墓园到北入口，再沿小路绕到南侧。",
+        "先找南墙上旧门的轮廓。教堂开放时，可进门找圣坛拱门北侧的壁画。"
+      ]
+    }
+  },
+  "soerig-kirke": {
+    "da": {
+      "highlights": [
+        "Se de buede felter i den røde tegl under østvinduet, og find det lille spir langs taglinjen.",
+        "Inde i kirken kan du se, hvordan lyset falder gennem rosettevinduets glasmosaik over alteret."
+      ],
+      "route": [
+        "Gå fra Tuenvej mod vestgavlens våbenhus, og find en vinkel, hvor du kan se spiret og taget sammen.",
+        "Følg kirkegårdsstien om til østgavlen for at se vinduet og de buede teglfelter udefra."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "Look at the red-brick arches beneath the east window and find the little spire along the roofline.",
+        "If you go inside, see how light comes through the glass mosaic in the rose window above the altar."
+      ],
+      "route": [
+        "Walk from Tuenvej to the west porch and find a view that takes in both the spire and the roof.",
+        "Follow the churchyard path round to the east gable to see the window and arched brick panels from outside."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Betrachte die roten Ziegelbögen unter dem Ostfenster und suche den kleinen Dachreiter über der Dachlinie.",
+        "Drinnen kannst du sehen, wie das Licht durch das Glasmosaik der Fensterrose über dem Altar fällt."
+      ],
+      "route": [
+        "Geh vom Tuenvej zur westlichen Vorhalle und suche einen Blickwinkel auf Dach und Dachreiter.",
+        "Folge dem Kirchhofweg um die Kirche zum Ostgiebel, um Fenster und Ziegelbögen von außen zu sehen."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Kijk naar de rode bakstenen bogen onder het oostvenster en zoek de kleine spits op het dak.",
+        "Binnen kun je zien hoe het licht door het glasmozaïek van het roosvenster boven het altaar valt."
+      ],
+      "route": [
+        "Loop vanaf Tuenvej naar het westportaal en zoek een plek waar je de spits en het dak samen kunt zien.",
+        "Volg het pad over het kerkhof naar de oostgevel voor het raam en de bakstenen bogen aan de buitenkant."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "先看东窗下方红砖砌出的拱形装饰，再沿屋脊找小尖塔。",
+        "进入教堂后，可以看光线怎样透过祭坛上方玫瑰窗里的玻璃镶嵌画。"
+      ],
+      "route": [
+        "从图恩路走到西端门廊，找一个能同时看到屋顶与小尖塔的位置。",
+        "沿墓园步道绕到东山墙，从外面看圆窗和下方的砖拱。"
+      ]
+    }
+  },
+  "aasted-aadal": {
+    "da": {
+      "highlights": [
+        "På den blå rute skifter udsigten mellem gamle elletræer i bunden, åbne græsningsskråninger og bøgeskov.",
+        "Den gamle havemur giver et spor efter den tidligere terrassehave i dalen."
+      ],
+      "route": [
+        "Følg skiltene fra den officielle parkering til den blå rute og find genvejene på kortet, inden du forpligter dig til hele rundturen.",
+        "Brug afmærkede stier gennem græsningen og vælg en kortere sløjfe, hvis de lave strækninger er våde."
+      ]
+    },
+    "en": {
+      "highlights": [
+        "The blue trail alternates between old alders on the valley floor, open grazing slopes and beech woodland.",
+        "The remains of a stone wall offer a clue to the former terraced garden in the valley."
+      ],
+      "route": [
+        "Follow signs from the official car park to the blue route and locate the shortcuts on the map before choosing the full circuit.",
+        "Keep to the marked trail through grazing land and use a mapped shortcut if the lower stretches are wet."
+      ]
+    },
+    "de": {
+      "highlights": [
+        "Auf dem blauen Weg wechseln sich alte Erlen am Talgrund, offene Weidehänge und Buchenwald ab.",
+        "Die Reste einer Steinmauer erinnern an den früheren Terrassengarten im Tal."
+      ],
+      "route": [
+        "Folge vom offiziellen Parkplatz den Schildern zum blauen Weg und markiere dir auf der Karte die Abkürzungen, bevor du die ganze Runde wählst.",
+        "Bleib auf dem markierten Weg durch das Weideland und nimm eine eingezeichnete Abkürzung, wenn tiefe Abschnitte nass sind."
+      ]
+    },
+    "nl": {
+      "highlights": [
+        "Op de blauwe route wisselen oude elzen op de dalbodem, open graashellingen en beukenbos elkaar af.",
+        "De resten van een stenen muur herinneren aan de vroegere terrasvormige tuin in het dal."
+      ],
+      "route": [
+        "Volg vanaf de officiële parkeerplaats de borden naar de blauwe route en zoek op de kaart de afsnijdingen voordat je voor de hele lus kiest.",
+        "Blijf op het gemarkeerde pad door het graasgebied en neem een aangegeven afsnijding als de lage delen nat zijn."
+      ]
+    },
+    "zh": {
+      "highlights": [
+        "蓝色步道把谷底的老桤木、开阔的放牧坡地和山毛榉林串在一起。",
+        "石墙残迹是寻找旧梯田花园的线索。"
+      ],
+      "route": [
+        "从官方停车场沿路标接入蓝色线路，出发前先在地图上看清缩短环线的岔路。",
+        "穿过牧地时只走标记步道，低洼路段积水时，可以按图选择较短的路线。"
+      ]
+    }
+  }
+}
